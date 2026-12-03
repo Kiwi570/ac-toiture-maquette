@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AC Toiture : couvreur aux Clayes-sous-Bois, Yvelines et Île-de-France</title>
+<meta name="description" content="Couvreurs de père en fils : démoussage, réparation, zinguerie, gouttières, étanchéité, isolation et rénovation de toiture. Diagnostic gratuit, urgence sous 48 h.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://ac-toiture-maquette.vercel.app/">
+<style>:root{--fond:#e9eef1;--texte:#14202b;--voile-fond:#d32a17;--ouverture-fond:#e9eef1;--menu-fond:#142230}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/archivo-expanded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AC Toiture">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="AC Toiture : couvreur aux Clayes-sous-Bois, Yvelines et Île-de-France">
+<meta property="og:description" content="Couvreurs de père en fils : démoussage, réparation, zinguerie, gouttières, étanchéité, isolation et rénovation de toiture. Diagnostic gratuit, urgence sous 48 h.">
+<meta property="og:url" content="https://ac-toiture-maquette.vercel.app/">
+<meta property="og:image" content="https://ac-toiture-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AC Toiture, couvreur aux Clayes-sous-Bois : toit de tuiles sous un ciel qui s&#39;éclaircit">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RoofingContractor","name":"AC Toiture","legalName":"ANDRE CALLEWAERT TOITURE","url":"https://ac-toiture-maquette.vercel.app/","telephone":"+33130809875","email":"contact@ac-toiture.fr","slogan":"Couvreurs de père en fils","address":{"@type":"PostalAddress","streetAddress":"8 rue Tristan Bernard","postalCode":"78340","addressLocality":"Les Clayes-sous-Bois","addressCountry":"FR"},"areaServed":["Yvelines","Hauts-de-Seine","Essonne","Val-de-Marne","Seine-et-Marne","Île-de-France"],"founder":{"@type":"Person","name":"André Callewaert"},"taxID":"FR56984740555","description":"Couvreur aux Clayes-sous-Bois : démoussage, réparation, zinguerie, gouttières, étanchéité, isolation et rénovation de toiture dans les Yvelines et en Île-de-France."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-blanc.png" alt="" width="300" height="207"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="intro-toit" viewBox="0 0 600 300" aria-hidden="true"><path class="intro-toit-trait" d="M20 170 L128 22 L292 248 L520 92 L580 152" pathLength="1"/></svg>
+  <span class="intro-soleil" data-ouverture-objet></span>
+  <p class="ouverture-nom">AC Toiture</p>
+  <p class="ouverture-ligne">Couvreurs de père en fils</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="AC Toiture" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo-entete.png" alt="" width="300" height="207"><span class="visuellement-cache">AC Toiture</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/services" data-libelle="Services">Services</a></li><li><a href="/entretien-urgence" data-libelle="Entretien et urgence">Entretien et urgence</a></li><li><a href="/conseils" data-libelle="Conseils">Conseils</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#diagnostic" data-libelle="Contact">Diagnostic gratuit</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/services" class="menu-lien" data-libelle="Services">Services</a></li><li style="--i:2"><a href="/entretien-urgence" class="menu-lien" data-libelle="Entretien et urgence">Entretien et urgence</a></li><li style="--i:3"><a href="/conseils" class="menu-lien" data-libelle="Conseils">Conseils</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33130809875">Appeler 01 30 80 98 75</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ecran" id="debut">
+  <figure class="media ouv-media" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:62% 55%;--cadrage-mobile:50% 60%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-ouverture-mobile-640.webp 640w, /assets/images/grok/accueil-ouverture-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/accueil-ouverture-1280.webp" srcset="/assets/images/grok/accueil-ouverture-640.webp 640w, /assets/images/grok/accueil-ouverture-1280.webp 1280w, /assets/images/grok/accueil-ouverture-1920.webp 1920w" sizes="100vw" alt="Toit de tuiles rouges d&#39;une maison des Yvelines sous un ciel qui s&#39;éclaircit après la pluie" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="ouv-contenu conteneur">
+    <p class="surtitre" data-anime="gsap">Couvreurs de père en fils · Les Clayes-sous-Bois</p>
+    <h1 class="ouv-titre" data-anime="gsap"><span class="ouv-ligne">Votre toit tient bon,</span> <span class="ouv-ligne">on y veille.</span></h1>
+    <p class="ouv-texte masque-ecran-bas" data-anime="gsap">Démoussage, réparation, zinguerie, étanchéité, isolation et rénovation complète, dans les Yvelines et toute l&#39;Île-de-France.</p>
+    <p class="ouv-actions" data-anime="gsap">
+      <a href="/contact#diagnostic" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Demander un diagnostic gratuit</a>
+      <a class="bouton bouton--clair" href="tel:+33130809875">Appeler 01 30 80 98 75</a>
+    </p>
+  </div>
+  <p class="ouv-soleil" data-iris-centre="disque" data-info-cle><span class="ouv-soleil-chiffre">48 h</span><span class="ouv-soleil-texte">bâche posée en urgence</span></p>
+</section>
+<section class="services-accueil" id="services">
+  <div class="conteneur">
+    <div class="tete-section">
+      <h2 data-anime="lignes">Six métiers, un seul interlocuteur</h2>
+      <p data-anime>Du démoussage à la réfection complète, la même équipe inspecte, chiffre et travaille sur votre toit.</p>
+    </div>
+    <ul class="cartes-services" data-anime="cascade">
+      <li class="carte-service" data-survol="incline" data-survol-force="4">
+        <a href="/services#renovation" data-libelle="Services">
+          <figure class="media carte-service-media" data-grok style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/service-renovation-1168.webp" srcset="/assets/images/grok/service-renovation-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 33vw" alt="" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+          <span class="carte-service-texte"><span class="carte-service-nom">Rénovation de toiture</span><span class="carte-service-court">Dépose, écran sous-toiture, lattage, couverture neuve et zinguerie : la réfection complète, étape par étape.</span></span>
+        </a>
+      </li><li class="carte-service" data-survol="incline" data-survol-force="4">
+        <a href="/services#demoussage" data-libelle="Services">
+          <figure class="media carte-service-media" data-grok style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/service-demoussage-1168.webp" srcset="/assets/images/grok/service-demoussage-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 33vw" alt="" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+          <span class="carte-service-texte"><span class="carte-service-nom">Démoussage</span><span class="carte-service-court">Brossage, anti-mousse et hydrofuge, sans haute pression qui fragilise les tuiles.</span></span>
+        </a>
+      </li><li class="carte-service" data-survol="incline" data-survol-force="4">
+        <a href="/services#etancheite" data-libelle="Services">
+          <figure class="media carte-service-media" data-grok style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/service-etancheite-1168.webp" srcset="/assets/images/grok/service-etancheite-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 33vw" alt="" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+          <span class="carte-service-texte"><span class="carte-service-nom">Étanchéité</span><span class="carte-service-court">Membranes bitume SBS ou APP pour les toits plats, les terrasses et les faibles pentes.</span></span>
+        </a>
+      </li><li class="carte-service" data-survol="incline" data-survol-force="4">
+        <a href="/services#isolation" data-libelle="Services">
+          <figure class="media carte-service-media" data-grok style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/service-isolation-1168.webp" srcset="/assets/images/grok/service-isolation-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 33vw" alt="" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+          <span class="carte-service-texte"><span class="carte-service-nom">Isolation</span><span class="carte-service-court">Combles perdus, sous rampants ou par l&#39;extérieur : moins de chaleur perdue par le toit.</span></span>
+        </a>
+      </li><li class="carte-service" data-survol="incline" data-survol-force="4">
+        <a href="/services#zinguerie" data-libelle="Services">
+          <figure class="media carte-service-media" data-grok style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/service-zinguerie-1168.webp" srcset="/assets/images/grok/service-zinguerie-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 33vw" alt="" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+          <span class="carte-service-texte"><span class="carte-service-nom">Zinguerie</span><span class="carte-service-court">Solins, chéneaux, noues, bandes de rive : les jonctions où l&#39;eau entre en premier.</span></span>
+        </a>
+      </li><li class="carte-service" data-survol="incline" data-survol-force="4">
+        <a href="/services#gouttieres" data-libelle="Services">
+          <figure class="media carte-service-media" data-grok style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/service-gouttieres-1168.webp" srcset="/assets/images/grok/service-gouttieres-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 33vw" alt="" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+          <span class="carte-service-texte"><span class="carte-service-nom">Gouttières</span><span class="carte-service-court">Zinc, aluminium laqué, PVC ou cuivre, posés, réparés et entretenus.</span></span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="tempete" id="tempete" data-moment data-scene data-effet="tempete" data-entete-cache aria-labelledby="tempete-titre">
+  <div class="tempete-cadre" data-collant>
+    <div class="tempete-ciel" aria-hidden="true"><span class="ciel ciel--calme"></span><span class="ciel ciel--orage"></span><span class="ciel ciel--eclaircie"></span></div>
+    <svg class="tempete-nuages" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" data-audit-ignorer>
+      <g class="nuages nuages--clairs"><g class="nuage" data-x="120"><path transform="translate(0 150) scale(1)" d="M0 40 q10 -38 52 -30 q22 -34 66 -14 q42 -16 58 22 q36 2 30 34 H0 Z"/></g><g class="nuage" data-x="620"><path transform="translate(0 90) scale(1.3)" d="M0 40 q10 -38 52 -30 q22 -34 66 -14 q42 -16 58 22 q36 2 30 34 H0 Z"/></g><g class="nuage" data-x="1100"><path transform="translate(0 190) scale(0.9)" d="M0 40 q10 -38 52 -30 q22 -34 66 -14 q42 -16 58 22 q36 2 30 34 H0 Z"/></g><g class="nuage" data-x="1500"><path transform="translate(0 120) scale(1.1)" d="M0 40 q10 -38 52 -30 q22 -34 66 -14 q42 -16 58 22 q36 2 30 34 H0 Z"/></g></g>
+      <g class="nuages nuages--sombres"><g class="nuage" data-x="40"><path transform="translate(0 110) scale(2.2)" d="M0 40 q10 -38 52 -30 q22 -34 66 -14 q42 -16 58 22 q36 2 30 34 H0 Z"/></g><g class="nuage" data-x="520"><path transform="translate(0 60) scale(2.6)" d="M0 40 q10 -38 52 -30 q22 -34 66 -14 q42 -16 58 22 q36 2 30 34 H0 Z"/></g><g class="nuage" data-x="980"><path transform="translate(0 130) scale(2.1)" d="M0 40 q10 -38 52 -30 q22 -34 66 -14 q42 -16 58 22 q36 2 30 34 H0 Z"/></g><g class="nuage" data-x="1420"><path transform="translate(0 70) scale(2.4)" d="M0 40 q10 -38 52 -30 q22 -34 66 -14 q42 -16 58 22 q36 2 30 34 H0 Z"/></g></g>
+    </svg>
+    <canvas class="tempete-pluie" aria-hidden="true" data-audit-ignorer></canvas>
+    <svg class="tempete-maison" viewBox="110 80 900 560" preserveAspectRatio="xMidYMax meet" aria-hidden="true" data-visuel>
+  <g class="t-soleil-g"><circle class="t-soleil" cx="660" cy="300" r="62"/></g>
+  <path class="t-sol" d="M0 600 H1000 V640 H0 Z"/>
+  <g class="t-arbre" transform="translate(935 600)"><g class="t-arbre-tige"><path class="t-tronc" d="M-7 0 L-4 -150 L4 -150 L7 0 Z"/><circle class="t-feuillage" cx="0" cy="-185" r="62"/><circle class="t-feuillage t-feuillage--b" cx="-38" cy="-150" r="40"/><circle class="t-feuillage t-feuillage--b" cx="36" cy="-145" r="44"/></g></g>
+  <path class="t-mur t-mur--pignon" d="M160 600 V360 L290 200 L420 360 V600 Z"/>
+  <path class="t-mur" d="M420 360 H860 V600 H420 Z"/>
+  <path class="t-pierres" d="M440 400 H520 M560 430 H660 M700 410 H820 M460 470 H560 M620 500 H740 M780 470 H840 M440 540 H500 M540 560 H640 M690 545 H820 M190 420 H260 M300 450 H390 M200 520 H300 M330 560 H400"/>
+  <rect class="t-fenetre" x="240" y="400" width="100" height="74" rx="3"/>
+  <rect class="t-fenetre" x="470" y="410" width="90" height="80" rx="3"/>
+  <rect class="t-fenetre" x="720" y="410" width="90" height="80" rx="3"/>
+  <rect class="t-porte" x="600" y="470" width="70" height="130" rx="3"/>
+  <path class="t-ecran" d="M290 200 H730 L860 360 H420 Z"/>
+  <g class="t-liteaux"><line x1="290.0" y1="200" x2="730.0" y2="200"/><line x1="306.3" y1="220" x2="746.3" y2="220"/><line x1="322.5" y1="240" x2="762.5" y2="240"/><line x1="338.8" y1="260" x2="778.8" y2="260"/><line x1="355.0" y1="280" x2="795.0" y2="280"/><line x1="371.3" y1="300" x2="811.3" y2="300"/><line x1="387.5" y1="320" x2="827.5" y2="320"/><line x1="403.8" y1="340" x2="843.8" y2="340"/><line x1="420.0" y1="360" x2="860.0" y2="360"/></g>
+  <g class="t-tuiles"><g transform="translate(290.0 200)"><g class="tuile" data-t="rive" data-i="0"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(312.0 200)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(334.0 200)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(356.0 200)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(378.0 200)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(400.0 200)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(422.0 200)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(444.0 200)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(466.0 200)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(488.0 200)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(510.0 200)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(532.0 200)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(554.0 200)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(576.0 200)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(598.0 200)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(620.0 200)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(642.0 200)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(664.0 200)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(686.0 200)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(708.0 200)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(306.3 220)"><g class="tuile" data-t="rive" data-i="40"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(328.3 220)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(350.3 220)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(372.3 220)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(394.3 220)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(416.3 220)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(438.3 220)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(460.3 220)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(482.3 220)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(504.3 220)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(526.3 220)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(548.3 220)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(570.3 220)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(592.3 220)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(614.3 220)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(636.3 220)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(658.3 220)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(680.3 220)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(702.3 220)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(724.3 220)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(322.5 240)"><g class="tuile" data-t="rive" data-i="80"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(344.5 240)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(366.5 240)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(388.5 240)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(410.5 240)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(432.5 240)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(454.5 240)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(476.5 240)"><g class="tuile" data-t="mousse" data-i="87"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/><path class="mousse" d="M12.1 17 q3 -9 9 -7 q5 -5 9 1 q5 2 2 7 Z"/></g></g><g transform="translate(498.5 240)"><g class="tuile" data-t="mousse vole" data-i="88"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/><path class="mousse" d="M12.1 17 q3 -9 9 -7 q5 -5 9 1 q5 2 2 7 Z"/></g></g><g transform="translate(520.5 240)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(542.5 240)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(564.5 240)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(586.5 240)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(608.5 240)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(630.5 240)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(652.5 240)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(674.5 240)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(696.5 240)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(718.5 240)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(740.5 240)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(338.8 260)"><g class="tuile" data-t="rive" data-i="120"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(360.8 260)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(382.8 260)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(404.8 260)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(426.8 260)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(448.8 260)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(470.8 260)"><g class="tuile" data-t="mousse" data-i="126"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/><path class="mousse" d="M12.1 17 q3 -9 9 -7 q5 -5 9 1 q5 2 2 7 Z"/></g></g><g transform="translate(492.8 260)"><g class="tuile" data-t="mousse vole" data-i="127"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/><path class="mousse" d="M12.1 17 q3 -9 9 -7 q5 -5 9 1 q5 2 2 7 Z"/></g></g><g transform="translate(514.8 260)"><g class="tuile" data-t="mousse" data-i="128"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/><path class="mousse" d="M12.1 17 q3 -9 9 -7 q5 -5 9 1 q5 2 2 7 Z"/></g></g><g transform="translate(536.8 260)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(558.8 260)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(580.8 260)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(602.8 260)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(624.8 260)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(646.8 260)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(668.8 260)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(690.8 260)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(712.8 260)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(734.8 260)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(756.8 260)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(355.0 280)"><g class="tuile" data-t="rive" data-i="160"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(377.0 280)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(399.0 280)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(421.0 280)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(443.0 280)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(465.0 280)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(487.0 280)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(509.0 280)"><g class="tuile" data-t="mousse" data-i="167"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/><path class="mousse" d="M12.1 17 q3 -9 9 -7 q5 -5 9 1 q5 2 2 7 Z"/></g></g><g transform="translate(531.0 280)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(553.0 280)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(575.0 280)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(597.0 280)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(619.0 280)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(641.0 280)"><g class="tuile" data-t="mousse vole" data-i="173"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/><path class="mousse" d="M12.1 17 q3 -9 9 -7 q5 -5 9 1 q5 2 2 7 Z"/></g></g><g transform="translate(663.0 280)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(685.0 280)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(707.0 280)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(729.0 280)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(751.0 280)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(773.0 280)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(371.3 300)"><g class="tuile" data-t="rive" data-i="200"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(393.3 300)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(415.3 300)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(437.3 300)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(459.3 300)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(481.3 300)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(503.3 300)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(525.3 300)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(547.3 300)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(569.3 300)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(591.3 300)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(613.3 300)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(635.3 300)"><g class="tuile" data-t="mousse" data-i="212"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/><path class="mousse" d="M12.1 17 q3 -9 9 -7 q5 -5 9 1 q5 2 2 7 Z"/></g></g><g transform="translate(657.3 300)"><g class="tuile" data-t="mousse" data-i="213"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/><path class="mousse" d="M12.1 17 q3 -9 9 -7 q5 -5 9 1 q5 2 2 7 Z"/></g></g><g transform="translate(679.3 300)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(701.3 300)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(723.3 300)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(745.3 300)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(767.3 300)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(789.3 300)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(387.5 320)"><g class="tuile" data-t="rive" data-i="240"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(409.5 320)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(431.5 320)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(453.5 320)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(475.5 320)"><g class="tuile" data-t="mousse" data-i="244"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/><path class="mousse" d="M12.1 17 q3 -9 9 -7 q5 -5 9 1 q5 2 2 7 Z"/></g></g><g transform="translate(497.5 320)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(519.5 320)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(541.5 320)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(563.5 320)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(585.5 320)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(607.5 320)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(629.5 320)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(651.5 320)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(673.5 320)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(695.5 320)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(717.5 320)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(739.5 320)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(761.5 320)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(783.5 320)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(805.5 320)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(403.8 340)"><g class="tuile" data-t="rive" data-i="280"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(425.8 340)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(447.8 340)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(469.8 340)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(491.8 340)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(513.8 340)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(535.8 340)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(557.8 340)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(579.8 340)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(601.8 340)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(623.8 340)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(645.8 340)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(667.8 340)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(689.8 340)"><g class="tuile"><path class="tuile--c" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(711.8 340)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(733.8 340)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(755.8 340)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(777.8 340)"><g class="tuile"><path class="tuile--b" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(799.8 340)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g><g transform="translate(821.8 340)"><g class="tuile"><path class="tuile--a" d="M0 0 H22 L38.3 20 Q27.3 25 16.3 20 Z"/></g></g></g>
+  <path class="t-rive" d="M286 196 L418 364" />
+  <g class="t-cheminee"><path class="t-brique" d="M612 128 H662 V232 H612 Z"/><path class="t-solin" d="M604 226 H672 L680 240 H600 Z"/></g>
+  <g class="t-faitage"><g transform="translate(296 200)"><path class="faitiere" data-t="faitage" data-i="0" d="M0 2 Q13 -14 26 2 Z"/></g><g transform="translate(322 200)"><path class="faitiere" data-t="faitage" data-i="1" d="M0 2 Q13 -14 26 2 Z"/></g><g transform="translate(348 200)"><path class="faitiere" data-t="faitage" data-i="2" d="M0 2 Q13 -14 26 2 Z"/></g><g transform="translate(374 200)"><path class="faitiere" data-t="faitage" data-i="3" d="M0 2 Q13 -14 26 2 Z"/></g><g transform="translate(400 200)"><path class="faitiere" data-t="faitage" data-i="4" d="M0 2 Q13 -14 26 2 Z"/></g><g transform="translate(426 200)"><path class="faitiere" data-t="faitage" data-i="5" d="M0 2 Q13 -14 26 2 Z"/></g><g transform="translate(452 200)"><path class="faitiere" data-t="faitage" data-i="6" d="M0 2 Q13 -14 26 2 Z"/></g><g transform="translate(478 200)"><path class="faitiere" data-t="faitage" data-i="7" d="M0 2 Q13 -14 26 2 Z"/></g><g transform="translate(504 200)"><path class="faitiere" data-t="faitage" data-i="8" d="M0 2 Q13 -14 26 2 Z"/></g><g transform="translate(530 200)"><path class="faitiere" data-t="faitage" data-i="9" d="M0 2 Q13 -14 26 2 Z"/></g><g transform="translate(556 200)"><path class="faitiere" data-t="faitage" data-i="10" d="M0 2 Q13 -14 26 2 Z"/></g><g transform="translate(582 200)"><path class="faitiere" data-t="faitage" data-i="11" d="M0 2 Q13 -14 26 2 Z"/></g><g transform="translate(608 200)"><path class="faitiere" data-t="faitage" data-i="12" d="M0 2 Q13 -14 26 2 Z"/></g><g transform="translate(634 200)"><path class="faitiere" data-t="faitage" data-i="13" d="M0 2 Q13 -14 26 2 Z"/></g><g transform="translate(660 200)"><path class="faitiere" data-t="faitage" data-i="14" d="M0 2 Q13 -14 26 2 Z"/></g><g transform="translate(686 200)"><path class="faitiere" data-t="faitage" data-i="15" d="M0 2 Q13 -14 26 2 Z"/></g><g transform="translate(712 200)"><path class="faitiere" data-t="faitage" data-i="16" d="M0 2 Q13 -14 26 2 Z"/></g></g>
+  <g class="t-gouttiere-g" transform="translate(868 366)"><g class="t-gouttiere"><path d="M-470 -6 H6 Q10 6 0 10 H-470 Q-476 4 -470 -6 Z"/></g></g>
+  <path class="t-descente" d="M858 372 V600 H872 V372 Z"/>
+  <path class="t-bache" d="M300 204 H726 L852 356 H424 Z"/>
+</svg>
+    <div class="tempete-anemo" role="img" aria-label="Anémomètre : la vitesse du vent pendant la tempête">
+      <svg viewBox="0 0 200 116" aria-hidden="true">
+        <path class="anemo-fond" d="M20 100 A80 80 0 0 1 180 100"/>
+        <path class="anemo-jaune" d="M20 100 A80 80 0 0 1 180 100" pathLength="140" stroke-dasharray="30 140" stroke-dashoffset="-70"/>
+        <path class="anemo-rouge" d="M20 100 A80 80 0 0 1 180 100" pathLength="140" stroke-dasharray="40 140" stroke-dashoffset="-100"/>
+        <g class="anemo-aiguille-g" transform="translate(100 100)"><path class="anemo-aiguille" d="M-4 0 L0 -70 L4 0 Z"/><circle r="8" class="anemo-axe"/></g>
+      </svg>
+      <p class="anemo-valeur"><output class="anemo-chiffre" aria-hidden="true">0</output><span> km/h</span></p>
+    </div>
+    <div class="tempete-texte">
+      <h2 id="tempete-titre" class="tempete-titre">Ce que le vent fait à un toit</h2>
+      <ol class="tempete-etapes">
+        <li class="tempete-etape" data-etape="0"><span class="etape-vent">0 km/h</span><h3>Un jour ordinaire</h3></li><li class="tempete-etape" data-etape="1"><span class="etape-vent">70 à 80 km/h</span><h3>Le toit fragilisé lâche le premier</h3></li><li class="tempete-etape" data-etape="2"><span class="etape-vent">100 km/h</span><h3>Gouttière arrachée, seuil de l&#39;assurance</h3></li><li class="tempete-etape" data-etape="3"><span class="etape-vent">120 km/h</span><h3>La rive et le faîtage s&#39;envolent</h3></li><li class="tempete-etape" data-etape="4"><span class="etape-vent">48 h plus tard</span><h3>L&#39;éclaircie</h3></li>
+      </ol>
+      <div class="tempete-details">
+        <div class="tempete-detail" data-etape="0">
+          <p><strong class="detail-vent">0 km/h&nbsp;:</strong> La mousse retient l&#39;eau, quelques tuiles ont bougé : rien ne se voit depuis la rue.</p>
+        </div><div class="tempete-detail" data-etape="1">
+          <p><strong class="detail-vent">70 à 80 km/h&nbsp;:</strong> Mousse, âge, anciennes réparations : une couverture fatiguée peut céder dès ce premier coup de vent.</p>
+        </div><div class="tempete-detail" data-etape="2">
+          <p><strong class="detail-vent">100 km/h&nbsp;:</strong> Encombrées de feuilles, gouttières et chéneaux se tordent puis se décrochent. La garantie tempête couvre en général les vents de plus de 100 km/h.</p>
+        </div><div class="tempete-detail" data-etape="3">
+          <p><strong class="detail-vent">120 km/h&nbsp;:</strong> Les tuiles mal fixées partent à partir de 120 km/h, en commençant par les bords et le sommet : l&#39;écran de sous-toiture est à nu.</p>
+        </div><div class="tempete-detail" data-etape="4">
+          <p><strong class="detail-vent">48 h plus tard&nbsp;:</strong> Bâche de protection posée, diagnostic photographié pour votre assureur, devis de réparation définitive sous 48 h. Déclarez le sinistre sous 5 jours ouvrés.</p>
+          <p class="etape-actions"><a class="bouton" href="tel:+33130809875">Urgence : 01 30 80 98 75</a></p>
+        </div>
+      </div>
+      <p class="tempete-note">Repères publiés par AC Toiture pour l&#39;Île-de-France, qui compte en moyenne 3 tempêtes significatives par an.</p>
+    </div>
+  </div>
+</section>
+<section class="pack" id="entretien">
+  <div class="conteneur pack-grille">
+    <figure class="media pack-media" data-grok data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/accueil-pack-1600.webp" srcset="/assets/images/grok/accueil-pack-1024.webp 1024w, /assets/images/grok/accueil-pack-1168.webp 1168w, /assets/images/grok/accueil-pack-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 40vw" alt="Brosse de couvreur qui retire la mousse d&#39;une tuile en terre cuite" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <div class="pack-texte">
+      <p class="surtitre">Entretien</p>
+      <h2 data-anime="lignes">Le pack entretien 2026</h2>
+      <p class="pack-chiffre" data-anime><span class="grand-chiffre">30 %</span><span>de durée de vie en moins pour un toit jamais entretenu.</span></p>
+      <ul class="liste-coche" data-anime="cascade">
+        <li>Diagnostic complet et rapport photographié</li><li>Démoussage en deux passes : brossage, puis biocide à la lance</li><li>Traitement hydrofuge respirant, efficace 8 à 10 ans</li><li>Gouttières vidées, rincées, descentes contrôlées</li><li>Jusqu&#39;à 5 tuiles remplacées sans supplément</li><li>Rapport avant et après par e-mail, garantie repousse</li>
+      </ul>
+      <p class="pack-pratique">1 à 2 jours sur place, de mars à novembre. Conseillé tous les 5 à 8 ans. Prix sur devis gratuit.</p>
+      <p><a href="/contact?besoin=entretien#diagnostic" class="bouton" data-libelle="Contact">Réserver mon diagnostic</a></p>
+    </div>
+  </div>
+</section>
+<section class="prix" id="prix">
+  <div class="conteneur">
+    <div class="tete-section tete-section--ligne">
+      <h2 data-anime="lignes">Des prix repères, avant même le devis</h2>
+      <p data-anime>Fourchettes publiées par AC Toiture pour l&#39;Île-de-France. Le devis écrit, daté et signé fait foi.</p>
+    </div>
+    <dl class="prix-grille" data-anime="cascade">
+      <div class="prix-item"><dt>Diagnostic et devis</dt><dd><span class="prix-montant" data-prix>Gratuits</span><span class="prix-detail">Sur visite du toit, sans engagement</span></dd></div><div class="prix-item"><dt>Réparation ponctuelle</dt><dd><span class="prix-montant" data-prix>150 à 600 €</span><span class="prix-detail">Quelques tuiles, un solin, un joint de fenêtre de toit</span></dd></div><div class="prix-item"><dt>Bâchage d&#39;urgence</dt><dd><span class="prix-montant" data-prix>200 à 500 €</span><span class="prix-detail">Bâche de protection posée sous 24 à 48 h</span></dd></div><div class="prix-item"><dt>Réfection complète</dt><dd><span class="prix-montant" data-prix>≈ 150 €/m²</span><span class="prix-detail">Hors isolation, avant aides</span></dd></div>
+    </dl>
+    <p class="prix-note">Prix avant aides. Une réfection est conseillée plutôt qu&#39;un entretien au-delà de 20 % de tuiles fissurées.</p>
+  </div>
+</section>
+<section class="methode" id="methode">
+  <div class="conteneur">
+    <div class="tete-section">
+      <h2 data-anime="lignes">Comment se passe un chantier</h2>
+      <p data-anime>Le même interlocuteur, de votre premier appel à la remise des garanties.</p>
+    </div>
+    <div class="methode-faitage" aria-hidden="true" data-visuel>
+      <svg viewBox="0 0 1200 120" preserveAspectRatio="none" data-fx="trace"><path d="M0 110 L240 40 L480 90 L720 30 L960 80 L1200 20" pathLength="1"/></svg>
+    </div>
+    <ol class="methode-etapes" data-anime="cascade">
+      <li><span class="methode-num" aria-hidden="true">1</span><h3>Vous appelez</h3><p>Par téléphone ou par le formulaire : un interlocuteur local, unique.</p></li><li><span class="methode-num" aria-hidden="true">2</span><h3>Diagnostic sur place</h3><p>Le toit est inspecté avant tout chiffrage, photos à l&#39;appui.</p></li><li><span class="methode-num" aria-hidden="true">3</span><h3>Devis détaillé par poste</h3><p>Remis sur place ou sous 48 h, écrit, daté et signé.</p></li><li><span class="methode-num" aria-hidden="true">4</span><h3>Travaux</h3><p>Chantier planifié, abords protégés, délais tenus, lieux laissés propres.</p></li><li><span class="methode-num" aria-hidden="true">5</span><h3>Réception</h3><p>Compte rendu photographié et garanties écrites.</p></li>
+    </ol>
+    <ul class="engagements" data-anime="cascade">
+      <li>Attestation décennale remise avant les travaux</li><li>Garantie de parfait achèvement 1 an, biennale 2 ans</li><li>Aucun démarchage à domicile</li><li>Diagnostic systématique avant chiffrage</li>
+    </ul>
+  </div>
+</section>
+<section class="zone" id="zone">
+  <div class="conteneur zone-grille">
+    <div class="zone-texte">
+      <h2 data-anime="lignes">Dans les Yvelines et toute l&#39;Île-de-France</h2>
+      <p data-anime>Le siège est aux Clayes-sous-Bois. Cinq points de rendez-vous rapprochent l&#39;équipe de l&#39;Essonne, des Hauts-de-Seine, du Val-de-Marne et de la Seine-et-Marne.</p>
+      <ul class="zone-liste">
+        <li><span class="zone-num zone-num--siege" aria-hidden="true">1</span><strong>Les Clayes-sous-Bois (78)</strong><span>Siège · 8 rue Tristan Bernard</span></li><li><span class="zone-num" aria-hidden="true">2</span><strong>Versailles (78)</strong><span>Point de rendez-vous · 28 rue des États Généraux</span></li><li><span class="zone-num" aria-hidden="true">3</span><strong>Clamart (92)</strong><span>Point de rendez-vous · 85 avenue Henri Barbusse</span></li><li><span class="zone-num" aria-hidden="true">4</span><strong>Paray-Vieille-Poste (91)</strong><span>Point de rendez-vous · 27 rue Maurice Moser</span></li><li><span class="zone-num" aria-hidden="true">5</span><strong>Saint-Maur-des-Fossés (94)</strong><span>Point de rendez-vous · 15 avenue du Maréchal Lyautey</span></li><li><span class="zone-num" aria-hidden="true">6</span><strong>Montévrain (77)</strong><span>Point de rendez-vous · 25 chemin des Malachais</span></li>
+      </ul>
+    </div>
+    <div class="zone-carte" aria-hidden="true" data-visuel>
+      <img src="/assets/images/carte-idf.svg" alt="" width="1000" height="805" loading="lazy">
+      <ul class="zone-points" data-anime="cascade">
+        <li class="zone-point zone-point--siege" style="--x:25.5%;--y:37.5%" data-repere>1</li><li class="zone-point" style="--x:32.6%;--y:39.4%" data-repere>2</li><li class="zone-point" style="--x:38.8%;--y:39.4%" data-repere>3</li><li class="zone-point" style="--x:43.3%;--y:47%" data-repere>4</li><li class="zone-point" style="--x:49.8%;--y:39.5%" data-repere>5</li><li class="zone-point" style="--x:61.6%;--y:32.8%" data-repere>6</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="questions" id="questions">
+  <div class="conteneur questions-grille">
+    <h2 data-anime="lignes">Les questions qu&#39;on nous pose</h2>
+    <div class="faq-liste">
+      <details class="faq-item"><summary>Le diagnostic est-il vraiment gratuit ?</summary><p>Oui. Le diagnostic et le devis sont gratuits et sans engagement : ils sont établis après une visite du toit.</p></details><details class="faq-item"><summary>Sous quel délai intervenez-vous en urgence ?</summary><p>Sous 24 à 48 heures après votre appel : bâche de protection, diagnostic photographié utile à l&#39;assureur, puis devis de réparation définitive.</p></details><details class="faq-item"><summary>Fuite ou condensation : comment faire la différence ?</summary><p>La condensation donne une humidité diffuse par temps froid. Une vraie fuite apparaît pendant ou juste après la pluie et laisse des auréoles jaunâtres.</p></details><details class="faq-item"><summary>Peut-on rester chez soi pendant les travaux ?</summary><p>En général, oui : les travaux de couverture se font par l&#39;extérieur.</p></details><details class="faq-item"><summary>Mon assurance prendra-t-elle en charge les dégâts ?</summary><p>Tempête, grêle et poids de la neige sont généralement couverts ; l&#39;usure normale et le manque d&#39;entretien ne le sont pas. Gardez une facture d&#39;entretien récente.</p></details><details class="faq-item"><summary>Êtes-vous assurés ?</summary><p>Oui, en garantie décennale : l&#39;attestation vous est remise avant le début des travaux.</p></details>
+    </div>
+  </div>
+</section>
+<section class="appel" id="appel" data-effet="eclaircie">
+  <figure class="media appel-media" data-grok style="--cadrage:50% 60%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-appel-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/accueil-appel-1280.webp" srcset="/assets/images/grok/accueil-appel-640.webp 640w, /assets/images/grok/accueil-appel-1280.webp 1280w, /assets/images/grok/accueil-appel-1920.webp 1920w, /assets/images/grok/accueil-appel-2560.webp 2560w" sizes="100vw" alt="Toits de tuiles d&#39;une ville des Yvelines au soleil couchant" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <span class="appel-orage" aria-hidden="true"></span>
+  <div class="conteneur appel-contenu">
+    <div class="appel-carte">
+      <h2 data-anime="lignes">Un doute sur votre toit ? On monte voir.</h2>
+      <p>Diagnostic gratuit sur place, devis détaillé sous 48 h, et une réponse claire sur ce qui doit être fait.</p>
+      <p class="appel-actions">
+        <a href="/contact#diagnostic" class="bouton" data-libelle="Contact">Demander un diagnostic gratuit</a>
+        <a class="bouton bouton--contour" href="tel:+33130809875">01 30 80 98 75</a>
+      </p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-entete-clair.png" alt="AC Toiture" width="300" height="207" loading="lazy">
+      <p>Couvreurs de père en fils, aux Clayes-sous-Bois. Rénovation, réparation, zinguerie et entretien de toiture dans les Yvelines et en Île-de-France.</p>
+      <p>8 rue Tristan Bernard, 78340 Les Clayes-sous-Bois<br><a href="tel:+33130809875">01 30 80 98 75</a><br><a href="mailto:contact@ac-toiture.fr">contact@ac-toiture.fr</a></p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/services" data-libelle="Services">Services</a></li><li><a href="/entretien-urgence" data-libelle="Entretien et urgence">Entretien et urgence</a></li><li><a href="/conseils" data-libelle="Conseils">Conseils</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Services</p>
+      <ul><li><a href="/services#renovation" data-libelle="Services">Rénovation de toiture</a></li><li><a href="/services#demoussage" data-libelle="Services">Démoussage</a></li><li><a href="/services#etancheite" data-libelle="Services">Étanchéité</a></li><li><a href="/services#isolation" data-libelle="Services">Isolation</a></li><li><a href="/services#zinguerie" data-libelle="Services">Zinguerie</a></li><li><a href="/services#gouttieres" data-libelle="Services">Gouttières</a></li></ul>
+    </div>
+    <div>
+      <p class="pied-titre">Pratique</p>
+      <ul>
+        <li>Urgence : intervention sous 24 à 48 h</li>
+        <li>Diagnostic et devis gratuits, sans engagement</li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales et politique de confidentialité : à compléter.</p>
+    <p>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé.</p>
+    <p>© AC Toiture · SIRET 984 740 555 00011</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33130809875">Appeler</a>
+  <a class="bouton" href="/contact#diagnostic" data-libelle="Contact">Diagnostic gratuit</a>
+</div>
+</body>
+</html>

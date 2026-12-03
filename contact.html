@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact et diagnostic gratuit · AC Toiture</title>
+<meta name="description" content="Demandez un diagnostic gratuit : devis détaillé sous 48 h. 01 30 80 98 75, 8 rue Tristan Bernard, Les Clayes-sous-Bois.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://ac-toiture-maquette.vercel.app/contact">
+<style>:root{--fond:#e9eef1;--texte:#14202b;--voile-fond:#d32a17;--ouverture-fond:#e9eef1;--menu-fond:#142230}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/archivo-expanded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AC Toiture">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Contact et diagnostic gratuit · AC Toiture">
+<meta property="og:description" content="Demandez un diagnostic gratuit : devis détaillé sous 48 h. 01 30 80 98 75, 8 rue Tristan Bernard, Les Clayes-sous-Bois.">
+<meta property="og:url" content="https://ac-toiture-maquette.vercel.app/contact">
+<meta property="og:image" content="https://ac-toiture-maquette.vercel.app/assets/partage/contact-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contact AC Toiture : diagnostic gratuit">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RoofingContractor","name":"AC Toiture","legalName":"ANDRE CALLEWAERT TOITURE","url":"https://ac-toiture-maquette.vercel.app/","telephone":"+33130809875","email":"contact@ac-toiture.fr","slogan":"Couvreurs de père en fils","address":{"@type":"PostalAddress","streetAddress":"8 rue Tristan Bernard","postalCode":"78340","addressLocality":"Les Clayes-sous-Bois","addressCountry":"FR"},"areaServed":["Yvelines","Hauts-de-Seine","Essonne","Val-de-Marne","Seine-et-Marne","Île-de-France"],"founder":{"@type":"Person","name":"André Callewaert"},"taxID":"FR56984740555","description":"Couvreur aux Clayes-sous-Bois : démoussage, réparation, zinguerie, gouttières, étanchéité, isolation et rénovation de toiture dans les Yvelines et en Île-de-France."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-blanc.png" alt="" width="300" height="207"><span data-voile-libelle>Contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="intro-toit" viewBox="0 0 600 300" aria-hidden="true"><path class="intro-toit-trait" d="M20 170 L128 22 L292 248 L520 92 L580 152" pathLength="1"/></svg>
+  <span class="intro-soleil" data-ouverture-objet></span>
+  <p class="ouverture-nom">AC Toiture</p>
+  <p class="ouverture-ligne">Couvreurs de père en fils</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="AC Toiture" data-libelle="Accueil">
+      <img src="/assets/images/logo-entete.png" alt="" width="300" height="207"><span class="visuellement-cache">AC Toiture</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/services" data-libelle="Services">Services</a></li><li><a href="/entretien-urgence" data-libelle="Entretien et urgence">Entretien et urgence</a></li><li><a href="/conseils" data-libelle="Conseils">Conseils</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#diagnostic" data-libelle="Contact">Diagnostic gratuit</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/services" class="menu-lien" data-libelle="Services">Services</a></li><li style="--i:2"><a href="/entretien-urgence" class="menu-lien" data-libelle="Entretien et urgence">Entretien et urgence</a></li><li style="--i:3"><a href="/conseils" class="menu-lien" data-libelle="Conseils">Conseils</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33130809875">Appeler 01 30 80 98 75</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ct-ouv" id="debut">
+  <div class="conteneur ct-grille">
+    <div class="ct-formulaire-col">
+      <p class="surtitre" data-anime>Contact</p>
+      <h1 data-anime="lignes">Demandez votre diagnostic gratuit</h1>
+      <p class="ct-intro masque-ecran-bas" data-anime>Trois questions, deux minutes : on vous rappelle pour fixer la visite. Devis détaillé sous 48 h.</p>
+      <p class="ct-info" data-info-cle data-anime>Devis sous 48 h. Urgence : <a href="tel:+33130809875" data-action-principale>01 30 80 98 75</a></p>
+      <form class="formulaire etapes-form" id="diagnostic" data-formulaire data-etapes action="#" novalidate data-iris-centre>
+        <p class="etapes-progres" aria-live="polite" data-etapes-progres hidden>Étape 1 sur 3</p>
+        <fieldset class="etape" data-etape="1">
+          <legend>Votre besoin</legend>
+          <p class="champ-titre" id="besoin-titre">De quoi avez-vous besoin ?</p>
+          <div class="choix" role="radiogroup" aria-labelledby="besoin-titre">
+            <label class="choix-puce"><input type="radio" name="besoin" value="urgence"><span>Fuite ou urgence</span></label><label class="choix-puce"><input type="radio" name="besoin" value="reparation" checked><span>Réparation</span></label><label class="choix-puce"><input type="radio" name="besoin" value="entretien"><span>Entretien et démoussage</span></label><label class="choix-puce"><input type="radio" name="besoin" value="renovation"><span>Rénovation de toiture</span></label><label class="choix-puce"><input type="radio" name="besoin" value="zinguerie"><span>Zinguerie et gouttières</span></label><label class="choix-puce"><input type="radio" name="besoin" value="etancheite"><span>Étanchéité, toit plat</span></label><label class="choix-puce"><input type="radio" name="besoin" value="isolation"><span>Isolation</span></label><label class="choix-puce"><input type="radio" name="besoin" value="question"><span>Une question</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="etape" data-etape="2">
+          <legend>Votre toit</legend>
+          <div class="champ"><label for="f-couverture">Votre toit est couvert en…</label>
+            <select id="f-couverture" name="couverture"><option value="tuile">Tuiles terre cuite</option><option value="beton">Tuiles béton</option><option value="ardoise">Ardoises</option><option value="plat">Toit plat</option><option value="inconnu">Je ne sais pas</option></select></div>
+          <div class="champ"><label for="f-commune">Commune</label><input id="f-commune" name="commune" autocomplete="address-level2" required></div>
+          <div class="champ"><label for="f-message">Ce que vous voyez (facultatif)</label><textarea id="f-message" name="message" rows="3"></textarea></div>
+        </fieldset>
+        <fieldset class="etape" data-etape="3">
+          <legend>Vos coordonnées</legend>
+          <div class="champs-duo">
+            <div class="champ"><label for="f-nom">Nom</label><input id="f-nom" name="nom" autocomplete="family-name" required></div>
+            <div class="champ"><label for="f-prenom">Prénom</label><input id="f-prenom" name="prenom" autocomplete="given-name"></div>
+          </div>
+          <div class="champs-duo">
+            <div class="champ"><label for="f-tel">Téléphone</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" required></div>
+            <div class="champ"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+          </div>
+          <p class="mention-donnees">Vos coordonnées servent uniquement à vous recontacter pour cette demande. Politique de confidentialité : à compléter.</p>
+          <button type="submit" class="bouton">Envoyer ma demande</button>
+          <p data-message-envoi data-texte="Demande simulée : rien n&#39;a été envoyé. Sur le site final, elle partira vers AC Toiture." role="status" tabindex="-1" hidden></p>
+        </fieldset>
+        <p class="etapes-nav" data-etapes-nav hidden>
+          <button type="button" class="bouton bouton--contour" data-etape-precedente>Retour</button>
+          <button type="button" class="bouton" data-etape-suivante>Continuer</button>
+        </p>
+      </form>
+    </div>
+    <aside class="ct-cote">
+      <figure class="media ct-media" data-grok style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/grok/contact-maison-1600.webp" srcset="/assets/images/grok/contact-maison-1024.webp 1024w, /assets/images/grok/contact-maison-1168.webp 1168w, /assets/images/grok/contact-maison-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 36vw" alt="Maison en meulière au toit de tuiles rouges un matin clair" width="1600" height="2000" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <div class="ct-recap" data-recap>
+        <p class="ct-recap-titre">Votre demande</p>
+        <dl>
+          <div><dt>Votre besoin</dt><dd data-recap-champ="besoin">Réparation</dd></div>
+          <div><dt>Votre toit est couvert en…</dt><dd data-recap-champ="couverture">Tuiles terre cuite</dd></div>
+          <div><dt>Commune</dt><dd data-recap-champ="commune" data-vide="À remplir">À remplir</dd></div>
+        </dl>
+      </div>
+      <p class="ct-urgence"><a href="tel:+33130809875">Urgence : 01 30 80 98 75</a></p>
+    </aside>
+  </div>
+</section>
+<section class="ct-infos" id="coordonnees">
+  <div class="conteneur ct-infos-grille">
+    <div class="carte-blanche">
+      <h2>Nous joindre</h2>
+      <p><a class="ct-gros" href="tel:+33130809875">01 30 80 98 75</a></p>
+      <p><a href="mailto:contact@ac-toiture.fr">contact@ac-toiture.fr</a></p>
+      <p>8 rue Tristan Bernard, 78340 Les Clayes-sous-Bois</p>
+      <p class="petite-note">Laissez un message en dehors des heures d&#39;ouverture : vous êtes rappelé à la reprise.</p>
+    </div>
+    <div class="carte-blanche">
+      <h2>Nos délais</h2>
+      <ul class="liste-coche"><li>Urgence : intervention sous 24 à 48 h</li><li>Devis détaillé : sur place ou sous 48 h</li><li>Diagnostic et devis gratuits, sans engagement</li></ul>
+    </div>
+    <div class="carte-blanche ct-zone">
+      <h2>Siège et points de rendez-vous</h2>
+      <ul class="zone-liste">
+        <li><span class="zone-num zone-num--siege" aria-hidden="true">1</span><strong>Les Clayes-sous-Bois (78)</strong><span>Siège · 8 rue Tristan Bernard</span></li><li><span class="zone-num" aria-hidden="true">2</span><strong>Versailles (78)</strong><span>Point de rendez-vous · 28 rue des États Généraux</span></li><li><span class="zone-num" aria-hidden="true">3</span><strong>Clamart (92)</strong><span>Point de rendez-vous · 85 avenue Henri Barbusse</span></li><li><span class="zone-num" aria-hidden="true">4</span><strong>Paray-Vieille-Poste (91)</strong><span>Point de rendez-vous · 27 rue Maurice Moser</span></li><li><span class="zone-num" aria-hidden="true">5</span><strong>Saint-Maur-des-Fossés (94)</strong><span>Point de rendez-vous · 15 avenue du Maréchal Lyautey</span></li><li><span class="zone-num" aria-hidden="true">6</span><strong>Montévrain (77)</strong><span>Point de rendez-vous · 25 chemin des Malachais</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-entete-clair.png" alt="AC Toiture" width="300" height="207" loading="lazy">
+      <p>Couvreurs de père en fils, aux Clayes-sous-Bois. Rénovation, réparation, zinguerie et entretien de toiture dans les Yvelines et en Île-de-France.</p>
+      <p>8 rue Tristan Bernard, 78340 Les Clayes-sous-Bois<br><a href="tel:+33130809875">01 30 80 98 75</a><br><a href="mailto:contact@ac-toiture.fr">contact@ac-toiture.fr</a></p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/services" data-libelle="Services">Services</a></li><li><a href="/entretien-urgence" data-libelle="Entretien et urgence">Entretien et urgence</a></li><li><a href="/conseils" data-libelle="Conseils">Conseils</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Services</p>
+      <ul><li><a href="/services#renovation" data-libelle="Services">Rénovation de toiture</a></li><li><a href="/services#demoussage" data-libelle="Services">Démoussage</a></li><li><a href="/services#etancheite" data-libelle="Services">Étanchéité</a></li><li><a href="/services#isolation" data-libelle="Services">Isolation</a></li><li><a href="/services#zinguerie" data-libelle="Services">Zinguerie</a></li><li><a href="/services#gouttieres" data-libelle="Services">Gouttières</a></li></ul>
+    </div>
+    <div>
+      <p class="pied-titre">Pratique</p>
+      <ul>
+        <li>Urgence : intervention sous 24 à 48 h</li>
+        <li>Diagnostic et devis gratuits, sans engagement</li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales et politique de confidentialité : à compléter.</p>
+    <p>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé.</p>
+    <p>© AC Toiture · SIRET 984 740 555 00011</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33130809875">Appeler</a>
+  <a class="bouton" href="/contact#diagnostic" data-libelle="Contact">Diagnostic gratuit</a>
+</div>
+</body>
+</html>

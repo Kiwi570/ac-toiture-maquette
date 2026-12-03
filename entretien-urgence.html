@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Entretien et urgence toiture : fuite, tempête, pack entretien · AC Toiture</title>
+<meta name="description" content="Fuite ou tempête : les bons réflexes et une intervention sous 24 à 48 h. Le pack entretien 2026 et le calendrier d&#39;un toit en bonne santé.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://ac-toiture-maquette.vercel.app/entretien-urgence">
+<style>:root{--fond:#e9eef1;--texte:#14202b;--voile-fond:#d32a17;--ouverture-fond:#e9eef1;--menu-fond:#142230}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/archivo-expanded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AC Toiture">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Entretien et urgence toiture : fuite, tempête, pack entretien · AC Toiture">
+<meta property="og:description" content="Fuite ou tempête : les bons réflexes et une intervention sous 24 à 48 h. Le pack entretien 2026 et le calendrier d&#39;un toit en bonne santé.">
+<meta property="og:url" content="https://ac-toiture-maquette.vercel.app/entretien-urgence">
+<meta property="og:image" content="https://ac-toiture-maquette.vercel.app/assets/partage/entretien-urgence-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Urgence toiture AC Toiture : toits sous l&#39;orage">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RoofingContractor","name":"AC Toiture","legalName":"ANDRE CALLEWAERT TOITURE","url":"https://ac-toiture-maquette.vercel.app/","telephone":"+33130809875","email":"contact@ac-toiture.fr","slogan":"Couvreurs de père en fils","address":{"@type":"PostalAddress","streetAddress":"8 rue Tristan Bernard","postalCode":"78340","addressLocality":"Les Clayes-sous-Bois","addressCountry":"FR"},"areaServed":["Yvelines","Hauts-de-Seine","Essonne","Val-de-Marne","Seine-et-Marne","Île-de-France"],"founder":{"@type":"Person","name":"André Callewaert"},"taxID":"FR56984740555","description":"Couvreur aux Clayes-sous-Bois : démoussage, réparation, zinguerie, gouttières, étanchéité, isolation et rénovation de toiture dans les Yvelines et en Île-de-France."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-blanc.png" alt="" width="300" height="207"><span data-voile-libelle>Entretien et urgence</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="intro-toit" viewBox="0 0 600 300" aria-hidden="true"><path class="intro-toit-trait" d="M20 170 L128 22 L292 248 L520 92 L580 152" pathLength="1"/></svg>
+  <span class="intro-soleil" data-ouverture-objet></span>
+  <p class="ouverture-nom">AC Toiture</p>
+  <p class="ouverture-ligne">Couvreurs de père en fils</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="AC Toiture" data-libelle="Accueil">
+      <img src="/assets/images/logo-entete.png" alt="" width="300" height="207"><span class="visuellement-cache">AC Toiture</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/services" data-libelle="Services">Services</a></li><li><a href="/entretien-urgence" data-libelle="Entretien et urgence" aria-current="page">Entretien et urgence</a></li><li><a href="/conseils" data-libelle="Conseils">Conseils</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#diagnostic" data-libelle="Contact">Diagnostic gratuit</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/services" class="menu-lien" data-libelle="Services">Services</a></li><li style="--i:2"><a href="/entretien-urgence" class="menu-lien" data-libelle="Entretien et urgence" aria-current="page">Entretien et urgence</a></li><li style="--i:3"><a href="/conseils" class="menu-lien" data-libelle="Conseils">Conseils</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33130809875">Appeler 01 30 80 98 75</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="urg-ouv ecran" id="debut">
+  <div class="urg-ouv-texte">
+    <p class="surtitre" data-anime>Entretien et urgence</p>
+    <h1 data-anime="lignes">Fuite, tempête : on vient vite.</h1>
+    <p class="urg-ouv-intro masque-ecran-bas" data-anime>Bâche de protection, diagnostic photographié pour votre assureur, puis devis de réparation définitive sous 48 h.</p>
+    <p class="urg-numero" data-anime><a href="tel:+33130809875" data-action-principale aria-label="Appeler l&#39;urgence 01 30 80 98 75">01 30 80 98 75</a></p>
+    <p class="urg-info" data-info-cle data-anime>Intervention sous 24 à 48 h</p>
+    <p class="urg-message masque-ecran-bas" data-anime>Hors des heures d&#39;ouverture, laissez un message : vous êtes rappelé à la reprise.</p>
+  </div>
+  <div class="urg-ouv-image" data-iris-centre>
+    <figure class="media urg-media" data-grok style="--cadrage:62% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/urgence-ouverture-mobile-640.webp 640w" sizes="(max-width: 760px) 100vw, 55vw">
+    <img src="/assets/images/grok/urgence-ouverture-1280.webp" srcset="/assets/images/grok/urgence-ouverture-640.webp 640w, /assets/images/grok/urgence-ouverture-1280.webp 1280w, /assets/images/grok/urgence-ouverture-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 55vw" alt="Toits de tuiles sous un ciel d&#39;orage, pluie battante" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <canvas class="urg-pluie" aria-hidden="true" data-effet="averse" data-audit-ignorer></canvas>
+  </div>
+</section>
+<section class="urg-fuite" id="fuite">
+  <div class="conteneur">
+    <div class="tete-section">
+      <h2 data-anime="lignes">Votre toit fuit : six réflexes</h2>
+      <p data-anime>En attendant notre passage, ces gestes limitent les dégâts et facilitent votre dossier d&#39;assurance.</p>
+    </div>
+    <ol class="reflexes" data-anime="cascade">
+      <li class="reflexe--non"><span class="reflexe-num" aria-hidden="true">1</span><h3>Ne montez pas sur le toit</h3><p>Toit glissant, éléments instables : laissez la hauteur à un couvreur équipé.</p></li><li class=""><span class="reflexe-num" aria-hidden="true">2</span><h3>Recueillez l&#39;eau</h3><p>Seaux sous les gouttes, bâches sur les meubles et les sols, et épongez régulièrement.</p></li><li class=""><span class="reflexe-num" aria-hidden="true">3</span><h3>Coupez le courant de la zone</h3><p>Si l&#39;eau approche d&#39;un luminaire, d&#39;une prise ou du tableau électrique.</p></li><li class=""><span class="reflexe-num" aria-hidden="true">4</span><h3>Photographiez les dégâts</h3><p>Sous plusieurs angles, avec la date et l&#39;heure, avant de nettoyer : votre assureur en aura besoin.</p></li><li class=""><span class="reflexe-num" aria-hidden="true">5</span><h3>Faites poser une bâche</h3><p>Une protection provisoire, posée par un couvreur, le temps du diagnostic complet.</p></li><li class="reflexe--non"><span class="reflexe-num" aria-hidden="true">6</span><h3>Ne colmatez pas vous-même</h3><p>Ni mastic ni ruban adhésif, et n&#39;attendez pas que « ça sèche ».</p></li>
+    </ol>
+  </div>
+</section>
+<section class="urg-tempete" id="tempete">
+  <div class="conteneur urg-tempete-grille">
+    <div>
+      <h2 data-anime="lignes">Après une tempête</h2>
+      <p data-anime>Après un coup de vent, AC Toiture reçoit environ trois fois plus d&#39;appels qu&#39;un jour normal. Voici quoi regarder, et quoi déclarer.</p>
+      <h3 class="sous-titre">Ce qu&#39;on regarde en premier</h3>
+      <dl class="paires"><div><dt>Tuiles de faîtage et de rive</dt><dd>Les premières emportées : une tuile manquante expose l&#39;écran de sous-toiture ou la charpente.</dd></div><div><dt>Gouttières et chéneaux</dt><dd>Arrachés ou tordus, surtout s&#39;ils étaient encombrés de feuilles.</dd></div><div><dt>Un faîtage qui « gondole »</dt><dd>Signe d&#39;une possible déformation de la charpente : à faire vérifier en priorité.</dd></div><div><dt>Depuis le sol, aux jumelles</dt><dd>Tuiles déplacées ou fissurées, mousse dense, solin décollé : notez ce que vous voyez.</dd></div></dl>
+    </div>
+    <div class="assurance" data-anime>
+      <div class="assurance-col assurance-col--oui"><h3>Généralement couvert</h3><ul><li>Tempête : vents de plus de 100 km/h en général</li><li>Grêle</li><li>Poids de la neige : 30 cm pèsent 90 à 150 kg/m²</li></ul></div>
+      <div class="assurance-col assurance-col--non"><h3>Généralement pas couvert</h3><ul><li>L&#39;usure normale</li><li>Le manque d&#39;entretien</li></ul></div>
+      <p class="assurance-conseil">Gardez une facture d&#39;entretien récente, et déclarez le sinistre dans le délai de votre contrat (5 jours ouvrés en général), de préférence par lettre recommandée.</p>
+    </div>
+  </div>
+</section>
+<section class="urg-pack" id="pack">
+  <div class="conteneur">
+    <div class="urg-pack-tete">
+      <div>
+        <p class="surtitre">Entretien</p>
+        <h2 data-anime="lignes">Le pack entretien 2026</h2>
+        <p data-anime>Un entretien professionnel complet tous les 5 à 8 ans : un toit jamais entretenu peut perdre 30 % de sa durée de vie.</p>
+      </div>
+      <figure class="media urg-pack-media" data-grok data-fx="zoom" style="--cadrage:50% 50%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/grok/entretien-gouttiere-1600.webp" srcset="/assets/images/grok/entretien-gouttiere-1024.webp 1024w, /assets/images/grok/entretien-gouttiere-1168.webp 1168w, /assets/images/grok/entretien-gouttiere-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 30vw" alt="Main gantée qui retire les feuilles d&#39;une gouttière en zinc" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    </div>
+    <h3 class="sous-titre">Ce qui est compris</h3>
+    <ul class="pack-cases" data-anime="cascade"><li><strong>Diagnostic complet</strong><span>Rapport photographié, inclus sans supplément.</span></li><li><strong>Démoussage en deux étapes</strong><span>Nettoyage mécanique, puis biocide appliqué à la lance.</span></li><li><strong>Traitement hydrofuge</strong><span>Respirant, d&#39;une efficacité de 8 à 10 ans.</span></li><li><strong>Gouttières</strong><span>Décompactées, rincées, descentes contrôlées.</span></li><li><strong>Tuiles remplacées</strong><span>Jusqu&#39;à 5 incluses ; au-delà, devis complémentaire.</span></li><li><strong>Rapport et garantie</strong><span>Rapport avant et après par e-mail, garantie repousse de la mousse.</span></li></ul>
+    <h3 class="sous-titre">Comment ça se passe</h3>
+    <ol class="deroule" data-anime="cascade"><li><strong>Vous appelez</strong><span>Ou le formulaire, en deux minutes.</span></li><li><strong>Diagnostic sur place</strong><span>Le toit est inspecté, photos à l&#39;appui.</span></li><li><strong>Devis</strong><span>Remis sur place ou sous 48 h.</span></li><li><strong>Intervention</strong><span>1 à 2 jours ; environ une journée sous 150 m².</span></li><li><strong>Rapport</strong><span>Envoyé sous 48 h.</span></li></ol>
+    <div class="urg-pack-bas">
+      <div class="carte-blanche">
+        <h3>Bon à savoir</h3>
+        <ul class="liste-coche"><li>Interventions de mars à novembre : l&#39;hydrofuge demande plus de 5 °C et un toit sec.</li><li>Tout se fait par l&#39;extérieur : pas besoin de vider les combles.</li><li>Au-delà de 20 % de tuiles fissurées, ou si la charpente est abîmée, une réfection est conseillée plutôt qu&#39;un entretien.</li></ul>
+      </div>
+      <div class="urg-pack-action">
+        <p>Prix sur devis, après un diagnostic gratuit et sans engagement.</p>
+        <p><a href="/contact?besoin=entretien#diagnostic" class="bouton" data-libelle="Contact">Réserver mon diagnostic</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="urg-calendrier" id="calendrier">
+  <div class="conteneur">
+    <div class="tete-section">
+      <h2 data-anime="lignes">Le calendrier d&#39;un toit en bonne santé</h2>
+      <p data-anime>Ce que vous pouvez surveiller vous-même, et quand passer la main.</p>
+    </div>
+    <ol class="saisons" data-anime="cascade">
+      <li class="saison saison--0"><span class="saison-pictogramme" aria-hidden="true"></span><h3>Automne</h3><p>Videz gouttières et chéneaux, jetez un œil à la couverture depuis le sol.</p></li><li class="saison saison--1"><span class="saison-pictogramme" aria-hidden="true"></span><h3>Novembre</h3><p>Vérifiez solins et joints des fenêtres de toit avant l&#39;hiver.</p></li><li class="saison saison--2"><span class="saison-pictogramme" aria-hidden="true"></span><h3>Printemps</h3><p>Faites le bilan de l&#39;hiver ; traitement anti-mousse si besoin.</p></li><li class="saison saison--3"><span class="saison-pictogramme" aria-hidden="true"></span><h3>Tous les 3 à 5 ans</h3><p>Un diagnostic complet par un professionnel.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="fin-urgence" id="fin">
+  <div class="conteneur fin-urgence-grille">
+    <h2 data-anime="lignes">Fuite en cours ?</h2>
+    <p>Appelez : bâche posée sous 24 à 48 h.</p>
+    <p><a class="bouton" href="tel:+33130809875">Appeler 01 30 80 98 75</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-entete-clair.png" alt="AC Toiture" width="300" height="207" loading="lazy">
+      <p>Couvreurs de père en fils, aux Clayes-sous-Bois. Rénovation, réparation, zinguerie et entretien de toiture dans les Yvelines et en Île-de-France.</p>
+      <p>8 rue Tristan Bernard, 78340 Les Clayes-sous-Bois<br><a href="tel:+33130809875">01 30 80 98 75</a><br><a href="mailto:contact@ac-toiture.fr">contact@ac-toiture.fr</a></p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/services" data-libelle="Services">Services</a></li><li><a href="/entretien-urgence" data-libelle="Entretien et urgence" aria-current="page">Entretien et urgence</a></li><li><a href="/conseils" data-libelle="Conseils">Conseils</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Services</p>
+      <ul><li><a href="/services#renovation" data-libelle="Services">Rénovation de toiture</a></li><li><a href="/services#demoussage" data-libelle="Services">Démoussage</a></li><li><a href="/services#etancheite" data-libelle="Services">Étanchéité</a></li><li><a href="/services#isolation" data-libelle="Services">Isolation</a></li><li><a href="/services#zinguerie" data-libelle="Services">Zinguerie</a></li><li><a href="/services#gouttieres" data-libelle="Services">Gouttières</a></li></ul>
+    </div>
+    <div>
+      <p class="pied-titre">Pratique</p>
+      <ul>
+        <li>Urgence : intervention sous 24 à 48 h</li>
+        <li>Diagnostic et devis gratuits, sans engagement</li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales et politique de confidentialité : à compléter.</p>
+    <p>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé.</p>
+    <p>© AC Toiture · SIRET 984 740 555 00011</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33130809875">Appeler</a>
+  <a class="bouton" href="/contact#diagnostic" data-libelle="Contact">Diagnostic gratuit</a>
+</div>
+</body>
+</html>

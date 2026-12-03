@@ -1,0 +1,235 @@
+{
+ "renovation": {
+  "titre": "Rénovation de toiture",
+  "texte": "La réfection complète suit toujours le même ordre, du diagnostic à la remise des garanties. Pour une maison de 150 m², comptez 2 à 4 semaines de chantier.",
+  "etapes": [
+   {
+    "nom": "Diagnostic et devis",
+    "quand": "avant le chantier",
+    "de": 0,
+    "a": 0,
+    "detail": "Inspection, rapport photos, vérification des règles d'urbanisme (PLU)."
+   },
+   {
+    "nom": "Installation et sécurisation",
+    "quand": "jours 1 et 2",
+    "de": 1,
+    "a": 2,
+    "detail": "Échafaudages, protection des abords."
+   },
+   {
+    "nom": "Dépose de l'ancienne couverture",
+    "quand": "jours 2 à 4",
+    "de": 2,
+    "a": 4,
+    "detail": "Tri et évacuation des déchets."
+   },
+   {
+    "nom": "Charpente, si nécessaire",
+    "quand": "selon l'état",
+    "de": 3,
+    "a": 5,
+    "detail": "Jusqu'à 20 à 40 % du budget si la structure est très dégradée."
+   },
+   {
+    "nom": "Écran sous-toiture et lattage",
+    "quand": "jours 4 à 8",
+    "de": 4,
+    "a": 8,
+    "detail": "Écran respirant, contre-liteaux et liteaux."
+   },
+   {
+    "nom": "Pose de la couverture",
+    "quand": "jours 6 à 12",
+    "de": 6,
+    "a": 12,
+    "detail": "Tuiles ou ardoises, rang par rang."
+   },
+   {
+    "nom": "Zinguerie et finitions",
+    "quand": "jours 10 à 14",
+    "de": 10,
+    "a": 14,
+    "detail": "Solins, gouttières, nettoyage, remise des garanties."
+   }
+  ],
+  "signes": [
+   "Plus de 20 % de tuiles fissurées",
+   "Mousse sur plus de 40 % de la surface",
+   "Une toiture de plus de 30 ans"
+  ],
+  "signesTitre": "Quand faut-il refaire plutôt qu'entretenir ?",
+  "budget": [
+   [
+    "Réfection simple, 100 m²",
+    "10 000 à 18 000 €"
+   ],
+   [
+    "Réfection complète en ardoise, 100 m²",
+    "20 000 à 35 000 €"
+   ],
+   [
+    "Avec isolation par l'extérieur, 100 m²",
+    "30 000 à 50 000 €"
+   ]
+  ],
+  "budgetNote": "Repères Île-de-France publiés par AC Toiture, avant aides."
+ },
+ "materiaux": {
+  "titre": "Ardoise ou tuile ?",
+  "texte": "Le choix dépend d'abord de la pente, de la charpente et des règles d'urbanisme de votre commune, puis du budget. Sur un siècle, l'ardoise revient souvent moins cher malgré son prix de départ.",
+  "lignes": [
+   [
+    "Durée de vie",
+    "100 à 150 ans",
+    "50 à 100 ans"
+   ],
+   [
+    "Prix fourni posé",
+    "65 à 130 €/m²",
+    "30 à 70 €/m²"
+   ],
+   [
+    "Poids",
+    "25 à 40 kg/m²",
+    "35 à 70 kg/m²"
+   ],
+   [
+    "Pose de 100 m²",
+    "4 à 7 jours",
+    "2 à 4 jours"
+   ],
+   [
+    "Entretien",
+    "Très peu",
+    "Démoussage tous les 5 à 8 ans"
+   ],
+   [
+    "Réparation à l'unité",
+    "15 à 25 € l'ardoise",
+    "8 à 18 € la tuile"
+   ]
+  ],
+  "colonnes": [
+   "",
+   "Ardoise naturelle",
+   "Tuile terre cuite"
+  ],
+  "note": "Repères indicatifs ; la pente minimale et le matériau autorisé se vérifient au diagnostic."
+ },
+ "demoussage": {
+  "titre": "Démoussage",
+  "texte": "La mousse retient l'eau de pluie et garde les tuiles humides : elles se fissurent, deviennent poreuses, et le toit perd son étanchéité.",
+  "passes": [
+   [
+    "Brossage",
+    "Les mousses épaisses sont retirées à la brosse, à la main."
+   ],
+   [
+    "Basse pression",
+    "Un rinçage doux, jamais la haute pression qui fragilise les tuiles."
+   ],
+   [
+    "Anti-mousse",
+    "Le traitement élimine les micro-organismes et limite leur retour."
+   ],
+   [
+    "Hydrofuge",
+    "Il renforce l'imperméabilité des tuiles, quand c'est utile."
+   ]
+  ],
+  "frequence": "Tous les 5 à 10 ans, plus souvent près des arbres ou dans les zones humides.",
+  "lien": "Voir le pack entretien 2026"
+ },
+ "etancheite": {
+  "titre": "Étanchéité",
+  "texte": "Pour les toits plats, les toitures-terrasses et les faibles pentes, où l'eau s'écoule lentement : des membranes de bitume soudées entre elles forment une surface continue.",
+  "points": [
+   "Pose sur un support propre et stable",
+   "Membranes soudées ou collées, en une ou plusieurs couches",
+   "Relevés d'étanchéité contre les murs et les acrotères",
+   "Contrôle régulier des évacuations et des raccords"
+  ],
+  "membranes": [
+   [
+    "Bitume élastomère (SBS)",
+    "Souple et résistant aux écarts de température."
+   ],
+   [
+    "Bitume plastomère (APP)",
+    "Résistant aux UV et aux fortes chaleurs."
+   ]
+  ]
+ },
+ "isolation": {
+  "titre": "Isolation",
+  "texte": "Moins de chaleur perdue par le toit : plus chaud l'hiver, plus frais l'été, et un logement mieux classé.",
+  "techniques": [
+   [
+    "Combles perdus",
+    "L'isolant est posé directement sur le plancher des combles."
+   ],
+   [
+    "Sous toiture",
+    "Entre les chevrons ou sous la charpente, pour des combles aménagés."
+   ],
+   [
+    "Par l'extérieur (sarking)",
+    "Au-dessus de la charpente, lors d'une réfection : 80 à 150 €/m²."
+   ]
+  ],
+  "isolants": "Laine de verre, laine de roche, fibre de bois, ouate de cellulose ou liège, selon la configuration du toit.",
+  "aides": "Les aides (MaPrimeRénov', CEE, éco-PTZ, TVA à 5,5 %) exigent une entreprise RGE : AC Toiture précise son statut au devis pour les travaux concernés."
+ },
+ "zinguerie": {
+  "titre": "Zinguerie et gouttières",
+  "texte": "Les pièces métalliques du toit évacuent l'eau et protègent les jonctions, là où les infiltrations commencent.",
+  "elements": [
+   [
+    "Gouttières et descentes",
+    "Elles récupèrent l'eau du toit et la mènent au sol."
+   ],
+   [
+    "Chéneaux",
+    "Ils collectent l'eau sur certaines toitures."
+   ],
+   [
+    "Solins et raccords",
+    "Étanchéité contre les murs, les cheminées et les fenêtres de toit."
+   ],
+   [
+    "Bandes de rive et d'égout",
+    "Elles protègent les bords du toit."
+   ]
+  ],
+  "gouttTitre": "Quel matériau pour vos gouttières ?",
+  "colonnes": [
+   "Matériau",
+   "Durée de vie",
+   "Prix posé"
+  ],
+  "goutt": [
+   [
+    "Zinc",
+    "50 à 80 ans",
+    "30 à 60 €/ml"
+   ],
+   [
+    "Aluminium laqué",
+    "40 à 60 ans",
+    "20 à 40 €/ml"
+   ],
+   [
+    "PVC",
+    "20 à 30 ans",
+    "8 à 20 €/ml"
+   ],
+   [
+    "Cuivre",
+    "80 à 100 ans",
+    "50 à 80 €/ml"
+   ]
+  ],
+  "gouttNote": "Ne mélangez pas zinc et aluminium : ils se corrodent l'un l'autre. Nettoyage au moins une fois par an, à l'automne."
+ }
+}

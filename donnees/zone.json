@@ -1,0 +1,56 @@
+[
+ {
+  "id": "clayes",
+  "ville": "Les Clayes-sous-Bois",
+  "dep": "78",
+  "adresse": "8 rue Tristan Bernard",
+  "role": "Siège",
+  "x": 25.5,
+  "y": 37.5
+ },
+ {
+  "id": "versailles",
+  "ville": "Versailles",
+  "dep": "78",
+  "adresse": "28 rue des États Généraux",
+  "role": "Point de rendez-vous",
+  "x": 32.6,
+  "y": 39.4
+ },
+ {
+  "id": "clamart",
+  "ville": "Clamart",
+  "dep": "92",
+  "adresse": "85 avenue Henri Barbusse",
+  "role": "Point de rendez-vous",
+  "x": 38.8,
+  "y": 39.4
+ },
+ {
+  "id": "paray",
+  "ville": "Paray-Vieille-Poste",
+  "dep": "91",
+  "adresse": "27 rue Maurice Moser",
+  "role": "Point de rendez-vous",
+  "x": 43.3,
+  "y": 47.0
+ },
+ {
+  "id": "saint-maur",
+  "ville": "Saint-Maur-des-Fossés",
+  "dep": "94",
+  "adresse": "15 avenue du Maréchal Lyautey",
+  "role": "Point de rendez-vous",
+  "x": 49.8,
+  "y": 39.5
+ },
+ {
+  "id": "montevrain",
+  "ville": "Montévrain",
+  "dep": "77",
+  "adresse": "25 chemin des Malachais",
+  "role": "Point de rendez-vous",
+  "x": 61.6,
+  "y": 32.8
+ }
+]

@@ -1,0 +1,315 @@
+{
+ "commun": {
+  "navigation": "Navigation principale",
+  "menu": "Menu",
+  "fermer": "Fermer",
+  "langueAutre": "Autre langue",
+  "actionEntete": "Diagnostic gratuit",
+  "appeler": "Appeler",
+  "sommaire": "Le site",
+  "confort": "Pratique",
+  "retourHaut": "Retour en haut",
+  "maquette": "Maquette de démonstration : formulaires simulés, rien n'est envoyé.",
+  "evitement": "Aller au contenu",
+  "mentionIa": "Illustration générée",
+  "pause": "Pause",
+  "lecture": "Lecture",
+  "introLigne": "Couvreurs de père en fils",
+  "piedSignature": "Couvreurs de père en fils, aux Clayes-sous-Bois. Rénovation, réparation, zinguerie et entretien de toiture dans les Yvelines et en Île-de-France.",
+  "piedServices": "Services",
+  "piedPratique": "Pratique",
+  "piedUrgence": "Urgence : intervention sous 24 à 48 h",
+  "piedDevis": "Diagnostic et devis gratuits, sans engagement",
+  "mentions": "Mentions légales et politique de confidentialité : à compléter."
+ },
+ "pages": {
+  "accueil": {
+   "titre": "AC Toiture : couvreur aux Clayes-sous-Bois, Yvelines et Île-de-France",
+   "description": "Couvreurs de père en fils : démoussage, réparation, zinguerie, gouttières, étanchéité, isolation et rénovation de toiture. Diagnostic gratuit, urgence sous 48 h.",
+   "nav": "Accueil",
+   "partageAlt": "AC Toiture, couvreur aux Clayes-sous-Bois : toit de tuiles sous un ciel qui s'éclaircit",
+   "accroche": "Votre toit tient bon, on y veille."
+  },
+  "services": {
+   "titre": "Services : rénovation, démoussage, zinguerie, étanchéité, isolation · AC Toiture",
+   "description": "Les six métiers d'AC Toiture, leurs étapes, leurs matériaux et des prix repères pour l'Île-de-France.",
+   "nav": "Services",
+   "partageAlt": "Services d'AC Toiture : couvreur au travail sur un toit de tuiles",
+   "accroche": "Six métiers, un seul interlocuteur."
+  },
+  "entretien-urgence": {
+   "titre": "Entretien et urgence toiture : fuite, tempête, pack entretien · AC Toiture",
+   "description": "Fuite ou tempête : les bons réflexes et une intervention sous 24 à 48 h. Le pack entretien 2026 et le calendrier d'un toit en bonne santé.",
+   "nav": "Entretien et urgence",
+   "partageAlt": "Urgence toiture AC Toiture : toits sous l'orage",
+   "accroche": "Fuite, tempête : on vient vite."
+  },
+  "conseils": {
+   "titre": "Conseils et glossaire de la toiture · AC Toiture",
+   "description": "Les guides d'AC Toiture et le glossaire de la toiture, de l'abergement à la zinguerie.",
+   "nav": "Conseils",
+   "partageAlt": "Conseils et glossaire de la toiture par AC Toiture",
+   "accroche": "Le toit, mot à mot."
+  },
+  "contact": {
+   "titre": "Contact et diagnostic gratuit · AC Toiture",
+   "description": "Demandez un diagnostic gratuit : devis détaillé sous 48 h. 01 30 80 98 75, 8 rue Tristan Bernard, Les Clayes-sous-Bois.",
+   "nav": "Contact",
+   "partageAlt": "Contact AC Toiture : diagnostic gratuit",
+   "accroche": "Diagnostic gratuit, devis sous 48 h."
+  },
+  "404": {
+   "titre": "Page introuvable · AC Toiture",
+   "description": "Cette page n'existe pas ou plus.",
+   "nav": "Page introuvable",
+   "partageAlt": "Page introuvable",
+   "accroche": "Page introuvable"
+  }
+ },
+ "accueil": {
+  "ouv": {
+   "surtitre": "Couvreurs de père en fils · Les Clayes-sous-Bois",
+   "titre1": "Votre toit tient bon,",
+   "titre2": "on y veille.",
+   "texte": "Démoussage, réparation, zinguerie, étanchéité, isolation et rénovation complète, dans les Yvelines et toute l'Île-de-France.",
+   "action": "Demander un diagnostic gratuit",
+   "soleilChiffre": "48 h",
+   "soleilTexte": "bâche posée en urgence",
+   "alt": "Toit de tuiles rouges d'une maison des Yvelines sous un ciel qui s'éclaircit après la pluie"
+  },
+  "services": {
+   "titre": "Six métiers, un seul interlocuteur",
+   "texte": "Du démoussage à la réfection complète, la même équipe inspecte, chiffre et travaille sur votre toit."
+  },
+  "tempete": {
+   "titre": "Ce que le vent fait à un toit",
+   "anemoLabel": "Anémomètre : la vitesse du vent pendant la tempête",
+   "e1": {
+    "vent": "0 km/h",
+    "titre": "Un jour ordinaire",
+    "texte": "La mousse retient l'eau, quelques tuiles ont bougé : rien ne se voit depuis la rue."
+   },
+   "e2": {
+    "vent": "70 à 80 km/h",
+    "titre": "Le toit fragilisé lâche le premier",
+    "texte": "Mousse, âge, anciennes réparations : une couverture fatiguée peut céder dès ce premier coup de vent."
+   },
+   "e3": {
+    "vent": "100 km/h",
+    "titre": "Gouttière arrachée, seuil de l'assurance",
+    "texte": "Encombrées de feuilles, gouttières et chéneaux se tordent puis se décrochent. La garantie tempête couvre en général les vents de plus de 100 km/h."
+   },
+   "e4": {
+    "vent": "120 km/h",
+    "titre": "La rive et le faîtage s'envolent",
+    "texte": "Les tuiles mal fixées partent à partir de 120 km/h, en commençant par les bords et le sommet : l'écran de sous-toiture est à nu."
+   },
+   "e5": {
+    "vent": "48 h plus tard",
+    "titre": "L'éclaircie",
+    "texte": "Bâche de protection posée, diagnostic photographié pour votre assureur, devis de réparation définitive sous 48 h. Déclarez le sinistre sous 5 jours ouvrés."
+   },
+   "appel": "Urgence :",
+   "note": "Repères publiés par AC Toiture pour l'Île-de-France, qui compte en moyenne 3 tempêtes significatives par an."
+  },
+  "pack": {
+   "surtitre": "Entretien",
+   "titre": "Le pack entretien 2026",
+   "chiffre": "30 %",
+   "chiffreTexte": "de durée de vie en moins pour un toit jamais entretenu.",
+   "l1": "Diagnostic complet et rapport photographié",
+   "l2": "Démoussage en deux passes : brossage, puis biocide à la lance",
+   "l3": "Traitement hydrofuge respirant, efficace 8 à 10 ans",
+   "l4": "Gouttières vidées, rincées, descentes contrôlées",
+   "l5": "Jusqu'à 5 tuiles remplacées sans supplément",
+   "l6": "Rapport avant et après par e-mail, garantie repousse",
+   "pratique": "1 à 2 jours sur place, de mars à novembre. Conseillé tous les 5 à 8 ans. Prix sur devis gratuit.",
+   "action": "Réserver mon diagnostic",
+   "alt": "Brosse de couvreur qui retire la mousse d'une tuile en terre cuite"
+  },
+  "prix": {
+   "titre": "Des prix repères, avant même le devis",
+   "texte": "Fourchettes publiées par AC Toiture pour l'Île-de-France. Le devis écrit, daté et signé fait foi.",
+   "p1": {
+    "libelle": "Diagnostic et devis",
+    "montant": "Gratuits",
+    "detail": "Sur visite du toit, sans engagement"
+   },
+   "p2": {
+    "libelle": "Réparation ponctuelle",
+    "montant": "150 à 600 €",
+    "detail": "Quelques tuiles, un solin, un joint de fenêtre de toit"
+   },
+   "p3": {
+    "libelle": "Bâchage d'urgence",
+    "montant": "200 à 500 €",
+    "detail": "Bâche de protection posée sous 24 à 48 h"
+   },
+   "p4": {
+    "libelle": "Réfection complète",
+    "montant": "≈ 150 €/m²",
+    "detail": "Hors isolation, avant aides"
+   },
+   "note": "Prix avant aides. Une réfection est conseillée plutôt qu'un entretien au-delà de 20 % de tuiles fissurées."
+  },
+  "methode": {
+   "titre": "Comment se passe un chantier",
+   "texte": "Le même interlocuteur, de votre premier appel à la remise des garanties.",
+   "m1": {
+    "titre": "Vous appelez",
+    "texte": "Par téléphone ou par le formulaire : un interlocuteur local, unique."
+   },
+   "m2": {
+    "titre": "Diagnostic sur place",
+    "texte": "Le toit est inspecté avant tout chiffrage, photos à l'appui."
+   },
+   "m3": {
+    "titre": "Devis détaillé par poste",
+    "texte": "Remis sur place ou sous 48 h, écrit, daté et signé."
+   },
+   "m4": {
+    "titre": "Travaux",
+    "texte": "Chantier planifié, abords protégés, délais tenus, lieux laissés propres."
+   },
+   "m5": {
+    "titre": "Réception",
+    "texte": "Compte rendu photographié et garanties écrites."
+   },
+   "g1": "Attestation décennale remise avant les travaux",
+   "g2": "Garantie de parfait achèvement 1 an, biennale 2 ans",
+   "g3": "Aucun démarchage à domicile",
+   "g4": "Diagnostic systématique avant chiffrage"
+  },
+  "zone": {
+   "titre": "Dans les Yvelines et toute l'Île-de-France",
+   "texte": "Le siège est aux Clayes-sous-Bois. Cinq points de rendez-vous rapprochent l'équipe de l'Essonne, des Hauts-de-Seine, du Val-de-Marne et de la Seine-et-Marne."
+  },
+  "questions": {
+   "titre": "Les questions qu'on nous pose"
+  },
+  "appel": {
+   "titre": "Un doute sur votre toit ? On monte voir.",
+   "texte": "Diagnostic gratuit sur place, devis détaillé sous 48 h, et une réponse claire sur ce qui doit être fait.",
+   "alt": "Toits de tuiles d'une ville des Yvelines au soleil couchant"
+  }
+ },
+ "introuvable": {
+  "titre": "Cette page s'est envolée avec la dernière tempête.",
+  "texte": "Elle n'existe pas ou plus. Le reste du toit tient bon : revenez à l'accueil ou appelez-nous.",
+  "retour": "Revenir à l'accueil",
+  "alt": "Une tuile seule posée dans l'herbe d'un jardin"
+ },
+ "services": {
+  "titre": "Tout le toit, du démoussage à la réfection",
+  "texte": "Six métiers, la même équipe : chaque chantier commence par un diagnostic gratuit sur place, avec un devis détaillé poste par poste.",
+  "action": "Demander un diagnostic gratuit",
+  "info": "Devis sous 48 h, sans engagement",
+  "alt": "Couvreur vu de dos sur un toit de tuiles, harnais attaché",
+  "sommaire": "Aller à un service",
+  "frise": "Le chantier, jour par jour",
+  "jours": "Jours de chantier",
+  "budgetTitre": "Budgets repères",
+  "finTitre": "Un projet, une question ?",
+  "finTexte": "Diagnostic gratuit sur place, devis détaillé sous 48 h.",
+  "altTuile": "Tuiles en terre cuite vues de près",
+  "altArdoise": "Ardoises naturelles posées au crochet",
+  "membranes": "Deux membranes",
+  "techniques": "Trois techniques",
+  "isolantsTitre": "Isolants",
+  "aidesTitre": "Aides",
+  "passes": "Les quatre passes"
+ },
+ "urgence": {
+  "titre": "Fuite, tempête : on vient vite.",
+  "texte": "Bâche de protection, diagnostic photographié pour votre assureur, puis devis de réparation définitive sous 48 h.",
+  "info": "Intervention sous 24 à 48 h",
+  "alt": "Toits de tuiles sous un ciel d'orage, pluie battante",
+  "appeler": "Appeler l'urgence",
+  "message": "Hors des heures d'ouverture, laissez un message : vous êtes rappelé à la reprise.",
+  "fuiteTitre": "Votre toit fuit : six réflexes",
+  "fuiteTexte": "En attendant notre passage, ces gestes limitent les dégâts et facilitent votre dossier d'assurance.",
+  "tempeteTitre": "Après une tempête",
+  "tempeteTexte": "Après un coup de vent, AC Toiture reçoit environ trois fois plus d'appels qu'un jour normal. Voici quoi regarder, et quoi déclarer.",
+  "vigilanceTitre": "Ce qu'on regarde en premier",
+  "couvertTitre": "Généralement couvert",
+  "pasCouvertTitre": "Généralement pas couvert",
+  "packSurtitre": "Entretien",
+  "packTitre": "Le pack entretien 2026",
+  "packTexte": "Un entretien professionnel complet tous les 5 à 8 ans : un toit jamais entretenu peut perdre 30 % de sa durée de vie.",
+  "packContenu": "Ce qui est compris",
+  "packDeroule": "Comment ça se passe",
+  "packConditions": "Bon à savoir",
+  "packPrix": "Prix sur devis, après un diagnostic gratuit et sans engagement.",
+  "packAction": "Réserver mon diagnostic",
+  "packAlt": "Main gantée qui retire les feuilles d'une gouttière en zinc",
+  "calendrierTitre": "Le calendrier d'un toit en bonne santé",
+  "calendrierTexte": "Ce que vous pouvez surveiller vous-même, et quand passer la main.",
+  "finTitre": "Fuite en cours ?",
+  "finTexte": "Appelez : bâche posée sous 24 à 48 h."
+ },
+ "conseils": {
+  "titre": "Le toit, mot à mot",
+  "texte": "Les guides d'AC Toiture et le vocabulaire du couvreur, pour comprendre un devis ou décrire ce que vous voyez.",
+  "rechercheLabel": "Chercher un mot du toit",
+  "recherchePlaceholder": "noue, solin, faîtage…",
+  "info": "{n} mots expliqués, {g} guides",
+  "action": "Poser votre question",
+  "alt": "Noue et faîtage d'un toit de tuiles vus d'en haut",
+  "guidesTitre": "Les guides",
+  "guidesTexte": "L'essentiel des articles d'AC Toiture, en quatre points chacun.",
+  "glossaireTitre": "Glossaire de la toiture",
+  "glossaireTexte": "Les définitions ont été réécrites pour la maquette ; le glossaire complet du site actuel compte environ 135 termes.",
+  "aucun": "Aucun mot ne correspond. Essayez un autre terme, ou posez-nous la question.",
+  "lettres": "Lettres du glossaire",
+  "resultat": "{n} mot(s) affiché(s)",
+  "finTitre": "Une question sur votre toit ?",
+  "finTexte": "Décrivez ce que vous voyez : on vous répond, et on passe si besoin."
+ },
+ "contact": {
+  "titre": "Demandez votre diagnostic gratuit",
+  "texte": "Trois questions, deux minutes : on vous rappelle pour fixer la visite. Devis détaillé sous 48 h.",
+  "info": "Urgence : 01 30 80 98 75",
+  "etapes": "Étape {n} sur 3",
+  "e1": "Votre besoin",
+  "e2": "Votre toit",
+  "e3": "Vos coordonnées",
+  "suivant": "Continuer",
+  "precedent": "Retour",
+  "envoyer": "Envoyer ma demande",
+  "besoin": "De quoi avez-vous besoin ?",
+  "besoins": {
+   "urgence": "Fuite ou urgence",
+   "reparation": "Réparation",
+   "entretien": "Entretien et démoussage",
+   "renovation": "Rénovation de toiture",
+   "zinguerie": "Zinguerie et gouttières",
+   "etancheite": "Étanchéité, toit plat",
+   "isolation": "Isolation",
+   "question": "Une question"
+  },
+  "couverture": "Votre toit est couvert en…",
+  "couvertures": {
+   "tuile": "Tuiles terre cuite",
+   "beton": "Tuiles béton",
+   "ardoise": "Ardoises",
+   "plat": "Toit plat",
+   "inconnu": "Je ne sais pas"
+  },
+  "commune": "Commune",
+  "message": "Ce que vous voyez (facultatif)",
+  "nom": "Nom",
+  "prenom": "Prénom",
+  "tel": "Téléphone",
+  "email": "E-mail",
+  "donnees": "Vos coordonnées servent uniquement à vous recontacter pour cette demande. Politique de confidentialité : à compléter.",
+  "envoye": "Demande simulée : rien n'a été envoyé. Sur le site final, elle partira vers AC Toiture.",
+  "recap": "Votre demande",
+  "recapVide": "À remplir",
+  "coordTitre": "Nous joindre",
+  "horaires": "Laissez un message en dehors des heures d'ouverture : vous êtes rappelé à la reprise.",
+  "delaisTitre": "Nos délais",
+  "zoneTitre": "Siège et points de rendez-vous",
+  "alt": "Maison en meulière au toit de tuiles rouges un matin clair",
+  "infoCle": "Devis sous 48 h. Urgence :"
+ }
+}

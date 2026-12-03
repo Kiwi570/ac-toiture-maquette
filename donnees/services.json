@@ -1,0 +1,38 @@
+[
+ {
+  "id": "renovation",
+  "nom": "Rénovation de toiture",
+  "court": "Dépose, écran sous-toiture, lattage, couverture neuve et zinguerie : la réfection complète, étape par étape.",
+  "image": "grok/service-renovation"
+ },
+ {
+  "id": "demoussage",
+  "nom": "Démoussage",
+  "court": "Brossage, anti-mousse et hydrofuge, sans haute pression qui fragilise les tuiles.",
+  "image": "grok/service-demoussage"
+ },
+ {
+  "id": "etancheite",
+  "nom": "Étanchéité",
+  "court": "Membranes bitume SBS ou APP pour les toits plats, les terrasses et les faibles pentes.",
+  "image": "grok/service-etancheite"
+ },
+ {
+  "id": "isolation",
+  "nom": "Isolation",
+  "court": "Combles perdus, sous rampants ou par l'extérieur : moins de chaleur perdue par le toit.",
+  "image": "grok/service-isolation"
+ },
+ {
+  "id": "zinguerie",
+  "nom": "Zinguerie",
+  "court": "Solins, chéneaux, noues, bandes de rive : les jonctions où l'eau entre en premier.",
+  "image": "grok/service-zinguerie"
+ },
+ {
+  "id": "gouttieres",
+  "nom": "Gouttières",
+  "court": "Zinc, aluminium laqué, PVC ou cuivre, posés, réparés et entretenus.",
+  "image": "grok/service-gouttieres"
+ }
+]

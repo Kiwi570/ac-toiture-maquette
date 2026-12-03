@@ -1,0 +1,236 @@
+{
+ "glossaire": [
+  [
+   "Abergement",
+   "Pièce d'étanchéité, souvent en zinc ou en plomb, posée autour d'une cheminée ou d'une fenêtre de toit."
+  ],
+  [
+   "Acrotère",
+   "Petit mur en bordure d'un toit plat ou d'une terrasse, contre lequel l'étanchéité est relevée."
+  ],
+  [
+   "Arêtier",
+   "Ligne saillante où deux pans de toiture se rejoignent en pente, sur une croupe par exemple."
+  ],
+  [
+   "Bac acier",
+   "Plaque d'acier nervurée qui sert de couverture, surtout sur les bâtiments d'activité et les annexes."
+  ],
+  [
+   "Bande d'égout",
+   "Bande métallique en bas du toit qui guide l'eau vers la gouttière et protège le bois."
+  ],
+  [
+   "Bande de rive",
+   "Bande qui protège le bord latéral d'un toit, côté pignon, contre le vent et la pluie."
+  ],
+  [
+   "Chatière",
+   "Tuile percée qui laisse circuler l'air sous la couverture et ventile la charpente."
+  ],
+  [
+   "Chéneau",
+   "Gouttière encaissée, souvent intégrée au bas du toit ou entre deux toitures, qui collecte l'eau."
+  ],
+  [
+   "Chevrons",
+   "Pièces de bois posées dans le sens de la pente, qui portent les liteaux et la couverture."
+  ],
+  [
+   "Closoir",
+   "Bande souple posée sous les faîtières, qui ferme le faîtage tout en laissant ventiler."
+  ],
+  [
+   "Contre-liteaux",
+   "Tasseaux cloués sur l'écran sous-toiture, qui créent une lame d'air sous les liteaux."
+  ],
+  [
+   "Croupe",
+   "Pan de toiture triangulaire qui remplace le pignon à l'extrémité d'un toit."
+  ],
+  [
+   "Écran sous-toiture",
+   "Film respirant posé sous la couverture : il arrête l'eau et la poussière qui passeraient sous les tuiles."
+  ],
+  [
+   "Égout",
+   "Partie basse d'un pan de toiture, d'où l'eau rejoint la gouttière."
+  ],
+  [
+   "Faîtage",
+   "Ligne la plus haute du toit, où les pans se rencontrent, couverte de tuiles faîtières."
+  ],
+  [
+   "Fermette",
+   "Petite ferme de charpente industrielle, assemblée en usine et posée en série."
+  ],
+  [
+   "Frein-vapeur",
+   "Membrane posée côté chaud de l'isolant, qui limite la vapeur d'eau venue de l'intérieur."
+  ],
+  [
+   "Liteaux",
+   "Tasseaux horizontaux sur lesquels s'accrochent les tuiles ou les ardoises."
+  ],
+  [
+   "Membrane EPDM",
+   "Membrane d'étanchéité en caoutchouc synthétique, posée d'un seul tenant sur les toits plats."
+  ],
+  [
+   "Noue",
+   "Angle rentrant où deux pans de toiture se rejoignent : l'eau s'y concentre, c'est un point sensible."
+  ],
+  [
+   "Pan",
+   "Chaque surface plane et inclinée d'un toit."
+  ],
+  [
+   "Panne faîtière",
+   "Poutre horizontale placée au sommet de la charpente, sous le faîtage."
+  ],
+  [
+   "Panne sablière",
+   "Poutre horizontale posée en haut des murs, sur laquelle reposent les chevrons."
+  ],
+  [
+   "Pare-vapeur",
+   "Membrane étanche à la vapeur d'eau, posée côté intérieur pour protéger l'isolant."
+  ],
+  [
+   "Pignon",
+   "Partie haute et triangulaire d'un mur, qui suit la forme du toit."
+  ],
+  [
+   "Pont thermique",
+   "Zone où la chaleur s'échappe plus facilement, souvent à une jonction mal isolée."
+  ],
+  [
+   "Rampant",
+   "Partie inclinée d'une toiture ou d'un plafond qui suit la pente."
+  ],
+  [
+   "Relevé d'étanchéité",
+   "Remontée de la membrane le long d'un mur ou d'un acrotère, pour éviter les infiltrations."
+  ],
+  [
+   "Résistance thermique (R)",
+   "Capacité d'un isolant à freiner la chaleur ; plus R est élevé, mieux il isole."
+  ],
+  [
+   "Rive",
+   "Bord latéral d'un pan de toiture, côté pignon."
+  ],
+  [
+   "Sarking",
+   "Isolation posée par-dessus la charpente, sous la couverture, lors d'une réfection."
+  ],
+  [
+   "Solin",
+   "Raccord étanche entre le toit et un mur ou une souche de cheminée."
+  ],
+  [
+   "Tuile canal",
+   "Tuile courbe en demi-cylindre, posée en alternance creux et dessus, typique du Sud."
+  ],
+  [
+   "Tuile mécanique",
+   "Tuile à emboîtement, à reliefs, qui s'accroche aux liteaux ; la plus courante."
+  ],
+  [
+   "Tuile plate",
+   "Petite tuile rectangulaire posée à recouvrement, fréquente sur les toits anciens d'Île-de-France."
+  ],
+  [
+   "Versant",
+   "Autre nom du pan de toiture."
+  ],
+  [
+   "Volige",
+   "Planche de bois posée en continu sous l'ardoise ou le zinc, qui sert de support."
+  ],
+  [
+   "Zinguerie",
+   "Ensemble des pièces métalliques du toit : gouttières, descentes, chéneaux, solins, bandes."
+  ]
+ ],
+ "guides": [
+  {
+   "id": "fuite",
+   "titre": "Mon toit fuit, que faire ?",
+   "points": [
+    "Ne montez pas sur le toit ; recueillez l'eau et protégez meubles et sols.",
+    "Coupez le courant de la zone si l'eau approche d'une installation électrique.",
+    "Photographiez les dégâts, puis faites poser une bâche par un couvreur.",
+    "Réparation ponctuelle : 150 à 600 € ; bâchage d'urgence : 200 à 500 €."
+   ],
+   "page": "entretien-urgence",
+   "ancre": "fuite",
+   "lien": "Les 6 réflexes"
+  },
+  {
+   "id": "tempete",
+   "titre": "Tempête : protéger son toit",
+   "points": [
+    "Une toiture fragilisée peut céder dès 70 à 80 km/h.",
+    "Les tuiles non fixées bougent à partir de 120 km/h, rive et faîtage d'abord.",
+    "La garantie tempête couvre en général les vents de plus de 100 km/h.",
+    "Prévention : inspection annuelle, gouttières nettoyées, faîtage fixé."
+   ],
+   "page": "entretien-urgence",
+   "ancre": "tempete",
+   "lien": "Après une tempête"
+  },
+  {
+   "id": "ardoise-tuile",
+   "titre": "Ardoise ou tuile ?",
+   "points": [
+    "Ardoise naturelle : 100 à 150 ans, 65 à 130 €/m² fourni posé.",
+    "Tuile terre cuite : 50 à 100 ans, 30 à 70 €/m² fourni posé.",
+    "La pente du toit et les règles de votre commune décident d'abord.",
+    "La tuile demande un démoussage tous les 5 à 8 ans, l'ardoise très peu."
+   ],
+   "page": "services",
+   "ancre": "materiaux",
+   "lien": "Le comparatif"
+  },
+  {
+   "id": "gouttieres",
+   "titre": "Gouttières : zinc, PVC ou aluminium ?",
+   "points": [
+    "Zinc : 50 à 80 ans, 30 à 60 €/ml ; idéal sur l'ancien et l'ardoise.",
+    "Aluminium laqué : 40 à 60 ans, 20 à 40 €/ml, en couleur.",
+    "PVC : 20 à 30 ans, 8 à 20 €/ml, sensible aux chocs et à la chaleur.",
+    "Une gouttière bouchée peut faire jusqu'à 3 fois plus de dégâts qu'une petite fuite."
+   ],
+   "page": "services",
+   "ancre": "gouttieres",
+   "lien": "Le tableau des matériaux"
+  },
+  {
+   "id": "renovation",
+   "titre": "La rénovation de A à Z",
+   "points": [
+    "7 étapes, du diagnostic à la zinguerie, en 2 à 4 semaines pour 150 m².",
+    "Environ 150 €/m² pour une réfection complète hors isolation.",
+    "La charpente peut peser 20 à 40 % du budget si elle est très abîmée.",
+    "Garanties : parfait achèvement 1 an, biennale 2 ans, décennale 10 ans."
+   ],
+   "page": "services",
+   "ancre": "renovation",
+   "lien": "Le chantier jour par jour"
+  },
+  {
+   "id": "aides",
+   "titre": "Les aides à la rénovation",
+   "points": [
+    "MaPrimeRénov', CEE, éco-PTZ et TVA réduite peuvent aider l'isolation du toit.",
+    "Presque toutes exigent une entreprise RGE et une demande avant de signer le devis.",
+    "AC Toiture précise son statut RGE au devis, pour les travaux concernés.",
+    "Montants et plafonds changent souvent : vérifiez-les sur france-renov.gouv.fr."
+   ],
+   "page": "services",
+   "ancre": "isolation",
+   "lien": "L'isolation du toit"
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Conseils et glossaire de la toiture · AC Toiture</title>
+<meta name="description" content="Les guides d&#39;AC Toiture et le glossaire de la toiture, de l&#39;abergement à la zinguerie.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://ac-toiture-maquette.vercel.app/conseils">
+<style>:root{--fond:#e9eef1;--texte:#14202b;--voile-fond:#d32a17;--ouverture-fond:#e9eef1;--menu-fond:#142230}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/archivo-expanded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AC Toiture">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Conseils et glossaire de la toiture · AC Toiture">
+<meta property="og:description" content="Les guides d&#39;AC Toiture et le glossaire de la toiture, de l&#39;abergement à la zinguerie.">
+<meta property="og:url" content="https://ac-toiture-maquette.vercel.app/conseils">
+<meta property="og:image" content="https://ac-toiture-maquette.vercel.app/assets/partage/conseils-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Conseils et glossaire de la toiture par AC Toiture">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RoofingContractor","name":"AC Toiture","legalName":"ANDRE CALLEWAERT TOITURE","url":"https://ac-toiture-maquette.vercel.app/","telephone":"+33130809875","email":"contact@ac-toiture.fr","slogan":"Couvreurs de père en fils","address":{"@type":"PostalAddress","streetAddress":"8 rue Tristan Bernard","postalCode":"78340","addressLocality":"Les Clayes-sous-Bois","addressCountry":"FR"},"areaServed":["Yvelines","Hauts-de-Seine","Essonne","Val-de-Marne","Seine-et-Marne","Île-de-France"],"founder":{"@type":"Person","name":"André Callewaert"},"taxID":"FR56984740555","description":"Couvreur aux Clayes-sous-Bois : démoussage, réparation, zinguerie, gouttières, étanchéité, isolation et rénovation de toiture dans les Yvelines et en Île-de-France."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-blanc.png" alt="" width="300" height="207"><span data-voile-libelle>Conseils</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="intro-toit" viewBox="0 0 600 300" aria-hidden="true"><path class="intro-toit-trait" d="M20 170 L128 22 L292 248 L520 92 L580 152" pathLength="1"/></svg>
+  <span class="intro-soleil" data-ouverture-objet></span>
+  <p class="ouverture-nom">AC Toiture</p>
+  <p class="ouverture-ligne">Couvreurs de père en fils</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="AC Toiture" data-libelle="Accueil">
+      <img src="/assets/images/logo-entete.png" alt="" width="300" height="207"><span class="visuellement-cache">AC Toiture</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/services" data-libelle="Services">Services</a></li><li><a href="/entretien-urgence" data-libelle="Entretien et urgence">Entretien et urgence</a></li><li><a href="/conseils" data-libelle="Conseils" aria-current="page">Conseils</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#diagnostic" data-libelle="Contact">Diagnostic gratuit</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/services" class="menu-lien" data-libelle="Services">Services</a></li><li style="--i:2"><a href="/entretien-urgence" class="menu-lien" data-libelle="Entretien et urgence">Entretien et urgence</a></li><li style="--i:3"><a href="/conseils" class="menu-lien" data-libelle="Conseils" aria-current="page">Conseils</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33130809875">Appeler 01 30 80 98 75</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="cns-ouv" id="debut">
+  <figure class="media cns-bande" data-grok data-fx="parallaxe" data-fx-force="12" style="--cadrage:58% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/conseils-ouverture-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/conseils-ouverture-1280.webp" srcset="/assets/images/grok/conseils-ouverture-640.webp 640w, /assets/images/grok/conseils-ouverture-1280.webp 1280w, /assets/images/grok/conseils-ouverture-1920.webp 1920w" sizes="100vw" alt="Noue et faîtage d&#39;un toit de tuiles vus d&#39;en haut" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur cns-carte" data-iris-centre>
+    <p class="surtitre" data-anime>Conseils</p>
+    <h1 data-anime="lignes">Le toit, mot à mot</h1>
+    <p class="masque-ecran-bas" data-anime>Les guides d&#39;AC Toiture et le vocabulaire du couvreur, pour comprendre un devis ou décrire ce que vous voyez.</p>
+    <p class="cns-actions" data-anime><span class="info-cle" data-info-cle>38 mots expliqués, 6 guides</span><a href="/contact?besoin=question#diagnostic" class="bouton" data-libelle="Contact" data-action-principale>Poser votre question</a></p>
+    <form class="cns-recherche" role="search" action="#glossaire" data-recherche-glossaire data-anime>
+      <label for="q-glossaire">Chercher un mot du toit</label>
+      <div class="cns-recherche-ligne">
+        <input id="q-glossaire" name="q" type="search" autocomplete="off" placeholder="noue, solin, faîtage…">
+      </div>
+    </form>
+  </div>
+</section>
+<section class="cns-guides" id="guides">
+  <div class="conteneur">
+    <div class="tete-section">
+      <h2 data-anime="lignes">Les guides</h2>
+      <p data-anime>L&#39;essentiel des articles d&#39;AC Toiture, en quatre points chacun.</p>
+    </div>
+    <div class="guides" data-anime="cascade">
+      <details class="guide" id="guide-fuite">
+        <summary><h3>Mon toit fuit, que faire ?</h3></summary>
+        <ul class="liste-coche"><li>Ne montez pas sur le toit ; recueillez l&#39;eau et protégez meubles et sols.</li><li>Coupez le courant de la zone si l&#39;eau approche d&#39;une installation électrique.</li><li>Photographiez les dégâts, puis faites poser une bâche par un couvreur.</li><li>Réparation ponctuelle : 150 à 600 € ; bâchage d&#39;urgence : 200 à 500 €.</li></ul>
+        <p><a href="/entretien-urgence#fuite" class="lien-fleche" data-libelle="Entretien et urgence">Les 6 réflexes</a></p>
+      </details><details class="guide" id="guide-tempete">
+        <summary><h3>Tempête : protéger son toit</h3></summary>
+        <ul class="liste-coche"><li>Une toiture fragilisée peut céder dès 70 à 80 km/h.</li><li>Les tuiles non fixées bougent à partir de 120 km/h, rive et faîtage d&#39;abord.</li><li>La garantie tempête couvre en général les vents de plus de 100 km/h.</li><li>Prévention : inspection annuelle, gouttières nettoyées, faîtage fixé.</li></ul>
+        <p><a href="/entretien-urgence#tempete" class="lien-fleche" data-libelle="Entretien et urgence">Après une tempête</a></p>
+      </details><details class="guide" id="guide-ardoise-tuile">
+        <summary><h3>Ardoise ou tuile ?</h3></summary>
+        <ul class="liste-coche"><li>Ardoise naturelle : 100 à 150 ans, 65 à 130 €/m² fourni posé.</li><li>Tuile terre cuite : 50 à 100 ans, 30 à 70 €/m² fourni posé.</li><li>La pente du toit et les règles de votre commune décident d&#39;abord.</li><li>La tuile demande un démoussage tous les 5 à 8 ans, l&#39;ardoise très peu.</li></ul>
+        <p><a href="/services#materiaux" class="lien-fleche" data-libelle="Services">Le comparatif</a></p>
+      </details><details class="guide" id="guide-gouttieres">
+        <summary><h3>Gouttières : zinc, PVC ou aluminium ?</h3></summary>
+        <ul class="liste-coche"><li>Zinc : 50 à 80 ans, 30 à 60 €/ml ; idéal sur l&#39;ancien et l&#39;ardoise.</li><li>Aluminium laqué : 40 à 60 ans, 20 à 40 €/ml, en couleur.</li><li>PVC : 20 à 30 ans, 8 à 20 €/ml, sensible aux chocs et à la chaleur.</li><li>Une gouttière bouchée peut faire jusqu&#39;à 3 fois plus de dégâts qu&#39;une petite fuite.</li></ul>
+        <p><a href="/services#gouttieres" class="lien-fleche" data-libelle="Services">Le tableau des matériaux</a></p>
+      </details><details class="guide" id="guide-renovation">
+        <summary><h3>La rénovation de A à Z</h3></summary>
+        <ul class="liste-coche"><li>7 étapes, du diagnostic à la zinguerie, en 2 à 4 semaines pour 150 m².</li><li>Environ 150 €/m² pour une réfection complète hors isolation.</li><li>La charpente peut peser 20 à 40 % du budget si elle est très abîmée.</li><li>Garanties : parfait achèvement 1 an, biennale 2 ans, décennale 10 ans.</li></ul>
+        <p><a href="/services#renovation" class="lien-fleche" data-libelle="Services">Le chantier jour par jour</a></p>
+      </details><details class="guide" id="guide-aides">
+        <summary><h3>Les aides à la rénovation</h3></summary>
+        <ul class="liste-coche"><li>MaPrimeRénov&#39;, CEE, éco-PTZ et TVA réduite peuvent aider l&#39;isolation du toit.</li><li>Presque toutes exigent une entreprise RGE et une demande avant de signer le devis.</li><li>AC Toiture précise son statut RGE au devis, pour les travaux concernés.</li><li>Montants et plafonds changent souvent : vérifiez-les sur france-renov.gouv.fr.</li></ul>
+        <p><a href="/services#isolation" class="lien-fleche" data-libelle="Services">L&#39;isolation du toit</a></p>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="cns-glossaire" id="glossaire">
+  <div class="conteneur">
+    <div class="tete-section tete-section--ligne">
+      <h2 data-anime="lignes">Glossaire de la toiture</h2>
+      <p data-anime>Les définitions ont été réécrites pour la maquette ; le glossaire complet du site actuel compte environ 135 termes.</p>
+    </div>
+    <nav class="lettres" aria-label="Lettres du glossaire"><ul><li><a href="#lettre-a" data-lettre="A">A</a></li><li><a href="#lettre-b" data-lettre="B">B</a></li><li><a href="#lettre-c" data-lettre="C">C</a></li><li><a href="#lettre-e" data-lettre="E">E</a></li><li><a href="#lettre-f" data-lettre="F">F</a></li><li><a href="#lettre-l" data-lettre="L">L</a></li><li><a href="#lettre-m" data-lettre="M">M</a></li><li><a href="#lettre-n" data-lettre="N">N</a></li><li><a href="#lettre-p" data-lettre="P">P</a></li><li><a href="#lettre-r" data-lettre="R">R</a></li><li><a href="#lettre-s" data-lettre="S">S</a></li><li><a href="#lettre-t" data-lettre="T">T</a></li><li><a href="#lettre-v" data-lettre="V">V</a></li><li><a href="#lettre-z" data-lettre="Z">Z</a></li></ul></nav>
+    <p class="glossaire-compte" role="status" data-glossaire-compte hidden></p>
+    <div class="glossaire">
+      <div class="glossaire-groupe" id="lettre-a" data-groupe="A">
+        <h3 class="glossaire-lettre">A</h3>
+        <dl><div class="terme" data-terme="abergement piece d&#39;etancheite, souvent en zinc ou en plomb, posee autour d&#39;une cheminee ou d&#39;une fenetre de toit."><dt>Abergement</dt><dd>Pièce d&#39;étanchéité, souvent en zinc ou en plomb, posée autour d&#39;une cheminée ou d&#39;une fenêtre de toit.</dd></div><div class="terme" data-terme="acrotere petit mur en bordure d&#39;un toit plat ou d&#39;une terrasse, contre lequel l&#39;etancheite est relevee."><dt>Acrotère</dt><dd>Petit mur en bordure d&#39;un toit plat ou d&#39;une terrasse, contre lequel l&#39;étanchéité est relevée.</dd></div><div class="terme" data-terme="aretier ligne saillante ou deux pans de toiture se rejoignent en pente, sur une croupe par exemple."><dt>Arêtier</dt><dd>Ligne saillante où deux pans de toiture se rejoignent en pente, sur une croupe par exemple.</dd></div></dl>
+      </div><div class="glossaire-groupe" id="lettre-b" data-groupe="B">
+        <h3 class="glossaire-lettre">B</h3>
+        <dl><div class="terme" data-terme="bac acier plaque d&#39;acier nervuree qui sert de couverture, surtout sur les batiments d&#39;activite et les annexes."><dt>Bac acier</dt><dd>Plaque d&#39;acier nervurée qui sert de couverture, surtout sur les bâtiments d&#39;activité et les annexes.</dd></div><div class="terme" data-terme="bande d&#39;egout bande metallique en bas du toit qui guide l&#39;eau vers la gouttiere et protege le bois."><dt>Bande d&#39;égout</dt><dd>Bande métallique en bas du toit qui guide l&#39;eau vers la gouttière et protège le bois.</dd></div><div class="terme" data-terme="bande de rive bande qui protege le bord lateral d&#39;un toit, cote pignon, contre le vent et la pluie."><dt>Bande de rive</dt><dd>Bande qui protège le bord latéral d&#39;un toit, côté pignon, contre le vent et la pluie.</dd></div></dl>
+      </div><div class="glossaire-groupe" id="lettre-c" data-groupe="C">
+        <h3 class="glossaire-lettre">C</h3>
+        <dl><div class="terme" data-terme="chatiere tuile percee qui laisse circuler l&#39;air sous la couverture et ventile la charpente."><dt>Chatière</dt><dd>Tuile percée qui laisse circuler l&#39;air sous la couverture et ventile la charpente.</dd></div><div class="terme" data-terme="cheneau gouttiere encaissee, souvent integree au bas du toit ou entre deux toitures, qui collecte l&#39;eau."><dt>Chéneau</dt><dd>Gouttière encaissée, souvent intégrée au bas du toit ou entre deux toitures, qui collecte l&#39;eau.</dd></div><div class="terme" data-terme="chevrons pieces de bois posees dans le sens de la pente, qui portent les liteaux et la couverture."><dt>Chevrons</dt><dd>Pièces de bois posées dans le sens de la pente, qui portent les liteaux et la couverture.</dd></div><div class="terme" data-terme="closoir bande souple posee sous les faitieres, qui ferme le faitage tout en laissant ventiler."><dt>Closoir</dt><dd>Bande souple posée sous les faîtières, qui ferme le faîtage tout en laissant ventiler.</dd></div><div class="terme" data-terme="contre-liteaux tasseaux cloues sur l&#39;ecran sous-toiture, qui creent une lame d&#39;air sous les liteaux."><dt>Contre-liteaux</dt><dd>Tasseaux cloués sur l&#39;écran sous-toiture, qui créent une lame d&#39;air sous les liteaux.</dd></div><div class="terme" data-terme="croupe pan de toiture triangulaire qui remplace le pignon a l&#39;extremite d&#39;un toit."><dt>Croupe</dt><dd>Pan de toiture triangulaire qui remplace le pignon à l&#39;extrémité d&#39;un toit.</dd></div></dl>
+      </div><div class="glossaire-groupe" id="lettre-e" data-groupe="E">
+        <h3 class="glossaire-lettre">E</h3>
+        <dl><div class="terme" data-terme="ecran sous-toiture film respirant pose sous la couverture : il arrete l&#39;eau et la poussiere qui passeraient sous les tuiles."><dt>Écran sous-toiture</dt><dd>Film respirant posé sous la couverture : il arrête l&#39;eau et la poussière qui passeraient sous les tuiles.</dd></div><div class="terme" data-terme="egout partie basse d&#39;un pan de toiture, d&#39;ou l&#39;eau rejoint la gouttiere."><dt>Égout</dt><dd>Partie basse d&#39;un pan de toiture, d&#39;où l&#39;eau rejoint la gouttière.</dd></div></dl>
+      </div><div class="glossaire-groupe" id="lettre-f" data-groupe="F">
+        <h3 class="glossaire-lettre">F</h3>
+        <dl><div class="terme" data-terme="faitage ligne la plus haute du toit, ou les pans se rencontrent, couverte de tuiles faitieres."><dt>Faîtage</dt><dd>Ligne la plus haute du toit, où les pans se rencontrent, couverte de tuiles faîtières.</dd></div><div class="terme" data-terme="fermette petite ferme de charpente industrielle, assemblee en usine et posee en serie."><dt>Fermette</dt><dd>Petite ferme de charpente industrielle, assemblée en usine et posée en série.</dd></div><div class="terme" data-terme="frein-vapeur membrane posee cote chaud de l&#39;isolant, qui limite la vapeur d&#39;eau venue de l&#39;interieur."><dt>Frein-vapeur</dt><dd>Membrane posée côté chaud de l&#39;isolant, qui limite la vapeur d&#39;eau venue de l&#39;intérieur.</dd></div></dl>
+      </div><div class="glossaire-groupe" id="lettre-l" data-groupe="L">
+        <h3 class="glossaire-lettre">L</h3>
+        <dl><div class="terme" data-terme="liteaux tasseaux horizontaux sur lesquels s&#39;accrochent les tuiles ou les ardoises."><dt>Liteaux</dt><dd>Tasseaux horizontaux sur lesquels s&#39;accrochent les tuiles ou les ardoises.</dd></div></dl>
+      </div><div class="glossaire-groupe" id="lettre-m" data-groupe="M">
+        <h3 class="glossaire-lettre">M</h3>
+        <dl><div class="terme" data-terme="membrane epdm membrane d&#39;etancheite en caoutchouc synthetique, posee d&#39;un seul tenant sur les toits plats."><dt>Membrane EPDM</dt><dd>Membrane d&#39;étanchéité en caoutchouc synthétique, posée d&#39;un seul tenant sur les toits plats.</dd></div></dl>
+      </div><div class="glossaire-groupe" id="lettre-n" data-groupe="N">
+        <h3 class="glossaire-lettre">N</h3>
+        <dl><div class="terme" data-terme="noue angle rentrant ou deux pans de toiture se rejoignent : l&#39;eau s&#39;y concentre, c&#39;est un point sensible."><dt>Noue</dt><dd>Angle rentrant où deux pans de toiture se rejoignent : l&#39;eau s&#39;y concentre, c&#39;est un point sensible.</dd></div></dl>
+      </div><div class="glossaire-groupe" id="lettre-p" data-groupe="P">
+        <h3 class="glossaire-lettre">P</h3>
+        <dl><div class="terme" data-terme="pan chaque surface plane et inclinee d&#39;un toit."><dt>Pan</dt><dd>Chaque surface plane et inclinée d&#39;un toit.</dd></div><div class="terme" data-terme="panne faitiere poutre horizontale placee au sommet de la charpente, sous le faitage."><dt>Panne faîtière</dt><dd>Poutre horizontale placée au sommet de la charpente, sous le faîtage.</dd></div><div class="terme" data-terme="panne sabliere poutre horizontale posee en haut des murs, sur laquelle reposent les chevrons."><dt>Panne sablière</dt><dd>Poutre horizontale posée en haut des murs, sur laquelle reposent les chevrons.</dd></div><div class="terme" data-terme="pare-vapeur membrane etanche a la vapeur d&#39;eau, posee cote interieur pour proteger l&#39;isolant."><dt>Pare-vapeur</dt><dd>Membrane étanche à la vapeur d&#39;eau, posée côté intérieur pour protéger l&#39;isolant.</dd></div><div class="terme" data-terme="pignon partie haute et triangulaire d&#39;un mur, qui suit la forme du toit."><dt>Pignon</dt><dd>Partie haute et triangulaire d&#39;un mur, qui suit la forme du toit.</dd></div><div class="terme" data-terme="pont thermique zone ou la chaleur s&#39;echappe plus facilement, souvent a une jonction mal isolee."><dt>Pont thermique</dt><dd>Zone où la chaleur s&#39;échappe plus facilement, souvent à une jonction mal isolée.</dd></div></dl>
+      </div><div class="glossaire-groupe" id="lettre-r" data-groupe="R">
+        <h3 class="glossaire-lettre">R</h3>
+        <dl><div class="terme" data-terme="rampant partie inclinee d&#39;une toiture ou d&#39;un plafond qui suit la pente."><dt>Rampant</dt><dd>Partie inclinée d&#39;une toiture ou d&#39;un plafond qui suit la pente.</dd></div><div class="terme" data-terme="releve d&#39;etancheite remontee de la membrane le long d&#39;un mur ou d&#39;un acrotere, pour eviter les infiltrations."><dt>Relevé d&#39;étanchéité</dt><dd>Remontée de la membrane le long d&#39;un mur ou d&#39;un acrotère, pour éviter les infiltrations.</dd></div><div class="terme" data-terme="resistance thermique (r) capacite d&#39;un isolant a freiner la chaleur ; plus r est eleve, mieux il isole."><dt>Résistance thermique (R)</dt><dd>Capacité d&#39;un isolant à freiner la chaleur ; plus R est élevé, mieux il isole.</dd></div><div class="terme" data-terme="rive bord lateral d&#39;un pan de toiture, cote pignon."><dt>Rive</dt><dd>Bord latéral d&#39;un pan de toiture, côté pignon.</dd></div></dl>
+      </div><div class="glossaire-groupe" id="lettre-s" data-groupe="S">
+        <h3 class="glossaire-lettre">S</h3>
+        <dl><div class="terme" data-terme="sarking isolation posee par-dessus la charpente, sous la couverture, lors d&#39;une refection."><dt>Sarking</dt><dd>Isolation posée par-dessus la charpente, sous la couverture, lors d&#39;une réfection.</dd></div><div class="terme" data-terme="solin raccord etanche entre le toit et un mur ou une souche de cheminee."><dt>Solin</dt><dd>Raccord étanche entre le toit et un mur ou une souche de cheminée.</dd></div></dl>
+      </div><div class="glossaire-groupe" id="lettre-t" data-groupe="T">
+        <h3 class="glossaire-lettre">T</h3>
+        <dl><div class="terme" data-terme="tuile canal tuile courbe en demi-cylindre, posee en alternance creux et dessus, typique du sud."><dt>Tuile canal</dt><dd>Tuile courbe en demi-cylindre, posée en alternance creux et dessus, typique du Sud.</dd></div><div class="terme" data-terme="tuile mecanique tuile a emboitement, a reliefs, qui s&#39;accroche aux liteaux ; la plus courante."><dt>Tuile mécanique</dt><dd>Tuile à emboîtement, à reliefs, qui s&#39;accroche aux liteaux ; la plus courante.</dd></div><div class="terme" data-terme="tuile plate petite tuile rectangulaire posee a recouvrement, frequente sur les toits anciens d&#39;ile-de-france."><dt>Tuile plate</dt><dd>Petite tuile rectangulaire posée à recouvrement, fréquente sur les toits anciens d&#39;Île-de-France.</dd></div></dl>
+      </div><div class="glossaire-groupe" id="lettre-v" data-groupe="V">
+        <h3 class="glossaire-lettre">V</h3>
+        <dl><div class="terme" data-terme="versant autre nom du pan de toiture."><dt>Versant</dt><dd>Autre nom du pan de toiture.</dd></div><div class="terme" data-terme="volige planche de bois posee en continu sous l&#39;ardoise ou le zinc, qui sert de support."><dt>Volige</dt><dd>Planche de bois posée en continu sous l&#39;ardoise ou le zinc, qui sert de support.</dd></div></dl>
+      </div><div class="glossaire-groupe" id="lettre-z" data-groupe="Z">
+        <h3 class="glossaire-lettre">Z</h3>
+        <dl><div class="terme" data-terme="zinguerie ensemble des pieces metalliques du toit : gouttieres, descentes, cheneaux, solins, bandes."><dt>Zinguerie</dt><dd>Ensemble des pièces métalliques du toit : gouttières, descentes, chéneaux, solins, bandes.</dd></div></dl>
+      </div>
+    </div>
+    <p class="glossaire-aucun" data-glossaire-aucun hidden>Aucun mot ne correspond. Essayez un autre terme, ou posez-nous la question.</p>
+  </div>
+</section>
+<section class="fin-carte" id="fin">
+  <div class="conteneur">
+    <div class="fin-carte-boite">
+      <div>
+        <h2 data-anime="lignes">Une question sur votre toit ?</h2>
+        <p>Décrivez ce que vous voyez : on vous répond, et on passe si besoin.</p>
+      </div>
+      <p class="fin-carte-actions"><a href="/contact?besoin=question#diagnostic" class="bouton" data-libelle="Contact">Poser votre question</a><a class="bouton bouton--contour" href="tel:+33130809875">01 30 80 98 75</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-entete-clair.png" alt="AC Toiture" width="300" height="207" loading="lazy">
+      <p>Couvreurs de père en fils, aux Clayes-sous-Bois. Rénovation, réparation, zinguerie et entretien de toiture dans les Yvelines et en Île-de-France.</p>
+      <p>8 rue Tristan Bernard, 78340 Les Clayes-sous-Bois<br><a href="tel:+33130809875">01 30 80 98 75</a><br><a href="mailto:contact@ac-toiture.fr">contact@ac-toiture.fr</a></p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/services" data-libelle="Services">Services</a></li><li><a href="/entretien-urgence" data-libelle="Entretien et urgence">Entretien et urgence</a></li><li><a href="/conseils" data-libelle="Conseils" aria-current="page">Conseils</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Services</p>
+      <ul><li><a href="/services#renovation" data-libelle="Services">Rénovation de toiture</a></li><li><a href="/services#demoussage" data-libelle="Services">Démoussage</a></li><li><a href="/services#etancheite" data-libelle="Services">Étanchéité</a></li><li><a href="/services#isolation" data-libelle="Services">Isolation</a></li><li><a href="/services#zinguerie" data-libelle="Services">Zinguerie</a></li><li><a href="/services#gouttieres" data-libelle="Services">Gouttières</a></li></ul>
+    </div>
+    <div>
+      <p class="pied-titre">Pratique</p>
+      <ul>
+        <li>Urgence : intervention sous 24 à 48 h</li>
+        <li>Diagnostic et devis gratuits, sans engagement</li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales et politique de confidentialité : à compléter.</p>
+    <p>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé.</p>
+    <p>© AC Toiture · SIRET 984 740 555 00011</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33130809875">Appeler</a>
+  <a class="bouton" href="/contact#diagnostic" data-libelle="Contact">Diagnostic gratuit</a>
+</div>
+</body>
+</html>

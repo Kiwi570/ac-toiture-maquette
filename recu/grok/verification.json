@@ -1,0 +1,430 @@
+{
+  "date": "2026-12-03T14:28:14.952Z",
+  "plan": "/home/claude/ac-toiture-maquette/plan-images.json",
+  "attendus": 18,
+  "recus": 18,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [
+    {
+      "fichier": "accueil-ouverture.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Wide view of a traditional family house with a steep red clay tile roof and millstone walls seen at a three-quarter angle just after rain, wet garden path, sky clearing with a pale break of light, calm and reassuring. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial architectural photography, realistic and natural, calm and reassuring after the rain, fresh air of the Paris suburbs mood, palette of pale storm-washed sky blue grey, warm terracotta red tiles, soft white clouds, touches of sun yellow, clear light breaking through after rain, low sun with long soft shadows, tactile terracotta clay roof tiles, natural slate, zinc flashing and gutters, set in a residential town west of Paris in the Yvelines (pavilions and millstone houses with red clay tile roofs) on a fresh day in early spring, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "accueil-ouverture-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "Wide view of a traditional family house with a steep red clay tile roof and millstone walls seen at a three-quarter angle just after rain, wet garden path, sky clearing with a pale break of light, calm and reassuring. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial architectural photography, realistic and natural, calm and reassuring after the rain, fresh air of the Paris suburbs mood, palette of pale storm-washed sky blue grey, warm terracotta red tiles, soft white clouds, touches of sun yellow, clear light breaking through after rain, low sun with long soft shadows, tactile terracotta clay roof tiles, natural slate, zinc flashing and gutters, set in a residential town west of Paris in the Yvelines (pavilions and millstone houses with red clay tile roofs) on a fresh day in early spring, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "accueil-appel.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Rooftops of a quiet residential town west of Paris at sunset after a storm, rows of red clay tile roofs and chimneys, the sky fully clear and warm, wide view from slightly above, no people. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Editorial architectural photography, realistic and natural, calm and reassuring after the rain, fresh air of the Paris suburbs mood, palette of pale storm-washed sky blue grey, warm terracotta red tiles, soft white clouds, touches of sun yellow, clear light breaking through after rain, low sun with long soft shadows, tactile terracotta clay roof tiles, natural slate, zinc flashing and gutters, set in a residential town west of Paris in the Yvelines (pavilions and millstone houses with red clay tile roofs) on a fresh day in early spring, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "services-ouverture.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A roofer seen strictly from behind kneeling on a red clay tile roof, wearing a harness clipped to a ridge safety line, helmet and work gloves, face never visible, wide view with the town and sky beyond, bright morning light. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial architectural photography, realistic and natural, calm and reassuring after the rain, fresh air of the Paris suburbs mood, palette of pale storm-washed sky blue grey, warm terracotta red tiles, soft white clouds, touches of sun yellow, clear light breaking through after rain, low sun with long soft shadows, tactile terracotta clay roof tiles, natural slate, zinc flashing and gutters, set in a residential town west of Paris in the Yvelines (pavilions and millstone houses with red clay tile roofs) on a fresh day in early spring, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "texture-tuile.jpg",
+      "problemes": [
+        "ratio 1 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Straight-on texture of red clay roof tiles in overlapping rows, raking light revealing the relief, filling the whole frame edge to edge, no objects. Square composition, aspect ratio 1:1, subject centered, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, calm and reassuring after the rain, fresh air of the Paris suburbs mood, palette of pale storm-washed sky blue grey, warm terracotta red tiles, soft white clouds, touches of sun yellow, clear light breaking through after rain, low sun with long soft shadows, tactile terracotta clay roof tiles, natural slate, zinc flashing and gutters, set in a residential town west of Paris in the Yvelines (pavilions and millstone houses with red clay tile roofs) on a fresh day in early spring, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "texture-ardoise.jpg",
+      "problemes": [
+        "ratio 1 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Straight-on texture of natural blue-grey slate roof tiles in overlapping rows with small stainless hooks, raking light revealing the relief, filling the whole frame edge to edge, no objects. Square composition, aspect ratio 1:1, subject centered, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, calm and reassuring after the rain, fresh air of the Paris suburbs mood, palette of pale storm-washed sky blue grey, warm terracotta red tiles, soft white clouds, touches of sun yellow, clear light breaking through after rain, low sun with long soft shadows, tactile terracotta clay roof tiles, natural slate, zinc flashing and gutters, set in a residential town west of Paris in the Yvelines (pavilions and millstone houses with red clay tile roofs) on a fresh day in early spring, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "urgence-ouverture.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Red clay tile rooftops of a residential street under a dramatic dark storm sky, heavy rain just ending, wet roofs gleaming, a first thin break of light on the horizon, one warm lit window, no damage, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial architectural photography, realistic and natural, calm and reassuring after the rain, fresh air of the Paris suburbs mood, palette of pale storm-washed sky blue grey, warm terracotta red tiles, soft white clouds, touches of sun yellow, clear light breaking through after rain, low sun with long soft shadows, tactile terracotta clay roof tiles, natural slate, zinc flashing and gutters, set in a residential town west of Paris in the Yvelines (pavilions and millstone houses with red clay tile roofs) on a fresh day in early spring, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "conseils-ouverture.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Bird's eye detail of a red clay tile roof where two slopes meet in a valley gutter, the ridge tiles and a zinc valley in clean lines, graphic composition, soft daylight, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial architectural photography, realistic and natural, calm and reassuring after the rain, fresh air of the Paris suburbs mood, palette of pale storm-washed sky blue grey, warm terracotta red tiles, soft white clouds, touches of sun yellow, clear light breaking through after rain, low sun with long soft shadows, tactile terracotta clay roof tiles, natural slate, zinc flashing and gutters, set in a residential town west of Paris in the Yvelines (pavilions and millstone houses with red clay tile roofs) on a fresh day in early spring, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "404.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A single intact red clay roof tile lying on a fresh green garden lawn as if blown there by the wind, a few leaves around, playful and clean, soft daylight, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Editorial architectural photography, realistic and natural, calm and reassuring after the rain, fresh air of the Paris suburbs mood, palette of pale storm-washed sky blue grey, warm terracotta red tiles, soft white clouds, touches of sun yellow, clear light breaking through after rain, low sun with long soft shadows, tactile terracotta clay roof tiles, natural slate, zinc flashing and gutters, set in a residential town west of Paris in the Yvelines (pavilions and millstone houses with red clay tile roofs) on a fresh day in early spring, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ],
+  "images": [
+    {
+      "nom": "grok/accueil-ouverture",
+      "attendu": "accueil-ouverture.jpg",
+      "fichier": "accueil-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Wide view of a traditional family house with a steep red clay tile roof and millstone walls seen at a three-quarter angle just after rain, wet garden path, sky clearing with a pale break of light, calm and reassuring. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial architectural photography, realistic and natural, calm and reassuring after the rain, fresh air of the Paris suburbs mood, palette of pale storm-washed sky blue grey, warm terracotta red tiles, soft white clouds, touches of sun yellow, clear light breaking through after rain, low sun with long soft shadows, tactile terracotta clay roof tiles, natural slate, zinc flashing and gutters, set in a residential town west of Paris in the Yvelines (pavilions and millstone houses with red clay tile roofs) on a fresh day in early spring, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/accueil-ouverture",
+      "mobile": true,
+      "attendu": "accueil-ouverture-mobile.jpg",
+      "fichier": "accueil-ouverture-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 2347,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Wide view of a traditional family house with a steep red clay tile roof and millstone walls seen at a three-quarter angle just after rain, wet garden path, sky clearing with a pale break of light, calm and reassuring. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial architectural photography, realistic and natural, calm and reassuring after the rain, fresh air of the Paris suburbs mood, palette of pale storm-washed sky blue grey, warm terracotta red tiles, soft white clouds, touches of sun yellow, clear light breaking through after rain, low sun with long soft shadows, tactile terracotta clay roof tiles, natural slate, zinc flashing and gutters, set in a residential town west of Paris in the Yvelines (pavilions and millstone houses with red clay tile roofs) on a fresh day in early spring, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/service-renovation",
+      "attendu": "service-renovation.jpg",
+      "fichier": "service-renovation.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 1980,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/service-demoussage",
+      "attendu": "service-demoussage.jpg",
+      "fichier": "service-demoussage.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 1980,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/service-etancheite",
+      "attendu": "service-etancheite.jpg",
+      "fichier": "service-etancheite.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 1980,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/service-isolation",
+      "attendu": "service-isolation.jpg",
+      "fichier": "service-isolation.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 1980,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/service-zinguerie",
+      "attendu": "service-zinguerie.jpg",
+      "fichier": "service-zinguerie.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 1980,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/service-gouttieres",
+      "attendu": "service-gouttieres.jpg",
+      "fichier": "service-gouttieres.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 1980,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/accueil-pack",
+      "attendu": "accueil-pack.jpg",
+      "fichier": "accueil-pack.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 1980,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/accueil-appel",
+      "attendu": "accueil-appel.jpg",
+      "fichier": "accueil-appel.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Rooftops of a quiet residential town west of Paris at sunset after a storm, rows of red clay tile roofs and chimneys, the sky fully clear and warm, wide view from slightly above, no people. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Editorial architectural photography, realistic and natural, calm and reassuring after the rain, fresh air of the Paris suburbs mood, palette of pale storm-washed sky blue grey, warm terracotta red tiles, soft white clouds, touches of sun yellow, clear light breaking through after rain, low sun with long soft shadows, tactile terracotta clay roof tiles, natural slate, zinc flashing and gutters, set in a residential town west of Paris in the Yvelines (pavilions and millstone houses with red clay tile roofs) on a fresh day in early spring, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/services-ouverture",
+      "attendu": "services-ouverture.jpg",
+      "fichier": "services-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A roofer seen strictly from behind kneeling on a red clay tile roof, wearing a harness clipped to a ridge safety line, helmet and work gloves, face never visible, wide view with the town and sky beyond, bright morning light. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial architectural photography, realistic and natural, calm and reassuring after the rain, fresh air of the Paris suburbs mood, palette of pale storm-washed sky blue grey, warm terracotta red tiles, soft white clouds, touches of sun yellow, clear light breaking through after rain, low sun with long soft shadows, tactile terracotta clay roof tiles, natural slate, zinc flashing and gutters, set in a residential town west of Paris in the Yvelines (pavilions and millstone houses with red clay tile roofs) on a fresh day in early spring, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/texture-tuile",
+      "attendu": "texture-tuile.jpg",
+      "fichier": "texture-tuile.jpg",
+      "priorite": "Facultative",
+      "problemes": [
+        "ratio 1 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1408,
+      "hauteur": 1408,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Straight-on texture of red clay roof tiles in overlapping rows, raking light revealing the relief, filling the whole frame edge to edge, no objects. Square composition, aspect ratio 1:1, subject centered, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, calm and reassuring after the rain, fresh air of the Paris suburbs mood, palette of pale storm-washed sky blue grey, warm terracotta red tiles, soft white clouds, touches of sun yellow, clear light breaking through after rain, low sun with long soft shadows, tactile terracotta clay roof tiles, natural slate, zinc flashing and gutters, set in a residential town west of Paris in the Yvelines (pavilions and millstone houses with red clay tile roofs) on a fresh day in early spring, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/texture-ardoise",
+      "attendu": "texture-ardoise.jpg",
+      "fichier": "texture-ardoise.jpg",
+      "priorite": "Facultative",
+      "problemes": [
+        "ratio 1 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1408,
+      "hauteur": 1408,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Straight-on texture of natural blue-grey slate roof tiles in overlapping rows with small stainless hooks, raking light revealing the relief, filling the whole frame edge to edge, no objects. Square composition, aspect ratio 1:1, subject centered, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial architectural photography, realistic and natural, calm and reassuring after the rain, fresh air of the Paris suburbs mood, palette of pale storm-washed sky blue grey, warm terracotta red tiles, soft white clouds, touches of sun yellow, clear light breaking through after rain, low sun with long soft shadows, tactile terracotta clay roof tiles, natural slate, zinc flashing and gutters, set in a residential town west of Paris in the Yvelines (pavilions and millstone houses with red clay tile roofs) on a fresh day in early spring, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/urgence-ouverture",
+      "attendu": "urgence-ouverture.jpg",
+      "fichier": "urgence-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Red clay tile rooftops of a residential street under a dramatic dark storm sky, heavy rain just ending, wet roofs gleaming, a first thin break of light on the horizon, one warm lit window, no damage, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial architectural photography, realistic and natural, calm and reassuring after the rain, fresh air of the Paris suburbs mood, palette of pale storm-washed sky blue grey, warm terracotta red tiles, soft white clouds, touches of sun yellow, clear light breaking through after rain, low sun with long soft shadows, tactile terracotta clay roof tiles, natural slate, zinc flashing and gutters, set in a residential town west of Paris in the Yvelines (pavilions and millstone houses with red clay tile roofs) on a fresh day in early spring, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/entretien-gouttiere",
+      "attendu": "entretien-gouttiere.jpg",
+      "fichier": "entretien-gouttiere.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 1980,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/conseils-ouverture",
+      "attendu": "conseils-ouverture.jpg",
+      "fichier": "conseils-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Bird's eye detail of a red clay tile roof where two slopes meet in a valley gutter, the ridge tiles and a zinc valley in clean lines, graphic composition, soft daylight, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial architectural photography, realistic and natural, calm and reassuring after the rain, fresh air of the Paris suburbs mood, palette of pale storm-washed sky blue grey, warm terracotta red tiles, soft white clouds, touches of sun yellow, clear light breaking through after rain, low sun with long soft shadows, tactile terracotta clay roof tiles, natural slate, zinc flashing and gutters, set in a residential town west of Paris in the Yvelines (pavilions and millstone houses with red clay tile roofs) on a fresh day in early spring, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/contact-maison",
+      "attendu": "contact-maison.jpg",
+      "fichier": "contact-maison.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1320,
+      "hauteur": 1980,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/404",
+      "attendu": "404.jpg",
+      "fichier": "404.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A single intact red clay roof tile lying on a fresh green garden lawn as if blown there by the wind, a few leaves around, playful and clean, soft daylight, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Editorial architectural photography, realistic and natural, calm and reassuring after the rain, fresh air of the Paris suburbs mood, palette of pale storm-washed sky blue grey, warm terracotta red tiles, soft white clouds, touches of sun yellow, clear light breaking through after rain, low sun with long soft shadows, tactile terracotta clay roof tiles, natural slate, zinc flashing and gutters, set in a residential town west of Paris in the Yvelines (pavilions and millstone houses with red clay tile roofs) on a fresh day in early spring, muted contrast, fine real textures, full-frame camera, sharp focus, clean composition with generous negative space. No before/after, no damaged or broken work, no unsafe scaffolding, no worker without protective equipment, no company vehicle, no site sign, no recognizable house presented as a real project. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ]
+}

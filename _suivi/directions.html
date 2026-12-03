@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AC Toiture, directions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Hanken+Grotesk:wght@400;600&family=Space+Grotesk:wght@500;700&family=IBM+Plex+Mono:wght@400;600&family=Unbounded:wght@500;700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: une planche de studio, factuelle, pour choisir une direction
+   IDEA: trois nuanciers de couvreur posés côte à côte
+   PICTURE: chaque carte ouvre sur son titre dans sa vraie palette et ses vraies polices
+   COLOUR and TYPE: la page reste neutre, chaque carte porte sa direction
+   LAYOUT: trois colonnes au-dessus de 1100 px, empilées dessous */
+:root{color-scheme:light dark;--bg:light-dark(#ecebe8,#18191b);--ink:light-dark(#18191b,#ecebe8);--mut:light-dark(#55575b,#a9abaf);--card:light-dark(#fff,#222326);--line:light-dark(#d9d8d4,#34363a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+header{padding:clamp(24px,4vw,48px) max(5vw,16px) 8px;max-width:1500px;margin:auto}
+h1{font:800 clamp(28px,3.4vw,44px)/1.05 "Archivo",sans-serif;margin:0 0 8px;text-wrap:balance}
+header p{margin:0;color:var(--mut);max-width:70ch}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:24px max(5vw,16px) 56px;max-width:1500px;margin:auto}
+@media(max-width:1100px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.top{padding:28px 24px 26px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.tag{font-size:13px;font-weight:600;display:flex;gap:8px;flex-wrap:wrap}
+.tag span{padding:3px 10px;border-radius:99px}
+.spec{margin:0;line-height:1.02;text-wrap:balance}
+.btn{align-self:flex-start;padding:12px 18px;border-radius:8px;font-weight:600;font-size:15px}
+.sw{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.sw div{height:74px;padding:8px;font-size:12px;line-height:1.25;display:flex;flex-direction:column;justify-content:flex-end}
+.body{padding:20px 24px 26px;display:grid;gap:14px}
+.body h3{margin:0;font-size:13px;color:var(--mut);font-weight:600}
+.body p{margin:2px 0 0}
+.moment{border-left:3px solid var(--acc);padding-left:14px}
+.plan{font-size:15px;color:var(--mut)}
+code{font-family:"IBM Plex Mono",monospace;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<h1>AC Toiture : trois directions</h1>
+<p>Palette, typographies et moment de l'accueil pour chacune. Chaque palette part du logo : rouge toiture <code>#db2c19</code>, soleil <code>#f7b12f</code>, anthracite <code>#2b2623</code>. Contrastes mesurés sur le bouton principal.</p>
+</header>
+<main class="grid">
+
+<article class="card" style="--acc:#d32a17">
+  <div class="top" style="background:#e9eef1;color:#0f1c26">
+    <div class="tag"><span style="background:#d32a17;color:#fff">1 · Recommandé</span><span style="background:#142230;color:#e9eef1">Coup de vent</span></div>
+    <p class="spec" style="font:800 clamp(34px,3.6vw,50px)/1.02 'Archivo';font-stretch:125%">Votre toit tient. On s'en assure.</p>
+    <span class="btn" style="background:#d32a17;color:#fff;font-family:'Hanken Grotesk'">Diagnostic gratuit</span>
+  </div>
+  <div class="sw">
+    <div style="background:#e9eef1;color:#0f1c26">Ciel de traîne<br><code>#e9eef1</code></div>
+    <div style="background:#f7f9fa;color:#0f1c26">Nuage<br><code>#f7f9fa</code></div>
+    <div style="background:#142230;color:#e9eef1">Nuit d'orage<br><code>#142230</code></div>
+    <div style="background:#d32a17;color:#fff">Rouge du logo<br><code>#d32a17</code></div>
+    <div style="background:#f7b12f;color:#14202b">Soleil du logo<br><code>#f7b12f</code></div>
+  </div>
+  <div class="body">
+    <div><h3>Ambiance</h3><p>Le ciel d'Île-de-France qui se gâte puis se lève. Clair et net partout ; la seule nuit est celle de la tempête et de la bande urgence.</p></div>
+    <div><h3>Typographies</h3><p><b style="font-family:Archivo;font-stretch:125%">Archivo Expanded</b> extra-gras, en minuscules, titres unis · <span>Hanken Grotesk</span> pour le texte.</p></div>
+    <div><h3>Contraste</h3><p>Bouton blanc sur rouge 5,0:1 · encre sur ciel 14,8:1</p></div>
+    <div class="moment"><h3>Le moment : la tempête (le temps qui passe, la mesure)</h3><p>Le visiteur fait souffler la tempête en défilant : l'anémomètre monte jusqu'à 120 km/h et le toit cède point par point, d'abord la mousse et les vieilles tuiles (dès 70–80 km/h), puis la gouttière, puis la rive et le faîtage. Il comprend où un toit lâche en premier et à quelle vitesse, et ce que couvre en général l'assurance (vents de plus de 100 km/h). Il peut ensuite appeler l'urgence : bâche posée sous 48 h, diagnostic photographié pour l'assureur. À la fin, l'éclaircie : le soleil du logo revient derrière le toit réparé.</p></div>
+    <div><h3>Sur téléphone</h3><p>La maison plein écran, épinglée ; l'anémomètre en haut, la légende du point qui cède en bas.</p></div>
+    <div class="plan"><b>Plan :</b> ouverture (ciel qui file en WebGL au-dessus des toits) · services · <b>la tempête</b> (remplace le bloc urgence) · pack entretien · prix repères · le chantier en 5 temps · zone · questions · appel. Favorite la plus proche par le niveau : Ice Attitude.</div>
+  </div>
+</article>
+
+<article class="card" style="--acc:#f7b12f">
+  <div class="top" style="background:#c4291a;color:#fff">
+    <div class="tag"><span style="background:#f7b12f;color:#2b2623">2 · Contre-pied</span><span style="background:#fff;color:#c4291a">La pente</span></div>
+    <p class="spec" style="font:700 clamp(34px,3.4vw,48px)/1.02 'Space Grotesk'">Chaque toit a sa pente. Chaque pente, ses tuiles.</p>
+    <span class="btn" style="background:#f7b12f;color:#2b2623;font-family:'Space Grotesk'">Diagnostic gratuit</span>
+  </div>
+  <div class="sw">
+    <div style="background:#c4291a;color:#fff">Rouge tuile<br><code>#c4291a</code></div>
+    <div style="background:#8f2014;color:#fff">Tuile sombre<br><code>#8f2014</code></div>
+    <div style="background:#ffffff;color:#2b2623">Blanc<br><code>#ffffff</code></div>
+    <div style="background:#2b2623;color:#fff">Anthracite<br><code>#2b2623</code></div>
+    <div style="background:#f7b12f;color:#2b2623">Soleil<br><code>#f7b12f</code></div>
+  </div>
+  <div class="body">
+    <div><h3>Ambiance</h3><p>Le rouge du logo pris en grand, comme une affiche : le toit se dessine en traits blancs, à la craie de couvreur. Pages utiles (catalogue, devis, contact) sur blanc. Aucune crème, aucun empattement.</p></div>
+    <div><h3>Typographies</h3><p><b style="font-family:'Space Grotesk'">Space Grotesk</b> gras, titres unis · <code>IBM Plex Mono</code> pour les cotes et les chiffres.</p></div>
+    <div><h3>Contraste</h3><p>Bouton anthracite sur soleil 8,2:1 · blanc sur rouge 5,7:1</p></div>
+    <div class="moment"><h3>Le moment : la pente (le geste, l'outil utile)</h3><p>Le visiteur incline le toit du doigt ou en défilant, de 15° à 50°, et la couverture change : tuile canal, à emboîtement, plate, ardoise. Il comprend ce que sa pente permet selon les repères publiés par AC Toiture (tuile canal dès 25 %, emboîtement dès 30 %, ardoise dès 45 %, tuile plate dès 50 %), avec le poids, la durée de vie et le prix posé de chaque matériau. Il peut ensuite demander un diagnostic, matériau déjà choisi.</p></div>
+    <div><h3>Sur téléphone</h3><p>Le pignon plein écran, une poignée au faîtage ; la fiche du matériau sous le toit.</p></div>
+    <div class="plan"><b>Plan :</b> ouverture courte (le toit se trace) · <b>la pente</b> (remplace le bloc matériaux) · services en planches · le chantier sur 14 jours · pack entretien · zone · garanties · appel. Favorite la plus proche : Agence AE.</div>
+  </div>
+</article>
+
+<article class="card" style="--acc:#d32a17">
+  <div class="top" style="background:#fbfbf8;color:#1b241c">
+    <div class="tag"><span style="background:#d32a17;color:#fff">3</span><span style="background:#233126;color:#fbfbf8">Coup de propre</span></div>
+    <p class="spec" style="font:700 clamp(30px,3vw,42px)/1.06 'Unbounded'">Un toit propre dure plus longtemps.</p>
+    <span class="btn" style="background:#d32a17;color:#fff;font-family:'Figtree'">Diagnostic gratuit</span>
+  </div>
+  <div class="sw">
+    <div style="background:#fbfbf8;color:#1b241c">Lavé<br><code>#fbfbf8</code></div>
+    <div style="background:#e8eee2;color:#1b241c">Lichen pâle<br><code>#e8eee2</code></div>
+    <div style="background:#233126;color:#fbfbf8">Mousse<br><code>#233126</code></div>
+    <div style="background:#d32a17;color:#fff">Rouge du logo<br><code>#d32a17</code></div>
+    <div style="background:#f7b12f;color:#1b241c">Soleil<br><code>#f7b12f</code></div>
+  </div>
+  <div class="body">
+    <div><h3>Ambiance</h3><p>Le toit qui retrouve sa couleur : beaucoup de blanc, un vert mousse profond pour les bandes fortes, le rouge du logo pour agir.</p></div>
+    <div><h3>Typographies</h3><p><b style="font-family:Unbounded">Unbounded</b>, rond et large, titres unis · <span style="font-family:Figtree">Figtree</span> pour le texte.</p></div>
+    <div><h3>Contraste</h3><p>Bouton blanc sur rouge 5,0:1 · lavé sur mousse 12,3:1</p></div>
+    <div class="moment"><h3>Le moment : le grand nettoyage (le geste, la matière)</h3><p>Le visiteur fait passer la brosse puis la lance sur un pan couvert de mousse ; la mousse part en passes et la terre cuite reprend sa couleur. Il comprend ce que contient le pack entretien 2026 (diagnostic photographié, démoussage en deux étapes, hydrofuge efficace 8 à 10 ans, jusqu'à 5 tuiles remplacées) et pourquoi : un toit non entretenu peut perdre 30 % de sa durée de vie. Il peut ensuite réserver son diagnostic gratuit (interventions de mars à novembre).</p></div>
+    <div><h3>Sur téléphone</h3><p>Le pan de toit plein écran ; la brosse avance au défilement, le doigt peut frotter en plus.</p></div>
+    <div class="plan"><b>Plan :</b> ouverture · <b>le grand nettoyage</b> (remplace le bloc entretien) · services · urgence en bande sombre · prix repères · étapes · zone · questions · appel. Favorite la plus proche : Dépannage 60.</div>
+  </div>
+</article>
+
+</main>
+</body>
+</html>

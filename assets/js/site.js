@@ -1,0 +1,278 @@
+/* AC Toiture : effets propres au client.
+   - intro : le toit rouge du logo se trace, le soleil se lève puis glisse jusqu'au disque de l'ouverture ;
+   - tempete (le moment de l'accueil) : le défilement fait monter le vent, le toit cède point par point, puis l'éclaircie ;
+   - eclaircie : le ciel du grand appel se dégage à l'arrivée. */
+import { demarrer, boucle, versObjet } from './socle/index.js?v=1';
+
+const gsap = window.gsap;
+const borne = (x) => Math.max(0, Math.min(1, x));
+const interp = (pts, x) => {
+  for (let i = 1; i < pts.length; i++) {
+    if (x <= pts[i][0]) { const [x0, y0] = pts[i - 1], [x1, y1] = pts[i]; return y0 + (y1 - y0) * borne((x - x0) / (x1 - x0)); }
+  }
+  return pts[pts.length - 1][1];
+};
+
+/* Le moment : la tempête. Tout se calcule à partir de la progression p (0 → 1) : retour arrière, rechargement
+   au milieu et lien profond retrouvent le même état. Une boucle (à l'écran seulement) lisse p et fait battre les tuiles. */
+function tempete() {
+  const s = document.querySelector('.tempete');
+  if (!s || !window.ScrollTrigger) return;
+  const cadre = s.querySelector('.tempete-cadre');
+  const q = (sel) => [...s.querySelectorAll(sel)];
+  const mousses = q('[data-t~="mousse"]:not([data-t~="vole"])'), volent = q('[data-t~="vole"]');
+  const bords = [...q('[data-t="rive"]').reverse(), ...q('[data-t="faitage"]')];
+  const gout = s.querySelector('.t-gouttiere'), arbre = s.querySelector('.t-arbre-tige');
+  const bache = s.querySelector('.t-bache'), soleil = s.querySelector('.t-soleil-g');
+  const orage = s.querySelector('.ciel--orage'), eclaircie = s.querySelector('.ciel--eclaircie');
+  const fenetres = q('.t-fenetre'), aiguille = s.querySelector('.anemo-aiguille'), chiffre = s.querySelector('.anemo-chiffre');
+  const etapes = q('.tempete-etape'), details = q('.tempete-detail');
+  const canvas = s.querySelector('.tempete-pluie'), ctx = canvas.getContext('2d');
+  const nuages = q('.nuage').map((el, i) => ({ el, x: +el.dataset.x, v: 10 + (i % 4) * 4 }));
+  const sombres = s.querySelector('.nuages--sombres'), clairs = s.querySelector('.nuages--clairs');
+  let derive = 0;
+  const VENT = [[0, 0], [0.1, 0], [0.24, 76], [0.38, 80], [0.45, 100], [0.58, 104], [0.65, 120], [0.8, 124], [0.86, 12], [0.9, 0], [1, 0]];
+  let p = 0, pl = 0, etape = -1, valeur = -1, allume = null, w = 0, h = 0, dpr = 1;
+  const gouttes = Array.from({ length: 260 }, () => ({ x: Math.random(), y: Math.random(), v: 0.6 + Math.random() * 0.8, l: 0.5 + Math.random() }));
+  const feuilles = Array.from({ length: 14 }, (_, i) => ({ x: Math.random(), y: 0.3 + Math.random() * 0.6, v: 0.5 + Math.random(), r: Math.random() * 6, c: i % 3 }));
+
+  const mesurer = () => {
+    dpr = Math.min(window.devicePixelRatio || 1, window.innerWidth < 761 ? 1 : 1.25);
+    w = cadre.clientWidth; h = cadre.clientHeight;
+    canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
+  };
+  mesurer();
+  window.addEventListener('resize', mesurer);
+
+  const ecrire = (el, t) => { el.style.transform = t; };
+  function rendre(pp, t, dt) {
+    const v = interp(VENT, pp), force = v / 120;
+    const repare = borne((pp - 0.9) / 0.06), d = Math.min(pp, 0.8), k = 1 - repare;
+    /* Mousse et vieilles tuiles : elles se soulèvent et battent dès 70 km/h. */
+    const leve = borne((d - 0.2) / 0.12) * k;
+    mousses.forEach((el, i) => ecrire(el, `rotate(${(-leve * (10 + 7 * Math.sin(t * 17 + i * 1.7)) * Math.min(1, force + 0.2)).toFixed(2)}deg)`));
+    volent.forEach((el, i) => {
+      const f = borne((d - 0.3 - i * 0.02) / 0.1) * k;
+      ecrire(el, `translate(${(620 * f).toFixed(1)}px, ${(-200 * f + 120 * f * f).toFixed(1)}px) rotate(${(430 * f - leve * 12).toFixed(1)}deg)`);
+      el.style.opacity = (1 - borne((f - 0.75) / 0.25)).toFixed(3);
+    });
+    /* Gouttière : le bout gauche se décroche autour de 100 km/h. */
+    const g = borne((d - 0.44) / 0.1) * k;
+    ecrire(gout, `rotate(${(-21 * g + Math.sin(t * 13) * 2.5 * g * force).toFixed(2)}deg)`);
+    /* Rive puis faîtage : les tuiles partent une à une vers 120 km/h. */
+    bords.forEach((el, i) => {
+      const f = borne((d - 0.62 - i * 0.0055) / 0.07) * k;
+      const sens = i % 2 ? 1 : -1;
+      ecrire(el, `translate(${(560 * f + 40 * f * i % 90).toFixed(1)}px, ${(-240 * f + 170 * f * f).toFixed(1)}px) rotate(${(sens * 480 * f).toFixed(1)}deg)`);
+      el.style.opacity = (1 - borne((f - 0.7) / 0.3)).toFixed(3);
+    });
+    /* Bâche posée 48 h plus tard, puis retirée quand le toit est refait. */
+    const bOn = borne((pp - 0.82) / 0.04), bOff = borne((pp - 0.93) / 0.04);
+    bache.style.opacity = (bOn * (1 - bOff)).toFixed(3);
+    ecrire(bache, `scaleY(${Math.max(0.001, bOn).toFixed(3)})`);
+    /* Ciel, fenêtres, soleil du logo. */
+    const o = borne((pp - 0.12) / 0.2) * (1 - borne((pp - 0.84) / 0.08));
+    orage.style.opacity = o.toFixed(3);
+    sombres.style.opacity = o.toFixed(3);
+    clairs.style.opacity = (1 - o).toFixed(3);
+    derive += dt * (1 + v * 0.9);
+    nuages.forEach((n) => ecrire(n.el, `translateX(${(((n.x + derive * n.v * 0.6) % 1800) - 220).toFixed(1)}px)`));
+    eclaircie.style.opacity = borne((pp - 0.86) / 0.1).toFixed(3);
+    const nuit = o > 0.5;
+    if (nuit !== allume) { allume = nuit; fenetres.forEach((f) => f.classList.toggle('allumee', nuit)); }
+    ecrire(soleil, `translateY(${(-200 * borne((pp - 0.86) / 0.12)).toFixed(1)}px)`);
+    ecrire(arbre, `rotate(${(force * 11 + Math.sin(t * (1.6 + force * 4)) * (0.8 + force * 3)).toFixed(2)}deg)`);
+    /* Anémomètre. */
+    ecrire(aiguille, `rotate(${(-90 + 180 * Math.min(v, 140) / 140).toFixed(1)}deg)`);
+    const vr = Math.round(v);
+    if (vr !== valeur) { valeur = vr; chiffre.textContent = String(vr); }
+    /* Étape en cours. */
+    const e = Math.min(4, Math.floor(pp * 5 + 0.0001));
+    if (e !== etape) {
+      etape = e;
+      etapes.forEach((el, i) => el.classList.toggle('en-cours', i === e));
+      details.forEach((el, i) => el.classList.toggle('en-cours', i === e));
+    }
+    /* Pluie et feuilles. */
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, w, h);
+    const pluie = borne((pp - 0.14) / 0.12) * (1 - borne((pp - 0.8) / 0.06));
+    if (pluie > 0.01) {
+      const n = Math.round(gouttes.length * pluie * (w < 761 ? 0.55 : 1)), dx = 0.15 + force * 0.9;
+      ctx.strokeStyle = 'rgba(214, 226, 236, 0.55)'; ctx.lineWidth = 1.2; ctx.beginPath();
+      for (let i = 0; i < n; i++) {
+        const gt = gouttes[i];
+        gt.y += dt * gt.v * 1.6; gt.x += dt * gt.v * dx * 1.6 * (h / w);
+        if (gt.y > 1) { gt.y -= 1; gt.x = Math.random(); }
+        if (gt.x > 1) gt.x -= 1;
+        const x = gt.x * w, y = gt.y * h, len = 14 + gt.l * 16;
+        ctx.moveTo(x, y); ctx.lineTo(x - dx * len * 0.6, y - len);
+      }
+      ctx.stroke();
+    }
+    if (force > 0.35 && pp < 0.84) {
+      const nf = Math.round(feuilles.length * borne((force - 0.35) / 0.5));
+      for (let i = 0; i < nf; i++) {
+        const f = feuilles[i];
+        f.x += dt * f.v * force * 0.55; f.r += dt * 6;
+        if (f.x > 1.05) { f.x = -0.05; f.y = 0.25 + Math.random() * 0.6; }
+        const x = f.x * w, y = f.y * h + Math.sin(f.r) * 12;
+        ctx.save(); ctx.translate(x, y); ctx.rotate(f.r);
+        ctx.fillStyle = ['#6f8a4a', '#a9783c', '#8aa35a'][f.c];
+        ctx.beginPath(); ctx.ellipse(0, 0, 7, 3.4, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+      }
+    }
+  }
+
+  window.ScrollTrigger.create({
+    trigger: s, start: 'top top', end: 'bottom bottom',
+    onUpdate: (self) => { p = self.progress; },
+    onRefresh: (self) => { p = self.progress; pl = p; mesurer(); rendre(p, 0, 0); },
+  });
+  boucle(cadre, (dt, t) => {
+    pl += (p - pl) * Math.min(1, dt * 9);
+    if (Math.abs(p - pl) < 0.0005) pl = p;
+    rendre(pl, t, dt);
+  });
+  rendre(0, 0, 0);
+}
+
+/* Grand appel : la couche d'orage se dissipe à mesure que la section entre à l'écran. */
+function eclaircie() {
+  const s = document.querySelector('.appel');
+  if (!s || !gsap || !window.ScrollTrigger) return;
+  gsap.fromTo(s.querySelector('.appel-orage'), { opacity: 0.62 }, { opacity: 0.12, ease: 'none', scrollTrigger: { trigger: s, start: 'top 85%', end: 'center 55%', scrub: true } });
+}
+
+/* Ouverture de la page Entretien et urgence : une averse sur la photo, qui s'arrête à mesure qu'on descend. */
+function averse() {
+  const canvas = document.querySelector('.urg-pluie');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d'), boite = canvas.parentElement;
+  const gouttes = Array.from({ length: 140 }, () => ({ x: Math.random(), y: Math.random(), v: 0.7 + Math.random() * 0.7, l: 0.5 + Math.random() }));
+  let w = 0, h = 0, dpr = 1, force = 1;
+  const mesurer = () => { dpr = Math.min(window.devicePixelRatio || 1, 1.25); w = boite.clientWidth; h = boite.clientHeight; canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr); };
+  mesurer(); window.addEventListener('resize', mesurer);
+  if (window.ScrollTrigger) window.ScrollTrigger.create({ trigger: boite, start: 'top top', end: 'bottom top', onUpdate: (st) => { force = 1 - st.progress; }, onRefresh: (st) => { force = 1 - st.progress; } });
+  boucle(boite, (dt) => {
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, w, h);
+    const n = Math.round(gouttes.length * (0.25 + 0.75 * force) * (w < 500 ? 0.6 : 1));
+    ctx.strokeStyle = 'rgba(220, 230, 240, 0.5)'; ctx.lineWidth = 1.1; ctx.beginPath();
+    for (let i = 0; i < n; i++) {
+      const g = gouttes[i];
+      g.y += dt * g.v * 1.3; g.x += dt * g.v * 0.25;
+      if (g.y > 1) { g.y -= 1; g.x = Math.random(); } if (g.x > 1) g.x -= 1;
+      const x = g.x * w, y = g.y * h, len = 12 + g.l * 14;
+      ctx.moveTo(x, y); ctx.lineTo(x - len * 0.2, y - len);
+    }
+    ctx.stroke();
+  });
+}
+
+/* Glossaire : recherche sans accents, majuscules ni pluriels ; le terme cherché reste dans l'adresse (?q=). */
+function glossaire() {
+  const champ = document.getElementById('q-glossaire');
+  if (!champ) return;
+  const form = champ.closest('form'), termes = [...document.querySelectorAll('.terme')], groupes = [...document.querySelectorAll('.glossaire-groupe')];
+  const compte = document.querySelector('[data-glossaire-compte]'), aucun = document.querySelector('[data-glossaire-aucun]');
+  const norm = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+  const racine = (m) => m.replace(/(aux|eaux|s|x)$/, '');
+  const filtrer = (q, maj = true) => {
+    const mots = norm(q).split(/\s+/).filter(Boolean).map(racine);
+    let n = 0;
+    termes.forEach((t) => { const ok = mots.every((m) => t.dataset.terme.includes(m)); t.hidden = !ok; if (ok) n++; });
+    groupes.forEach((g) => { g.hidden = !g.querySelector('.terme:not([hidden])'); });
+    document.querySelectorAll('[data-lettre]').forEach((a) => a.classList.toggle('vide', !!document.getElementById(`lettre-${a.dataset.lettre.toLowerCase()}`)?.hidden));
+    compte.hidden = !mots.length; compte.textContent = mots.length ? `${n} mot${n > 1 ? 's' : ''} affiché${n > 1 ? 's' : ''}` : '';
+    aucun.hidden = n > 0;
+    if (maj) { const u = new URL(location.href); if (q.trim()) u.searchParams.set('q', q.trim()); else u.searchParams.delete('q'); history.replaceState(history.state, '', u); }
+    window.ScrollTrigger && window.ScrollTrigger.refresh();
+  };
+  let minuterie = 0;
+  champ.addEventListener('input', () => { clearTimeout(minuterie); minuterie = setTimeout(() => filtrer(champ.value), 120); });
+  form.addEventListener('submit', (e) => { e.preventDefault(); filtrer(champ.value); document.getElementById('glossaire').scrollIntoView({ behavior: 'instant' }); });
+  const q = new URLSearchParams(location.search).get('q');
+  if (q) { champ.value = q; filtrer(q, false); }
+}
+
+/* Formulaire de diagnostic en trois étapes : une étape à la fois, hauteur animée, récapitulatif en direct. */
+function etapes() {
+  const f = document.querySelector('[data-etapes]');
+  if (!f) return;
+  const blocs = [...f.querySelectorAll('.etape')], nav = f.querySelector('[data-etapes-nav]'), progres = f.querySelector('[data-etapes-progres]');
+  const suiv = f.querySelector('[data-etape-suivante]'), prec = f.querySelector('[data-etape-precedente]');
+  const modele = progres.textContent;
+  let i = 0;
+  const montrer = (n, focus) => {
+    const h0 = f.offsetHeight;
+    i = n;
+    blocs.forEach((b, k) => { b.hidden = k !== n; });
+    nav.hidden = false; progres.hidden = false;
+    progres.textContent = modele.replace(/\d/, String(n + 1));
+    prec.hidden = n === 0; suiv.hidden = n === blocs.length - 1;
+    if (gsap) gsap.fromTo(f, { height: h0 }, { height: f.scrollHeight, duration: 0.35, ease: 'power2.out', clearProps: 'height', onComplete: () => window.ScrollTrigger && window.ScrollTrigger.refresh() });
+    if (focus) { const c = blocs[n].querySelector('input:not([type=radio]), select, textarea, input:checked'); c && c.focus({ preventScroll: false }); }
+  };
+  const valide = () => {
+    let premier = null;
+    blocs[i].querySelectorAll('[required]').forEach((c) => {
+      const vide = !c.value.trim();
+      c.toggleAttribute('aria-invalid', vide);
+      let p = document.getElementById('erreur-' + c.id);
+      if (vide && !p) { p = document.createElement('p'); p.id = 'erreur-' + c.id; p.className = 'champ-erreur'; p.setAttribute('aria-live', 'polite'); c.closest('.champ').appendChild(p); c.setAttribute('aria-describedby', p.id); }
+      if (p) p.textContent = vide ? 'Ce champ est à remplir.' : '';
+      if (vide && !premier) premier = c;
+    });
+    if (premier) premier.focus();
+    return !premier;
+  };
+  suiv.addEventListener('click', () => { if (valide()) montrer(i + 1, true); });
+  prec.addEventListener('click', () => montrer(i - 1, true));
+  /* Récapitulatif. */
+  const recap = (nom) => {
+    const dd = document.querySelector(`[data-recap-champ="${nom}"]`); if (!dd) return;
+    const c = f.querySelector(`[name="${nom}"]:checked`) || f.querySelector(`[name="${nom}"]`);
+    let v = c ? (c.tagName === 'SELECT' ? c.options[c.selectedIndex].text : c.type === 'radio' ? c.nextElementSibling.textContent : c.value.trim()) : '';
+    dd.textContent = v || dd.dataset.vide || '';
+  };
+  f.addEventListener('input', () => ['besoin', 'couverture', 'commune'].forEach(recap));
+  f.addEventListener('change', () => ['besoin', 'couverture', 'commune'].forEach(recap));
+  ['besoin', 'couverture', 'commune'].forEach(recap);
+  blocs.forEach((b, k) => { b.hidden = k !== 0; });
+  nav.hidden = false; progres.hidden = false; prec.hidden = true;
+}
+
+demarrer({
+  preparer() {
+    tempete();
+    eclaircie();
+    averse();
+    glossaire();
+    etapes();
+  },
+  /* Intro (≈ 2,3 s) : le toit du logo se trace, le soleil se lève, puis il glisse jusqu'au disque « 48 h »
+     (objet d'ouverture de l'accueil) ou au centre de l'objet d'ouverture des autres pages, et la page s'ouvre en cercle. */
+  jouer() {
+    if (!gsap) return null;
+    const soleil = document.querySelector('.intro-soleil');
+    if (soleil) gsap.set(soleil, { scale: 1, y: 0 });
+    const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+    tl.fromTo('.intro-toit-trait', { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.6, ease: 'power2.inOut' }, 0)
+      .fromTo(soleil, { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.45, ease: 'back.out(2)', immediateRender: false }, 0.35)
+      .fromTo('.ouverture-nom, .ouverture-ligne', { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35, stagger: 0.08 }, 0.45)
+      .to('.intro-toit, .ouverture-nom, .ouverture-ligne', { opacity: 0, duration: 0.25 }, 1.0);
+    versObjet(tl, { a: 1.05, objet: soleil });
+    if (document.querySelector('.ouv-titre')) {
+      tl.fromTo('.ouv .surtitre, .ouv-titre, .ouv-texte, .ouv-actions', { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, stagger: 0.08 }, 1.6);
+    }
+    return tl;
+  },
+  etatFinal() {
+    if (!gsap) return;
+    gsap.set('.ouv .surtitre, .ouv-titre, .ouv-texte, .ouv-actions', { clearProps: 'transform,opacity' });
+  },
+  arrivee() {
+    if (!gsap || !document.querySelector('.ouv-titre')) return;
+    gsap.fromTo('.ouv .surtitre, .ouv-titre, .ouv-texte, .ouv-actions', { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, stagger: 0.08, ease: 'power3.out', delay: 0.1 });
+  },
+});

@@ -1,0 +1,131 @@
+{
+ "reflexes": [
+  [
+   "Ne montez pas sur le toit",
+   "Toit glissant, éléments instables : laissez la hauteur à un couvreur équipé."
+  ],
+  [
+   "Recueillez l'eau",
+   "Seaux sous les gouttes, bâches sur les meubles et les sols, et épongez régulièrement."
+  ],
+  [
+   "Coupez le courant de la zone",
+   "Si l'eau approche d'un luminaire, d'une prise ou du tableau électrique."
+  ],
+  [
+   "Photographiez les dégâts",
+   "Sous plusieurs angles, avec la date et l'heure, avant de nettoyer : votre assureur en aura besoin."
+  ],
+  [
+   "Faites poser une bâche",
+   "Une protection provisoire, posée par un couvreur, le temps du diagnostic complet."
+  ],
+  [
+   "Ne colmatez pas vous-même",
+   "Ni mastic ni ruban adhésif, et n'attendez pas que « ça sèche »."
+  ]
+ ],
+ "vigilance": [
+  [
+   "Tuiles de faîtage et de rive",
+   "Les premières emportées : une tuile manquante expose l'écran de sous-toiture ou la charpente."
+  ],
+  [
+   "Gouttières et chéneaux",
+   "Arrachés ou tordus, surtout s'ils étaient encombrés de feuilles."
+  ],
+  [
+   "Un faîtage qui « gondole »",
+   "Signe d'une possible déformation de la charpente : à faire vérifier en priorité."
+  ],
+  [
+   "Depuis le sol, aux jumelles",
+   "Tuiles déplacées ou fissurées, mousse dense, solin décollé : notez ce que vous voyez."
+  ]
+ ],
+ "assurance": {
+  "couvert": [
+   "Tempête : vents de plus de 100 km/h en général",
+   "Grêle",
+   "Poids de la neige : 30 cm pèsent 90 à 150 kg/m²"
+  ],
+  "pasCouvert": [
+   "L'usure normale",
+   "Le manque d'entretien"
+  ],
+  "conseil": "Gardez une facture d'entretien récente, et déclarez le sinistre dans le délai de votre contrat (5 jours ouvrés en général), de préférence par lettre recommandée."
+ },
+ "pack": {
+  "contenu": [
+   [
+    "Diagnostic complet",
+    "Rapport photographié, inclus sans supplément."
+   ],
+   [
+    "Démoussage en deux étapes",
+    "Nettoyage mécanique, puis biocide appliqué à la lance."
+   ],
+   [
+    "Traitement hydrofuge",
+    "Respirant, d'une efficacité de 8 à 10 ans."
+   ],
+   [
+    "Gouttières",
+    "Décompactées, rincées, descentes contrôlées."
+   ],
+   [
+    "Tuiles remplacées",
+    "Jusqu'à 5 incluses ; au-delà, devis complémentaire."
+   ],
+   [
+    "Rapport et garantie",
+    "Rapport avant et après par e-mail, garantie repousse de la mousse."
+   ]
+  ],
+  "deroule": [
+   [
+    "Vous appelez",
+    "Ou le formulaire, en deux minutes."
+   ],
+   [
+    "Diagnostic sur place",
+    "Le toit est inspecté, photos à l'appui."
+   ],
+   [
+    "Devis",
+    "Remis sur place ou sous 48 h."
+   ],
+   [
+    "Intervention",
+    "1 à 2 jours ; environ une journée sous 150 m²."
+   ],
+   [
+    "Rapport",
+    "Envoyé sous 48 h."
+   ]
+  ],
+  "conditions": [
+   "Interventions de mars à novembre : l'hydrofuge demande plus de 5 °C et un toit sec.",
+   "Tout se fait par l'extérieur : pas besoin de vider les combles.",
+   "Au-delà de 20 % de tuiles fissurées, ou si la charpente est abîmée, une réfection est conseillée plutôt qu'un entretien."
+  ]
+ },
+ "calendrier": [
+  [
+   "Automne",
+   "Videz gouttières et chéneaux, jetez un œil à la couverture depuis le sol."
+  ],
+  [
+   "Novembre",
+   "Vérifiez solins et joints des fenêtres de toit avant l'hiver."
+  ],
+  [
+   "Printemps",
+   "Faites le bilan de l'hiver ; traitement anti-mousse si besoin."
+  ],
+  [
+   "Tous les 3 à 5 ans",
+   "Un diagnostic complet par un professionnel."
+  ]
+ ]
+}

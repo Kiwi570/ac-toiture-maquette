@@ -1,0 +1,14 @@
+{
+ "siteActuel": "www.ac-toiture.com",
+ "pagesTypes": [
+  "/",
+  "/services",
+  "/entretien-urgence",
+  "/contact"
+ ],
+ "effets": [
+  "tempete",
+  "eclaircie",
+  "averse"
+ ]
+}

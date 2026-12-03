@@ -1,0 +1,13 @@
+Aperçu de / · dossier /home/claude/ac-toiture-maquette/_audit/apercu
+  ordinateur : intro 2.8 s, défilement 20 s, voile vers /services · accueil-ordinateur.mp4 (3171 Ko)
+  telephone : intro 2.7 s, défilement 20 s, voile vers /services · accueil-telephone.mp4 (1250 Ko)
+  planche.jpg (avec la vitrine en tête)
+  ordinateur : premier écran, 0 % bouge seul en 2 s, 0 % réagit à la souris (pour information : un premier écran sobre est permis)
+  telephone : premier écran, 0 % bouge seul en 2 s (pour information : un premier écran sobre est permis)
+  ordinateur : le moment occupe 99 % de l’écran, scène de 4,6 écran(s), en place pendant le défilement, 74 % de l’écran change du début à la fin
+  téléphone : le moment occupe 100 % de l’écran, scène de 4,3 écran(s), en place pendant le défilement, 74 % de l’écran change du début à la fin
+  ordinateur : accueil de 14 écrans de défilement, scènes épinglées comprises · aucun écran presque vide sur 26
+  telephone : accueil de 15.7 écrans de défilement, scènes épinglées comprises · aucun écran presque vide sur 27
+  images-ordinateur.jpg, images-telephone.jpg (le film en mosaïque), vides.json, moment.json
+  Les trois questions du moment, à vérifier sur le film du TÉLÉPHONE : occupe-t-il l’écran ? est-ce le visiteur qui le fait avancer ? la phrase « Le visiteur voit ou essaie… Il comprend… Il peut ensuite… » est-elle vraie ?
+  À regarder soi-même avant de l’envoyer, à côté de la planche des favorites (_suivi/favoris.jpg) : l’accueil est-il à leur niveau, sans leur ressembler ?

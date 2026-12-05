@@ -1,13 +1,16 @@
 {
- "id": "20261203-150657-standard-cible",
- "date": "2026-12-03T15:17:09.593Z",
- "niveau": "standard",
- "pages": "/conseils,/contact,/entretien-urgence",
- "etapes": "toutes",
- "version": "1",
+ "id": "20261204-165731-complet-cible-partiel",
+ "date": "2026-12-04T17:02:19.426Z",
+ "niveau": "complet",
+ "pages": "/,/agence-paray,/nos-agences,/agence-saint-maur,/agence-les-clayes",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "2",
  "echecs": 0,
- "aRegarder": 15,
- "nonLances": 1,
+ "aRegarder": 21,
+ "nonLances": 0,
  "manquants": 0,
  "statut": "complet"
 }

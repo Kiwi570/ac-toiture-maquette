@@ -4,11 +4,15 @@
   "/",
   "/services",
   "/entretien-urgence",
-  "/contact"
+  "/contact",
+  "/nos-agences",
+  "/agence-versailles"
  ],
  "effets": [
   "tempete",
   "eclaircie",
-  "averse"
+  "averse",
+  "trouver",
+  "zoom-carte"
  ]
 }

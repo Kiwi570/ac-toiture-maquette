@@ -37,6 +37,216 @@
       "recouvrement": 0
     },
     {
+      "page": "agence-clamart",
+      "langue": "fr",
+      "fichier": "assets/partage/agence-clamart-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/service-gouttieres-1168.webp",
+      "poids": 78480,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 573,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "agence-les-clayes",
+      "langue": "fr",
+      "fichier": "assets/partage/agence-les-clayes-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/service-renovation-1168.webp",
+      "poids": 88949,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 573,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "agence-montevrain",
+      "langue": "fr",
+      "fichier": "assets/partage/agence-montevrain-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/service-demoussage-1168.webp",
+      "poids": 120236,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 573,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "agence-paray",
+      "langue": "fr",
+      "fichier": "assets/partage/agence-paray-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/service-etancheite-1168.webp",
+      "poids": 78189,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 573,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 202,
+          "l": 480,
+          "h": 258
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "agence-saint-maur",
+      "langue": "fr",
+      "fichier": "assets/partage/agence-saint-maur-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/entretien-gouttiere-1600.webp",
+      "poids": 92284,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 573,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "agence-versailles",
+      "langue": "fr",
+      "fichier": "assets/partage/agence-versailles-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/service-zinguerie-1168.webp",
+      "poids": 100238,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 573,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
       "page": "conseils",
       "langue": "fr",
       "fichier": "assets/partage/conseils-fr.jpg",
@@ -113,6 +323,41 @@
       "gabarit": "droite",
       "image": "grok/urgence-ouverture-1280.webp",
       "poids": 73224,
+      "sujet": {
+        "x": 600,
+        "y": 35,
+        "l": 600,
+        "h": 595
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "nos-agences",
+      "langue": "fr",
+      "fichier": "assets/partage/nos-agences-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/accueil-appel-1280.webp",
+      "poids": 82462,
       "sujet": {
         "x": 600,
         "y": 35,

@@ -2,7 +2,7 @@
    - intro : le toit rouge du logo se trace, le soleil se lève puis glisse jusqu'au disque de l'ouverture ;
    - tempete (le moment de l'accueil) : le défilement fait monter le vent, le toit cède point par point, puis l'éclaircie ;
    - eclaircie : le ciel du grand appel se dégage à l'arrivée. */
-import { demarrer, boucle, versObjet } from './socle/index.js?v=1';
+import { demarrer, boucle, versObjet } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const borne = (x) => Math.max(0, Math.min(1, x));
@@ -242,6 +242,141 @@ function etapes() {
   nav.hidden = false; progres.hidden = false; prec.hidden = true;
 }
 
+/* ===== v2 : agences. ===== */
+const normaliser = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+  .replace(/[’'`-]/g, ' ').replace(/\bsaint(e?)\b/g, 'st$1').replace(/^(l|le|la|les)\s+/, '').replace(/\s+/g, ' ').trim();
+let communesPromesse = null;
+const chargerCommunes = () => {
+  communesPromesse = communesPromesse || fetch('/assets/data/communes.json?v=2').then((r) => r.json()).then((liste) => liste.map((r) => ({ nom: r[0], dep: r[1], cp: r[2], x: r[3], y: r[4], lat: r[5], lon: r[6], cle: normaliser(r[0]) })));
+  return communesPromesse;
+};
+const chercherCommunes = (liste, q) => {
+  const n = normaliser(q);
+  if (!n) return [];
+  if (/^\d{2,5}$/.test(n)) return liste.filter((c) => c.cp.startsWith(n)).slice(0, 7);
+  const debut = liste.filter((c) => c.cle.startsWith(n));
+  const dedans = n.length > 2 ? liste.filter((c) => !c.cle.startsWith(n) && c.cle.includes(n)) : [];
+  return [...debut, ...dedans].slice(0, 7);
+};
+const km = (a, b) => {
+  const r = Math.PI / 180, dLa = (b.lat - a.lat) * r, dLo = (b.lon - a.lon) * r;
+  const h = Math.sin(dLa / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dLo / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(h));
+};
+const lireAgences = () => [...document.querySelectorAll('[data-pin]')].map((el) => ({ id: el.dataset.pin, x: parseFloat(el.style.left), y: parseFloat(el.style.top), el }));
+let AGENCES = null;
+const agencesGeo = () => AGENCES || (AGENCES = fetch('/assets/data/agences.json?v=2').then((r) => r.json()));
+const plusProche = (agences, commune) => agences.map((a) => ({ a, d: km(commune, a) })).sort((p, q) => p.d - q.d)[0];
+
+/* Liste de suggestions accessible (combobox) : flèches, Entrée, Échap. */
+function suggestions(champ, liste, choisir) {
+  let items = [], i = -1, communes = [];
+  const fermer = () => { liste.hidden = true; champ.setAttribute('aria-expanded', 'false'); champ.removeAttribute('aria-activedescendant'); i = -1; };
+  const marquer = () => items.forEach((li, k) => li.setAttribute('aria-selected', String(k === i)));
+  const montrer = (res) => {
+    communes = res;
+    liste.innerHTML = '';
+    items = res.map((c, k) => {
+      const li = document.createElement('li');
+      li.id = `${liste.id}-${k}`; li.setAttribute('role', 'option');
+      li.append(document.createTextNode(c.nom));
+      const sp = document.createElement('span'); sp.textContent = `${c.cp} · ${c.dep}`; li.append(sp);
+      li.addEventListener('mousedown', (e) => { e.preventDefault(); champ.value = c.nom; fermer(); choisir(c); });
+      liste.append(li); return li;
+    });
+    liste.hidden = !items.length; champ.setAttribute('aria-expanded', String(!!items.length));
+  };
+  champ.addEventListener('focus', chargerCommunes, { once: true });
+  champ.addEventListener('input', async () => { const l = await chargerCommunes(); montrer(chercherCommunes(l, champ.value)); });
+  champ.addEventListener('keydown', async (e) => {
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      if (!items.length) return; e.preventDefault();
+      i = (i + (e.key === 'ArrowDown' ? 1 : items.length - 1)) % items.length; marquer(); champ.setAttribute('aria-activedescendant', items[i].id);
+    } else if (e.key === 'Enter') {
+      e.preventDefault();
+      const l = await chargerCommunes();
+      const c = i >= 0 ? communes[i] : chercherCommunes(l, champ.value)[0];
+      fermer();
+      if (c) { champ.value = c.nom; choisir(c); } else choisir(null);
+    } else if (e.key === 'Escape') fermer();
+  });
+  champ.addEventListener('blur', () => setTimeout(fermer, 120));
+}
+
+/* Page Nos agences : commune → épingle, tracé et agence la plus proche ; fiche lue → épingle allumée. */
+function trouverAgence() {
+  const form = document.querySelector('[data-trouver-agence]');
+  if (!form) return;
+  const champ = form.querySelector('input'), liste = form.querySelector('[role="listbox"]');
+  const res = document.querySelector('[data-resultat]'), carte = document.querySelector('.ag-carte-collee .ag-carte');
+  const moi = carte.querySelector('[data-moi]'), trace = carte.querySelector('.ag-trace'), ligne = trace.querySelector('line');
+  const pins = lireAgences();
+  const allumer = (id) => {
+    pins.forEach((p) => p.el.classList.toggle('ag-pin--actif', p.id === id));
+    document.querySelectorAll('[data-fiche]').forEach((f) => f.classList.toggle('actif', f.dataset.fiche === id));
+  };
+  form.addEventListener('submit', (e) => e.preventDefault());
+  suggestions(champ, liste, async (commune) => {
+    res.hidden = false;
+    const intro = res.querySelector('[data-r-introuvable]');
+    if (!commune) { intro.hidden = false; res.querySelector('.ag-resultat-agence').hidden = true; res.querySelector('.ag-resultat-actions').hidden = true; moi.hidden = true; trace.classList.remove('trace-on'); return; }
+    intro.hidden = true; res.querySelector('.ag-resultat-agence').hidden = false; res.querySelector('.ag-resultat-actions').hidden = false;
+    const agences = await agencesGeo();
+    const { a, d } = plusProche(agences, commune);
+    res.querySelector('[data-r-ville]').textContent = `Agence ${a.deVille}`;
+    res.querySelector('[data-r-distance]').textContent = d < 0.5 ? 'dans votre commune' : `à ${d.toFixed(1).replace('.', ',')} km à vol d'oiseau`;
+    const tel = res.querySelector('[data-r-tel]'); tel.textContent = a.tel; tel.href = `tel:${a.telLien}`;
+    res.querySelector('[data-r-devis]').href = `/contact?agence=${a.id}&commune=${encodeURIComponent(commune.nom)}#diagnostic`;
+    moi.hidden = false; moi.style.left = `${commune.x}%`; moi.style.top = `${commune.y}%`;
+    moi.classList.remove('tombe'); void moi.offsetWidth; moi.classList.add('tombe');
+    trace.classList.remove('trace-on');
+    ligne.setAttribute('x1', commune.x * 10); ligne.setAttribute('y1', commune.y * 8.05);
+    ligne.setAttribute('x2', a.x * 10); ligne.setAttribute('y2', a.y * 8.05);
+    requestAnimationFrame(() => requestAnimationFrame(() => trace.classList.add('trace-on')));
+    allumer(a.id);
+    const u = new URL(location.href); u.searchParams.set('commune', commune.nom); history.replaceState(history.state, '', u);
+    window.ScrollTrigger && window.ScrollTrigger.refresh();
+  });
+  /* Une épingle touchée mène à sa fiche ; une fiche au centre de l'écran allume son épingle. */
+  pins.forEach((p) => p.el.addEventListener('click', () => { const f = document.getElementById(`fiche-${p.id}`); if (f) f.scrollIntoView({ behavior: 'smooth', block: 'center' }); }));
+  const io = new IntersectionObserver((entrees) => entrees.forEach((en) => { if (en.isIntersecting) allumer(en.target.dataset.fiche); }), { rootMargin: '-45% 0px -45% 0px' });
+  document.querySelectorAll('[data-fiche]').forEach((f) => io.observe(f));
+  const q = new URLSearchParams(location.search).get('commune');
+  if (q) chargerCommunes().then((l) => { const c = chercherCommunes(l, q)[0]; if (c) { champ.value = c.nom; champ.dispatchEvent(new Event('input')); setTimeout(() => { liste.hidden = true; }, 0); } });
+}
+
+/* Page d'une agence : la carte d'Île-de-France zoome sur l'agence à l'ouverture ; les boutons d'offre choisissent le projet. */
+function zoomCarte(immediat) {
+  const c = document.querySelector('[data-zoom-carte]');
+  if (!c) return;
+  c.classList.toggle('sans-transition', !!immediat);
+  c.classList.add('zoome');
+}
+function choisirProjet() {
+  document.querySelectorAll('[data-choisir]').forEach((b) => b.addEventListener('click', () => {
+    const r = document.querySelector(`input[name="besoin"][value="${b.dataset.choisir}"]`);
+    if (r) { r.checked = true; r.dispatchEvent(new Event('change', { bubbles: true })); }
+  }));
+}
+
+/* Contact : la commune choisie indique l'agence qui recevra la demande (si « la plus proche » est choisi). */
+function agenceContact() {
+  const champ = document.querySelector('[data-commune-agence]');
+  if (!champ) return;
+  const sel = document.getElementById('f-agence'), vers = document.querySelector('[data-agence-vers]');
+  const maj = async () => {
+    const recap = document.querySelector('[data-recap-champ="agence"]');
+    if (sel.value !== 'auto') { vers.hidden = true; if (recap) recap.textContent = sel.options[sel.selectedIndex].text; return; }
+    const l = await chargerCommunes(), c = l.find((x) => x.cle === normaliser(champ.value));
+    if (!c) { vers.hidden = true; if (recap) recap.textContent = sel.options[0].text; return; }
+    const { a } = plusProche(await agencesGeo(), c);
+    vers.textContent = vers.dataset.modele.replace('{deVille}', a.deVille); vers.hidden = false;
+    if (recap) recap.textContent = a.ville;
+  };
+  champ.addEventListener('input', maj); champ.addEventListener('change', maj); sel.addEventListener('change', maj);
+  setTimeout(maj, 0);
+}
+
 demarrer({
   preparer() {
     tempete();
@@ -249,6 +384,9 @@ demarrer({
     averse();
     glossaire();
     etapes();
+    trouverAgence();
+    choisirProjet();
+    agenceContact();
   },
   /* Intro (≈ 2,3 s) : le toit du logo se trace, le soleil se lève, puis il glisse jusqu'au disque « 48 h »
      (objet d'ouverture de l'accueil) ou au centre de l'objet d'ouverture des autres pages, et la page s'ouvre en cercle. */
@@ -262,16 +400,19 @@ demarrer({
       .fromTo('.ouverture-nom, .ouverture-ligne', { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35, stagger: 0.08 }, 0.45)
       .to('.intro-toit, .ouverture-nom, .ouverture-ligne', { opacity: 0, duration: 0.25 }, 1.0);
     versObjet(tl, { a: 1.05, objet: soleil });
+    tl.call(() => zoomCarte(false), null, 1.7);
     if (document.querySelector('.ouv-titre')) {
       tl.fromTo('.ouv .surtitre, .ouv-titre, .ouv-texte, .ouv-actions', { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, stagger: 0.08 }, 1.6);
     }
     return tl;
   },
   etatFinal() {
+    zoomCarte(true);
     if (!gsap) return;
     gsap.set('.ouv .surtitre, .ouv-titre, .ouv-texte, .ouv-actions', { clearProps: 'transform,opacity' });
   },
   arrivee() {
+    setTimeout(() => zoomCarte(false), 250);
     if (!gsap || !document.querySelector('.ouv-titre')) return;
     gsap.fromTo('.ouv .surtitre, .ouv-titre, .ouv-texte, .ouv-actions', { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, stagger: 0.08, ease: 'power3.out', delay: 0.1 });
   },

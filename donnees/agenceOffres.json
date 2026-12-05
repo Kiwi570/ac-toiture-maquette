@@ -1,0 +1,32 @@
+{
+ "refPoints": [
+  "Dépose, écran sous-toiture, lattage, couverture neuve et zinguerie",
+  "Environ 150 €/m² hors isolation, avant aides",
+  "2 à 4 semaines pour une maison de 150 m²",
+  "Attestation décennale remise avant les travaux"
+ ],
+ "netPoints": [
+  "Démoussage en deux passes, sans haute pression",
+  "Traitement hydrofuge efficace 8 à 10 ans",
+  "Jusqu'à 5 tuiles remplacées dans le pack entretien",
+  "1 à 2 jours sur place, de mars à novembre"
+ ],
+ "metiers": [
+  [
+   "renovation",
+   "Rénovation complète"
+  ],
+  [
+   "zinguerie",
+   "Zinguerie et gouttières"
+  ],
+  [
+   "etancheite",
+   "Étanchéité des toits plats"
+  ],
+  [
+   "isolation",
+   "Isolation du toit"
+  ]
+ ]
+}

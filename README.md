@@ -1,4 +1,4 @@
-# AC Toiture : maquette v1
+# AC Toiture : maquette v2
 
 Maquette de démonstration du futur site d'AC Toiture (couvreurs de père en fils, Les Clayes-sous-Bois).
 Adresse prévue : https://ac-toiture-maquette.vercel.app
@@ -7,7 +7,7 @@ Direction « Coup de vent » : ciel de traîne, nuit d'orage pour les bandes for
 Le moment de l'accueil : la tempête que le visiteur fait souffler en défilant (anémomètre jusqu'à 120 km/h,
 le toit cède point par point, puis bâche, éclaircie et réparation).
 
-Pages : Accueil, Services, Entretien et urgence, Conseils (guides et glossaire), Contact (diagnostic en trois étapes), 404.
+Pages : Accueil, Services, Entretien et urgence, Conseils (guides et glossaire), Nos agences (recherche de commune), six pages d'agence, Contact (diagnostic en trois étapes, agence choisie ou calculée), 404.
 
 ## Ce que le client doit fournir (à compléter)
 
@@ -32,14 +32,21 @@ Pages : Accueil, Services, Entretien et urgence, Conseils (guides et glossaire),
 
 ## Incohérences relevées sur le site actuel
 
-- Deux numéros fixes : 01 30 80 98 75 (retenu partout) et 01 39 67 00 86 (en-tête actuel), plus un mobile 07 88 29 15 99.
+- Lignes directes reprises de la maquette du client (v2) : Les Clayes 01 39 67 00 86 (numéro principal), Versailles 07 88 29 15 99 (aussi donné comme mobile commun), Clamart 01 30 80 98 75, Paray-Vieille-Poste 01 83 53 93 79, Saint-Maur 01 80 87 24 25, Montévrain 01 60 31 90 95. À confirmer, en particulier la ligne de Versailles.
+- Maquette du client (nos-agences) : badges de département décalés (« Versailles 92 », « Clamart 91 », « Paris 78 ») ; la v2 affiche les vrais départements.
 - Deux e-mails : contact@ac-toiture.fr (retenu) et contact@rf-couverture.fr (mentions légales).
-- Six adresses « d'agences » pour une société créée en février 2024 : présentées ici comme siège et points de rendez-vous, à confirmer.
+- Six agences pour une société créée en février 2024 : présentées comme agences en v2, à la demande du client.
 - Prix de l'ardoise différents selon les articles (65 à 130 €/m² dans « Ardoise vs tuile », 120 à 200 €/m² dans « Rénovation de A à Z ») : la maquette reprend le premier ; à harmoniser.
 - Article « Ardoise vs tuile » : pente minimale de l'ardoise donnée à 45 % dans le tableau et à 45° dans le texte.
 - Article « Mon toit fuit » : un délai de 2 jours pour déclarer une catastrophe naturelle, non repris (le délai légal dépend de l'arrêté de catastrophe naturelle et du contrat) ; la maquette dit « dans le délai de votre contrat, 5 jours ouvrés en général ».
 - Article « Aides financières 2025 » : plafond de l'éco-PTZ donné à 30 000 € et à 50 000 € ; montants à revérifier sur france-renov.gouv.fr avant mise en ligne.
 - Accueil actuel sans titre principal (H1), og:site_name « TEST », pages À propos, Services et Réalisations en erreur.
+
+## Pages d'agence : ce qui manque pour les finir
+
+- Horaires, équipe, photos de chaque agence et de ses chantiers : absents, rien n'est affiché à leur place.
+- Les communes « les plus proches » sont calculées à vol d'oiseau, depuis le centre de chaque commune (données de l'IGN et de l'État) : la répartition réelle des demandes reste à confirmer par le client.
+- Suivi des appels et des formulaires par agence : sur le site final, chaque page d'agence portera son numéro de suivi et son formulaire marqué de l'agence (le champ `agence` existe déjà dans les formulaires de la maquette).
 
 ## À la mise en ligne définitive
 

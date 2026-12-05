@@ -4,7 +4,7 @@
  "name": "AC Toiture",
  "legalName": "ANDRE CALLEWAERT TOITURE",
  "url": "https://ac-toiture-maquette.vercel.app/",
- "telephone": "+33130809875",
+ "telephone": "+33139670086",
  "email": "contact@ac-toiture.fr",
  "slogan": "Couvreurs de père en fils",
  "address": {
@@ -27,5 +27,115 @@
   "name": "André Callewaert"
  },
  "taxID": "FR56984740555",
- "description": "Couvreur aux Clayes-sous-Bois : démoussage, réparation, zinguerie, gouttières, étanchéité, isolation et rénovation de toiture dans les Yvelines et en Île-de-France."
+ "description": "Couvreur aux Clayes-sous-Bois : démoussage, réparation, zinguerie, gouttières, étanchéité, isolation et rénovation de toiture dans les Yvelines et en Île-de-France.",
+ "department": [
+  {
+   "@type": "RoofingContractor",
+   "name": "AC Toiture Les Clayes-sous-Bois",
+   "telephone": "+33139670086",
+   "url": "https://ac-toiture-maquette.vercel.app/agence-les-clayes",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "8 rue Tristan Bernard",
+    "postalCode": "78340",
+    "addressLocality": "Les Clayes-sous-Bois",
+    "addressCountry": "FR"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.8188,
+    "longitude": 1.9837
+   }
+  },
+  {
+   "@type": "RoofingContractor",
+   "name": "AC Toiture Versailles",
+   "telephone": "+33788291599",
+   "url": "https://ac-toiture-maquette.vercel.app/agence-versailles",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "28 rue des États Généraux",
+    "postalCode": "78000",
+    "addressLocality": "Versailles",
+    "addressCountry": "FR"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.8023,
+    "longitude": 2.1175
+   }
+  },
+  {
+   "@type": "RoofingContractor",
+   "name": "AC Toiture Clamart",
+   "telephone": "+33130809875",
+   "url": "https://ac-toiture-maquette.vercel.app/agence-clamart",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "85 avenue Henri Barbusse",
+    "postalCode": "92140",
+    "addressLocality": "Clamart",
+    "addressCountry": "FR"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.7965,
+    "longitude": 2.2544
+   }
+  },
+  {
+   "@type": "RoofingContractor",
+   "name": "AC Toiture Paray-Vieille-Poste",
+   "telephone": "+33183539379",
+   "url": "https://ac-toiture-maquette.vercel.app/agence-paray",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "27 rue Maurice Moser",
+    "postalCode": "91550",
+    "addressLocality": "Paray-Vieille-Poste",
+    "addressCountry": "FR"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.7246,
+    "longitude": 2.3601
+   }
+  },
+  {
+   "@type": "RoofingContractor",
+   "name": "AC Toiture Saint-Maur-des-Fossés",
+   "telephone": "+33180872425",
+   "url": "https://ac-toiture-maquette.vercel.app/agence-saint-maur",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "15 avenue du Maréchal Lyautey",
+    "postalCode": "94100",
+    "addressLocality": "Saint-Maur-des-Fossés",
+    "addressCountry": "FR"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.7989,
+    "longitude": 2.4944
+   }
+  },
+  {
+   "@type": "RoofingContractor",
+   "name": "AC Toiture Montévrain",
+   "telephone": "+33160319095",
+   "url": "https://ac-toiture-maquette.vercel.app/agence-montevrain",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "25 chemin des Malachais",
+    "postalCode": "77144",
+    "addressLocality": "Montévrain",
+    "addressCountry": "FR"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 48.8683,
+    "longitude": 2.7495
+   }
+  }
+ ]
 }

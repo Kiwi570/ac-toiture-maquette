@@ -20,7 +20,8 @@
   "piedPratique": "Pratique",
   "piedUrgence": "Urgence : intervention sous 24 à 48 h",
   "piedDevis": "Diagnostic et devis gratuits, sans engagement",
-  "mentions": "Mentions légales et politique de confidentialité : à compléter."
+  "mentions": "Mentions légales et politique de confidentialité : à compléter.",
+  "piedAgences": "Nos agences"
  },
  "pages": {
   "accueil": {
@@ -53,7 +54,7 @@
   },
   "contact": {
    "titre": "Contact et diagnostic gratuit · AC Toiture",
-   "description": "Demandez un diagnostic gratuit : devis détaillé sous 48 h. 01 30 80 98 75, 8 rue Tristan Bernard, Les Clayes-sous-Bois.",
+   "description": "Demandez un diagnostic gratuit : devis détaillé sous 48 h. Agence principale 01 39 67 00 86, 8 rue Tristan Bernard, Les Clayes-sous-Bois.",
    "nav": "Contact",
    "partageAlt": "Contact AC Toiture : diagnostic gratuit",
    "accroche": "Diagnostic gratuit, devis sous 48 h."
@@ -64,6 +65,55 @@
    "nav": "Page introuvable",
    "partageAlt": "Page introuvable",
    "accroche": "Page introuvable"
+  },
+  "nos-agences": {
+   "titre": "Nos six agences en Île-de-France · AC Toiture",
+   "description": "Six agences AC Toiture dans les Yvelines, les Hauts-de-Seine, l'Essonne, le Val-de-Marne et la Seine-et-Marne : tapez votre commune pour trouver la plus proche et sa ligne directe.",
+   "nav": "Nos agences",
+   "partageAlt": "Les six agences AC Toiture en Île-de-France",
+   "accroche": "Votre couvreur est à côté."
+  },
+  "agence-les-clayes": {
+   "titre": "Couvreur aux Clayes-sous-Bois (78) : réfection et nettoyage de toiture · AC Toiture",
+   "description": "Agence AC Toiture des Clayes-sous-Bois, 8 rue Tristan Bernard, 78340. Ligne directe 01 39 67 00 86. Réfection, nettoyage et démoussage, réparation, urgence sous 24 à 48 h. Devis gratuit.",
+   "nav": "Agence des Clayes-sous-Bois",
+   "partageAlt": "AC Toiture, agence des Clayes-sous-Bois",
+   "accroche": "Votre couvreur aux Clayes"
+  },
+  "agence-versailles": {
+   "titre": "Couvreur à Versailles (78) : réfection et nettoyage de toiture · AC Toiture",
+   "description": "Agence AC Toiture de Versailles, 28 rue des États Généraux, 78000. Ligne directe 07 88 29 15 99. Réfection, nettoyage et démoussage, réparation, urgence sous 24 à 48 h. Devis gratuit.",
+   "nav": "Agence de Versailles",
+   "partageAlt": "AC Toiture, agence de Versailles",
+   "accroche": "Votre couvreur à Versailles"
+  },
+  "agence-clamart": {
+   "titre": "Couvreur à Clamart (92) : réfection et nettoyage de toiture · AC Toiture",
+   "description": "Agence AC Toiture de Clamart, 85 avenue Henri Barbusse, 92140. Ligne directe 01 30 80 98 75. Réfection, nettoyage et démoussage, réparation, urgence sous 24 à 48 h. Devis gratuit.",
+   "nav": "Agence de Clamart",
+   "partageAlt": "AC Toiture, agence de Clamart",
+   "accroche": "Votre couvreur à Clamart"
+  },
+  "agence-paray": {
+   "titre": "Couvreur à Paray-Vieille-Poste (91) : réfection et nettoyage de toiture · AC Toiture",
+   "description": "Agence AC Toiture de Paray-Vieille-Poste, 27 rue Maurice Moser, 91550. Ligne directe 01 83 53 93 79. Réfection, nettoyage et démoussage, réparation, urgence sous 24 à 48 h. Devis gratuit.",
+   "nav": "Agence de Paray-Vieille-Poste",
+   "partageAlt": "AC Toiture, agence de Paray-Vieille-Poste",
+   "accroche": "Votre couvreur à Paray-Vieille-Poste"
+  },
+  "agence-saint-maur": {
+   "titre": "Couvreur à Saint-Maur-des-Fossés (94) : réfection et nettoyage de toiture · AC Toiture",
+   "description": "Agence AC Toiture de Saint-Maur-des-Fossés, 15 avenue du Maréchal Lyautey, 94100. Ligne directe 01 80 87 24 25. Réfection, nettoyage et démoussage, réparation, urgence sous 24 à 48 h. Devis gratuit.",
+   "nav": "Agence de Saint-Maur-des-Fossés",
+   "partageAlt": "AC Toiture, agence de Saint-Maur-des-Fossés",
+   "accroche": "Votre couvreur à Saint-Maur"
+  },
+  "agence-montevrain": {
+   "titre": "Couvreur à Montévrain (77) : réfection et nettoyage de toiture · AC Toiture",
+   "description": "Agence AC Toiture de Montévrain, 25 chemin des Malachais, 77144. Ligne directe 01 60 31 90 95. Réfection, nettoyage et démoussage, réparation, urgence sous 24 à 48 h. Devis gratuit.",
+   "nav": "Agence de Montévrain",
+   "partageAlt": "AC Toiture, agence de Montévrain",
+   "accroche": "Votre couvreur à Montévrain"
   }
  },
  "accueil": {
@@ -181,8 +231,9 @@
    "g4": "Diagnostic systématique avant chiffrage"
   },
   "zone": {
-   "titre": "Dans les Yvelines et toute l'Île-de-France",
-   "texte": "Le siège est aux Clayes-sous-Bois. Cinq points de rendez-vous rapprochent l'équipe de l'Essonne, des Hauts-de-Seine, du Val-de-Marne et de la Seine-et-Marne."
+   "titre": "Six agences en Île-de-France",
+   "texte": "Le siège et l'agence principale sont aux Clayes-sous-Bois. Cinq autres agences, chacune avec sa ligne directe, couvrent les Yvelines, les Hauts-de-Seine, l'Essonne, le Val-de-Marne et la Seine-et-Marne.",
+   "action": "Trouver mon agence"
   },
   "questions": {
    "titre": "Les questions qu'on nous pose"
@@ -268,7 +319,7 @@
  "contact": {
   "titre": "Demandez votre diagnostic gratuit",
   "texte": "Trois questions, deux minutes : on vous rappelle pour fixer la visite. Devis détaillé sous 48 h.",
-  "info": "Urgence : 01 30 80 98 75",
+  "info": "Urgence : 01 39 67 00 86",
   "etapes": "Étape {n} sur 3",
   "e1": "Votre besoin",
   "e2": "Votre toit",
@@ -308,8 +359,84 @@
   "coordTitre": "Nous joindre",
   "horaires": "Laissez un message en dehors des heures d'ouverture : vous êtes rappelé à la reprise.",
   "delaisTitre": "Nos délais",
-  "zoneTitre": "Siège et points de rendez-vous",
+  "zoneTitre": "Nos six agences",
   "alt": "Maison en meulière au toit de tuiles rouges un matin clair",
-  "infoCle": "Devis sous 48 h. Urgence :"
+  "infoCle": "Devis sous 48 h. Urgence :",
+  "agence": "Agence",
+  "agenceAuto": "La plus proche de ma commune",
+  "agenceVers": "Votre demande ira à l'agence {deVille}."
+ },
+ "agences": {
+  "surtitre": "Nos agences",
+  "titre": "Votre couvreur est à côté.",
+  "texte": "Six agences autour de Paris, chacune avec son adresse et sa ligne directe. Tapez votre commune : on vous indique la plus proche.",
+  "rechercheLabel": "Votre commune ou code postal",
+  "recherchePlaceholder": "Plaisir, 92140, Créteil…",
+  "rechercheAide": "Les communes des Yvelines, des Hauts-de-Seine, de l'Essonne, du Val-de-Marne et de la Seine-et-Marne.",
+  "action": "Demander un devis gratuit",
+  "voir": "Voir les six agences",
+  "info": "Six lignes directes, urgence sous 24 à 48 h",
+  "resultatTitre": "L'agence la plus proche",
+  "volOiseau": "à vol d'oiseau",
+  "introuvable": "Commune introuvable dans les cinq départements desservis. Appelez l'agence principale : on vous oriente.",
+  "principale": "Agence principale",
+  "agence": "Agence",
+  "devisAgence": "Devis avec cette agence",
+  "pageAgence": "La page de l'agence",
+  "itineraire": "Itinéraire",
+  "ligne": "Ligne directe",
+  "carteAlt": "Carte des six agences en Île-de-France",
+  "urgenceTitre": "Une urgence, quel que soit le département ?",
+  "urgenceTexte": "Bâche de protection dans les 24 à 48 h suivant votre appel, diagnostic photographié pour l'assureur. En dehors des heures d'ouverture, laissez un message : l'équipe vous rappelle à la reprise.",
+  "urgenceLien": "Les bons réflexes en attendant",
+  "hesiterTitre": "Vous hésitez entre deux agences ?",
+  "hesiterTexte": "Pas besoin de choisir : votre demande est transmise à l'équipe la plus proche de votre commune."
+ },
+ "agence": {
+  "surtitreP": "Agence principale · {dep}",
+  "surtitre": "Agence {deVille} · {dep}",
+  "intro": "Réfection et nettoyage de toiture, réparations, zinguerie et urgences. L'agence {deVille} est la plus proche pour {n} communes des alentours.",
+  "devis": "Demander un devis à cette agence",
+  "adresse": "Adresse",
+  "ligne": "Ligne directe",
+  "info": "Urgence : bâche sous 24 à 48 h",
+  "offresTitre": "Réfection ou nettoyage : un diagnostic d'abord",
+  "offresTexte": "Les deux chantiers commencent par la même visite gratuite du toit, avec un devis détaillé poste par poste, remis sur place ou sous 48 h.",
+  "refTitre": "Réfection de toiture",
+  "refAction": "Devis de réfection",
+  "netTitre": "Nettoyage et démoussage",
+  "netAction": "Devis de nettoyage",
+  "devisTitre": "Demander un devis à l'agence {deVille}",
+  "devisTexte": "Deux minutes : l'agence vous rappelle pour fixer la visite.",
+  "besoin": "Votre projet",
+  "besoins": {
+   "renovation": "Réfection de toiture",
+   "entretien": "Nettoyage et démoussage",
+   "reparation": "Réparation",
+   "urgence": "Fuite ou urgence"
+  },
+  "surface": "Surface du toit, à peu près",
+  "surfaces": {
+   "inconnue": "Je ne sais pas",
+   "petite": "Moins de 80 m²",
+   "moyenne": "80 à 150 m²",
+   "grande": "Plus de 150 m²"
+  },
+  "commune": "Commune du chantier",
+  "nom": "Nom",
+  "tel": "Téléphone",
+  "envoyer": "Envoyer à l'agence {deVille}",
+  "envoye": "Demande simulée : rien n'a été envoyé. Sur le site final, elle partira vers l'agence {deVille}.",
+  "ouAppeler": "Ou appelez directement",
+  "urgence": "Urgence : bâche sous 24 à 48 h",
+  "communesTitre": "Les communes autour de l'agence",
+  "communesTexte": "L'agence {deVille} est la plus proche pour {n} communes. Les plus proches, à vol d'oiseau :",
+  "communesNote": "Votre commune n'y est pas ? Votre demande va toujours à l'agence la plus proche.",
+  "metiersTitre": "Les autres métiers",
+  "urgenceLien": "Fuite ou tempête",
+  "autresTitre": "Les autres agences",
+  "km": "{d} km",
+  "altRef": "Rangées de tuiles neuves posées sur des liteaux",
+  "altNet": "Brosse de couvreur qui retire la mousse d'une tuile en terre cuite"
  }
 }

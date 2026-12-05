@@ -1,0 +1,17 @@
+{
+ "id": "20261204-164903-complet-cible-partiel",
+ "date": "2026-12-04T16:56:38.574Z",
+ "niveau": "complet",
+ "pages": "/nos-agences,/agence-les-clayes,/agence-versailles,/agence-clamart,/agence-paray,/agence-saint-maur,/agence-montevrain,/contact",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "ecran"
+ ],
+ "version": "2",
+ "echecs": 3,
+ "aRegarder": 30,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

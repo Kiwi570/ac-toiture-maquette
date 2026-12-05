@@ -2,14 +2,41 @@
   "nom": "AC Toiture",
   "adresse": "https://ac-toiture-maquette.vercel.app",
   "siteActuel": "www.ac-toiture.com",
-  "version": 1,
-  "langues": ["fr"],
-  "navigation": ["accueil", "services", "entretien-urgence", "conseils", "contact"],
-  "actionEntete": { "page": "contact", "ancre": "diagnostic" },
-  "couleurs": { "fond": "#e9eef1", "texte": "#14202b", "voile": "#d32a17", "ouverture": "#e9eef1", "menu": "#142230", "theme": "#ffffff" },
+  "version": 2,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "services",
+    "entretien-urgence",
+    "conseils",
+    "nos-agences",
+    "contact"
+  ],
+  "actionEntete": {
+    "page": "contact",
+    "ancre": "diagnostic"
+  },
+  "couleurs": {
+    "fond": "#e9eef1",
+    "texte": "#14202b",
+    "voile": "#d32a17",
+    "ouverture": "#e9eef1",
+    "menu": "#142230",
+    "theme": "#ffffff"
+  },
   "formeVoile": "iris",
-  "contact": { "telephone": "01 30 80 98 75", "telephoneLien": "+33130809875", "email": "contact@ac-toiture.fr", "adresse": "8 rue Tristan Bernard, 78340 Les Clayes-sous-Bois" },
-  "polices": ["/assets/fonts/archivo-expanded.woff2", "/assets/fonts/hanken-grotesk.woff2"],
+  "contact": {
+    "telephone": "01 39 67 00 86",
+    "telephoneLien": "+33139670086",
+    "email": "contact@ac-toiture.fr",
+    "adresse": "8 rue Tristan Bernard, 78340 Les Clayes-sous-Bois"
+  },
+  "polices": [
+    "/assets/fonts/archivo-expanded.woff2",
+    "/assets/fonts/hanken-grotesk.woff2"
+  ],
   "imagePartage": "grok/accueil-ouverture-1280.webp",
   "curseur": false
 }

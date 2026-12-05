@@ -1,38 +1,17 @@
 … fichiers
   fait en 0 s
-… ouverture
-  fait en 19 s
 … mesures
-  26/33
-  fait en 46 s
+  17/195
+  41/195
+  63/195
+  88/195
+  119/195
+  139/195
+  166/195
+  195/195
+  fait en 242 s
 … mesures:balayage
-  fait en 17 s
-… films
-  fait en 82 s
-… bords
-  fait en 42 s
-… parcours:intro
-  fait en 37 s
-… parcours:menu
-  fait en 4 s
-… parcours:liens
-  fait en 105 s
-… parcours:hauteur
-  fait en 22 s
-… parcours:projet
-  fait en 0 s
-… ecran
-  fait en 8 s
-… fluidite
-  fait en 106 s
-… mouvement
-  fait en 47 s
-… vitesse
-  fait en 11 s
-… captures
-  fait en 68 s
-… safari
-  fait en 0 s
+  fait en 46 s
 
-Échecs : 0 · À regarder : 15 · Non lancé : 1
-Rapport : /home/claude/ac-toiture-maquette/_audit/rapport/rapport.md (passe 20261203-150657-standard-cible)
+Échecs : 0 · À regarder : 21 · Non lancé : 0
+Rapport : /home/claude/ac-toiture-maquette/_audit/rapport/rapport.md (passe 20261204-165731-complet-cible-partiel)

@@ -26,7 +26,11 @@ export default (c) => {
           <legend>${t('e2')}</legend>
           <div class="champ"><label for="f-couverture">${t('couverture')}</label>
             <select id="f-couverture" name="couverture">${['tuile', 'beton', 'ardoise', 'plat', 'inconnu'].map((k) => html`<option value="${k}">${c.t(`contact.couvertures.${k}`)}</option>`)}</select></div>
-          <div class="champ"><label for="f-commune">${t('commune')}</label><input id="f-commune" name="commune" autocomplete="address-level2" required></div>
+          <div class="champs-duo">
+            <div class="champ"><label for="f-commune">${t('commune')}</label><input id="f-commune" name="commune" autocomplete="address-level2" required data-commune-agence></div>
+            <div class="champ"><label for="f-agence">${t('agence')}</label><select id="f-agence" name="agence"><option value="auto">${t('agenceAuto')}</option>${c.donnees.agences.map((a) => html`<option value="${a.id}">${a.ville}</option>`)}</select></div>
+          </div>
+          <p class="agence-vers" data-agence-vers data-modele="${c.s('contact.agenceVers', { deVille: '{deVille}' })}" aria-live="polite" hidden></p>
           <div class="champ"><label for="f-message">${t('message')}</label><textarea id="f-message" name="message" rows="3"></textarea></div>
         </fieldset>
         <fieldset class="etape" data-etape="3">
@@ -57,6 +61,7 @@ export default (c) => {
           <div><dt>${t('e1')}</dt><dd data-recap-champ="besoin">${c.t('contact.besoins.reparation')}</dd></div>
           <div><dt>${t('couverture')}</dt><dd data-recap-champ="couverture">${c.t('contact.couvertures.tuile')}</dd></div>
           <div><dt>${t('commune')}</dt><dd data-recap-champ="commune" data-vide="${c.s('contact.recapVide')}">${t('recapVide')}</dd></div>
+          <div><dt>${t('agence')}</dt><dd data-recap-champ="agence">${t('agenceAuto')}</dd></div>
         </dl>
       </div>
       <p class="ct-urgence"><a href="tel:${c.site.contact.telephoneLien}">${t('info')}</a></p>
@@ -80,8 +85,9 @@ export default (c) => {
     <div class="carte-blanche ct-zone">
       <h2>${t('zoneTitre')}</h2>
       <ul class="zone-liste">
-        ${c.donnees.zone.map((z, i) => html`<li><span class="zone-num${i === 0 ? ' zone-num--siege' : ''}" aria-hidden="true">${i + 1}</span><strong>${z.ville} (${z.dep})</strong><span>${z.role} · ${z.adresse}</span></li>`)}
+        ${c.donnees.agences.map((a, i) => html`<li><span class="zone-num${a.principale ? ' zone-num--siege' : ''}" aria-hidden="true">${i + 1}</span><strong>${c.lien(a.page, { texte: `${a.ville} (${a.dep})` })}</strong><span><a href="tel:${a.telLien}">${a.tel}</a></span></li>`)}
       </ul>
+      <p>${c.lien('nos-agences', { classe: 'lien-fleche', texte: c.t('accueil.zone.action') })}</p>
     </div>
   </div>
 </section>

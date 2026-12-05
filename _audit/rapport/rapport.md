@@ -1,26 +1,25 @@
 # Rapport d’audit
 
-Projet : `ac-toiture-maquette` · 03/12/2026 16:17:09 · 10 min · 3 page(s) · audit standard ciblé sur /conseils,/contact,/entretien-urgence
+Projet : `ac-toiture-maquette` · 04/12/2026 18:02:19 · 5 min · 5 page(s) · audit complet ciblé sur /,/agence-paray,/nos-agences,/agence-saint-maur,/agence-les-clayes (étapes : fichiers, mesures)
 
 ## Résumé
 
 - Statut : **tout a tourné, aucun échec**
-- Passe : `20261203-150657-standard-cible` · version ?v=1
+- Passe : `20261204-165731-complet-cible-partiel` · version ?v=2
 - Échecs : **0**
-- À regarder : **15**
-- Non lancé : **1**
-- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), objet d’ouverture (5), intro vers l’objet (1), moment de l’accueil (1), mesures (33), balayage (3), films d’ouverture (6), films de transition (6), bords de l’écran (4), intro accélérable et passable (7), menu (1), clavier (3), liens et boutons (3), liens profonds (16), liens vers la page en cours (3), changements de hauteur (2), fluidité (6), défilement selon l’appareil (5), mouvement (6), effets du plan (3), vitesse (3), captures (1)
+- À regarder : **21**
+- Non lancé : **0**
+- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), mesures (195), balayage (5)
 
-## Passes de cette version (?v=1)
+## Passes de cette version (?v=2)
 
 Chaque passe garde son rapport dans `_audit/passes/` : une relance ciblée ne fait pas disparaître la preuve d’une passe plus large.
 
 | Passe | Niveau | Pages | Étapes | Échecs | À regarder | Non lancé | Statut |
 |---|---|---|---|---:|---:|---:|---|
-| 20261203-143636-rapide | rapide | toutes | toutes | 16 | 16 | 1 | échecs |
-| 20261203-144339-standard | standard | toutes | toutes | 6 | 19 | 1 | échecs |
-| 20261203-145936-complet-partiel | complet | toutes | fichiers, mesures, ecran | 0 | 15 | 0 | complet |
-| **20261203-150657-standard-cible** (celle-ci) | standard | /conseils,/contact,/entretien-urgence | toutes | 0 | 15 | 1 | complet |
+| 20261204-162405-standard | standard | toutes | toutes | 16 | 45 | 1 | échecs |
+| 20261204-164903-complet-cible-partiel | complet | /nos-agences,/agence-les-clayes,/agence-versailles,/agence-clamart,/agence-paray,/agence-saint-maur,/agence-montevrain,/contact | fichiers, mesures, ecran | 3 | 30 | 0 | échecs |
+| **20261204-165731-complet-cible-partiel** (celle-ci) | complet | /,/agence-paray,/nos-agences,/agence-saint-maur,/agence-les-clayes | fichiers, mesures | 0 | 21 | 0 | complet |
 
 ## Échecs
 
@@ -28,82 +27,43 @@ Aucun.
 
 ## À regarder
 
-### « à compléter » visible (1)
+### « à compléter » visible (7)
 
+- **« à compléter » visible** — `agence-clamart.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
+- **« à compléter » visible** — `agence-les-clayes.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
+- **« à compléter » visible** — `agence-montevrain.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
+- **« à compléter » visible** — `agence-paray.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
+- **« à compléter » visible** — `agence-saint-maur.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
+- **« à compléter » visible** — `agence-versailles.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
 - **« à compléter » visible** — `contact.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
 
-### section sans visuel (10)
+### section sans visuel (14)
 
-- **section sans visuel** — `/conseils` — section#guides « Les guides L'essentiel des articles d'AC Toiture,  » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(768×1024 normal, 390×844 normal, 844×390 normal, 320×568 normal, 390×844 sansJs, 1366×768 normal, +5)_
-- **section sans visuel** — `/conseils` — section#glossaire « Glossaire de la toiture Les définitions ont été ré » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(768×1024 normal, 390×844 normal, 844×390 normal, 320×568 normal, 390×844 sansJs, 1366×768 normal, +5)_
-- **section sans visuel** — `/conseils` — section#fin « Une question sur votre toit ? Décrivez ce que vous » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(768×1024 normal, 390×844 normal, 844×390 normal, 320×568 normal, 390×844 sansJs, 1366×768 normal, +5)_
-- **section sans visuel** — `/contact` — section#debut « Contact Demandez votre diagnostic gratuit Trois qu » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 390×844 sansJs, 390×844 sansWebgl)_
-- **section sans visuel** — `/contact` — section#coordonnees « Nous joindre 01 30 80 98 75 contact@ac-toiture.fr  » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 320×568 normal, 768×1024 normal, 844×390 normal, 390×844 sansJs, 1366×768 normal, +5)_
-- **section sans visuel** — `/contact` — section#debut « Contact Demandez votre diagnostic gratuit Devis so » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 320×568 sansJs)_
-- **section sans visuel** — `/entretien-urgence` — section#fuite « Votre toit fuit : six réflexes En attendant notre  » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(768×1024 normal, 390×844 normal, 320×568 normal, 844×390 normal, 390×844 sansJs, 1366×768 normal, +5)_
-- **section sans visuel** — `/entretien-urgence` — section#tempete « Après une tempête Après un coup de vent, AC Toitur » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(768×1024 normal, 390×844 normal, 320×568 normal, 844×390 normal, 390×844 sansJs, 1366×768 normal, +5)_
-- **section sans visuel** — `/entretien-urgence` — section#calendrier « Le calendrier d'un toit en bonne santé Ce que vous » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(768×1024 normal, 390×844 normal, 320×568 normal, 844×390 normal, 390×844 sansJs, 1366×768 normal, +5)_
-- **section sans visuel** — `/entretien-urgence` — section#fin « Fuite en cours ? Appelez : bâche posée sous 24 à 4 » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(768×1024 normal, 390×844 normal, 320×568 normal, 844×390 normal, 390×844 sansJs, 1366×768 normal, +5)_
-
-### retour arrière : changement brusque (1)
-
-- **retour arrière : changement brusque** — `/conseils` — à 72 ms (différence 20 %) (films/retour-arrière-1366.png) _(1366×768 retour arrière)_
-
-### retour avant : changement brusque (1)
-
-- **retour avant : changement brusque** — `/services` — à 73 ms (différence 27 %) (films/retour-avant-390.png) _(390×844 retour avant)_
-
-### rechargement au milieu de la page (2)
-
-- **rechargement au milieu de la page** — `/conseils` — écran différent à la même position après rechargement (6.3 %), voir comparaisons/rechargement-conseils-*.png _(1366×768)_
-- **rechargement au milieu de la page** — `/entretien-urgence` — écran différent à la même position après rechargement (6.8 %), voir comparaisons/rechargement-entretien-urgence-*.png _(1366×768)_
+- **section sans visuel** — `/` — section#prix « Des prix repères, avant même le devis Fourchettes  » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 375×667 normal, 320×568 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **section sans visuel** — `/` — section#methode « Comment se passe un chantier Le même interlocuteur » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 375×667 normal, 320×568 normal, 844×390 normal, 768×1024 normal, 320×568 sansJs, +9)_
+- **section sans visuel** — `/` — section#questions « Les questions qu'on nous pose Le diagnostic est-il » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 375×667 normal, 320×568 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **section sans visuel** — `/agence-les-clayes` — section#devis « Demander un devis à l'agence des Clayes-sous-Bois  » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 375×667 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **section sans visuel** — `/agence-les-clayes` — section#communes « Les communes autour de l'agence L'agence des Claye » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 375×667 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **section sans visuel** — `/agence-les-clayes` — section#suite « Les autres métiers Rénovation complète Zinguerie e » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 375×667 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **section sans visuel** — `/agence-paray` — section#devis « Demander un devis à l'agence de Paray-Vieille-Post » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 375×667 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **section sans visuel** — `/agence-paray` — section#communes « Les communes autour de l'agence L'agence de Paray- » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 375×667 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **section sans visuel** — `/agence-paray` — section#suite « Les autres métiers Rénovation complète Zinguerie e » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 375×667 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **section sans visuel** — `/agence-saint-maur` — section#devis « Demander un devis à l'agence de Saint-Maur-des-Fos » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(375×667 normal, 320×568 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **section sans visuel** — `/agence-saint-maur` — section#communes « Les communes autour de l'agence L'agence de Saint- » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(375×667 normal, 320×568 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **section sans visuel** — `/agence-saint-maur` — section#suite « Les autres métiers Rénovation complète Zinguerie e » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(375×667 normal, 320×568 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **section sans visuel** — `/nos-agences` — section#urgence « Une urgence, quel que soit le département ? Bâche  » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(375×667 normal, 320×568 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **section sans visuel** — `/nos-agences` — section#fin « Vous hésitez entre deux agences ? Pas besoin de ch » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(375×667 normal, 320×568 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
 
 ## Non lancé
 
-- **Safari (WebKit)** : WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)
+Tout a été lancé.
 
-### À vérifier dans Safari sur le Mac (WebKit indisponible ici)
-
-- Ouverture de chaque page : rien qui clignote, intro complète au premier chargement et au rechargement.
-- Changement de page : le voile couvre l’écran, pas de page blanche ; retour arrière sans intro ni voile resté.
-- Défilement : fluide (natif), en-tête qui se cache et revient sans clignoter, sections épinglées entières.
-- Menu sur iPhone (mode Responsive de Safari) : ouverture, fermeture, page bloquée derrière.
-- Polices, images, mention « Illustration générée », formulaires et barre fixe du bas.
 
 ## Repères
 
-- Numéro de version des fichiers : ?v=1
-- Journal v1 : 8 étape(s) notée(s), 48 min de travail pour 95 min de budget, 22 min d’attente de l’utilisateur.
-- Audit standard : étapes lourdes sur /conseils, /contact, /entretien-urgence.
+- Numéro de version des fichiers : ?v=2
+- Journal v2 : 3 étape(s) notée(s), 28 min de travail, 36 min d’attente de l’utilisateur.
 - Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.
-- Ouverture /conseils (1366×768) : 2533 ms depuis le premier octet
-- Ouverture /contact (1366×768) : 2505 ms depuis le premier octet
-- Ouverture /entretien-urgence (1366×768) : 2524 ms depuis le premier octet
-- Ouverture /conseils (390×844) : 2489 ms depuis le premier octet
-- Ouverture /contact (390×844) : 2496 ms depuis le premier octet
-- film de l'ouverture /contact 390×844 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)
-- Ouverture /entretien-urgence (390×844) : 2507 ms depuis le premier octet
-- Bords de l’écran : 300 images d’intro, 13 de voile et 87 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.
-- Changements de hauteur /contact : aucun effet ScrollTrigger, rien à recalculer.
-- Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux.
-- Tient dans l'écran /conseils : aucune section épinglée ou plein écran.
-- Tient dans l'écran /contact : aucune section épinglée ou plein écran.
-- Tient dans l'écran /entretien-urgence : aucune section épinglée ou plein écran.
-- Fluidité /conseils 1366×768 (molette) : 0 % d'images lentes sur 228, tâche la plus longue 0 ms
-- Fluidité /contact 1366×768 (molette) : 0 % d'images lentes sur 112, tâche la plus longue 0 ms
-- Fluidité /entretien-urgence 1366×768 (molette) : 0 % d'images lentes sur 280, tâche la plus longue 0 ms
-- Fluidité /conseils 390×844 (doigt) : 0 % d'images lentes sur 1337, tâche la plus longue 0 ms
-- Fluidité /contact 390×844 (doigt) : 0 % d'images lentes sur 1339, tâche la plus longue 0 ms
-- Fluidité /entretien-urgence 390×844 (doigt) : 0 % d'images lentes sur 1349, tâche la plus longue 0 ms
-- mouvement /conseils 1366×768 : 4 section(s) sur 4 bougent au défilement
-- mouvement /contact 1366×768 : 1 section(s) sur 2 bougent au défilement
-- mouvement /entretien-urgence 1366×768 : 6 section(s) sur 6 bougent au défilement
-- mouvement /conseils 390×844 : 4 section(s) sur 4 bougent au défilement
-- mouvement /contact 390×844 : 1 section(s) sur 2 bougent au défilement
-- mouvement /entretien-urgence 390×844 : 6 section(s) sur 6 bougent au défilement
-- Vitesse /conseils : 0.24 s de calcul au chargement (téléphone ralenti).
-- Vitesse /contact : 0.20 s de calcul au chargement (téléphone ralenti).
-- Vitesse /entretien-urgence : 0.21 s de calcul au chargement (téléphone ralenti).
 
 ## Fichiers
 

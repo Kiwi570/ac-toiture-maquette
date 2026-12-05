@@ -96,6 +96,7 @@ function pied(c) {
     <div class="pied-marque">
       <img src="/assets/images/logo-entete-clair.png" alt="${c.site.nom}" width="300" height="207" loading="lazy">
       <p>${c.t('commun.piedSignature')}</p>
+      <p>${c.t('commun.piedUrgence')}. ${c.t('commun.piedDevis')}.</p>
       <p>${c.site.contact.adresse}<br><a href="tel:${c.site.contact.telephoneLien}">${c.site.contact.telephone}</a><br><a href="mailto:${c.site.contact.email}">${c.site.contact.email}</a></p>
     </div>
     <nav aria-label="${c.s('commun.sommaire')}">
@@ -107,12 +108,8 @@ function pied(c) {
       <ul>${services.map((sv) => html`<li>${c.lien('services', { ancre: sv.id, texte: sv.nom })}</li>`)}</ul>
     </div>
     <div>
-      <p class="pied-titre">${c.t('commun.piedPratique')}</p>
-      <ul>
-        <li>${c.t('commun.piedUrgence')}</li>
-        <li>${c.t('commun.piedDevis')}</li>
-        <li><a href="#haut" data-sans-transition>${c.t('commun.retourHaut')}</a></li>
-      </ul>
+      <p class="pied-titre">${c.t('commun.piedAgences')}</p>
+      <ul class="pied-agences">${(c.donnees.agences || []).map((a) => html`<li>${c.lien(a.page, { texte: a.ville })}<a href="tel:${a.telLien}">${a.tel}</a></li>`)}</ul>
     </div>
   </div>
   <div class="conteneur pied-bas">

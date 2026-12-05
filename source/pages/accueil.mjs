@@ -178,13 +178,14 @@ export default (c) => html`
       <h2 data-anime="lignes">${c.t('accueil.zone.titre')}</h2>
       <p data-anime>${c.t('accueil.zone.texte')}</p>
       <ul class="zone-liste">
-        ${c.donnees.zone.map((z, i) => html`<li><span class="zone-num${i === 0 ? ' zone-num--siege' : ''}" aria-hidden="true">${i + 1}</span><strong>${z.ville} (${z.dep})</strong><span>${z.role} · ${z.adresse}</span></li>`)}
+        ${c.donnees.agences.map((a, i) => html`<li><span class="zone-num${a.principale ? ' zone-num--siege' : ''}" aria-hidden="true">${i + 1}</span><strong>${c.lien(a.page, { texte: `${a.ville} (${a.dep})` })}</strong><span>${a.principale ? c.t('agences.principale') : c.t('agences.agence')} · <a href="tel:${a.telLien}">${a.tel}</a></span></li>`)}
       </ul>
+      <p>${c.lien('nos-agences', { classe: 'bouton', texte: c.t('accueil.zone.action') })}</p>
     </div>
     <div class="zone-carte" aria-hidden="true" data-visuel>
       <img src="/assets/images/carte-idf.svg" alt="" width="1000" height="805" loading="lazy">
       <ul class="zone-points" data-anime="cascade">
-        ${c.donnees.zone.map((z, i) => html`<li class="zone-point${z.id === 'clayes' ? ' zone-point--siege' : ''}" style="--x:${z.x}%;--y:${z.y}%" data-repere>${i + 1}</li>`)}
+        ${c.donnees.agences.map((a, i) => html`<li class="zone-point${a.principale ? ' zone-point--siege' : ''}" style="--x:${a.x}%;--y:${a.y}%" data-repere>${i + 1}</li>`)}
       </ul>
     </div>
   </div>

@@ -1,0 +1,818 @@
+[
+ {
+  "id": "les-clayes",
+  "ville": "Les Clayes-sous-Bois",
+  "court": "Les Clayes",
+  "dep": "78",
+  "depNom": "Yvelines",
+  "adresse": "8 rue Tristan Bernard",
+  "cp": "78340",
+  "tel": "01 39 67 00 86",
+  "principale": true,
+  "x": 25.44,
+  "y": 37.69,
+  "lat": 48.8188,
+  "lon": 1.9837,
+  "telLien": "+33139670086",
+  "page": "agence-les-clayes",
+  "itineraire": "https://www.google.com/maps/search/?api=1&query=8+rue+Tristan+Bernard+78340+Les+Clayes-sous-Bois",
+  "communes": [
+   [
+    "Villepreux",
+    "78450",
+    2.5
+   ],
+   [
+    "Plaisir",
+    "78370",
+    2.8
+   ],
+   [
+    "Bois-d'Arcy",
+    "78390",
+    3.0
+   ],
+   [
+    "Chavenay",
+    "78450",
+    3.3
+   ],
+   [
+    "Rennemoulin",
+    "78590",
+    4.6
+   ],
+   [
+    "Fontenay-le-Fleury",
+    "78330",
+    4.6
+   ],
+   [
+    "Thiverval-Grignon",
+    "78850",
+    4.7
+   ],
+   [
+    "Élancourt",
+    "78990",
+    4.8
+   ],
+   [
+    "Trappes",
+    "78190",
+    4.9
+   ],
+   [
+    "Montigny-le-Bretonneux",
+    "78180",
+    5.5
+   ],
+   [
+    "Saint-Nom-la-Bretèche",
+    "78860",
+    5.6
+   ],
+   [
+    "Davron",
+    "78810",
+    5.7
+   ],
+   [
+    "Neauphle-le-Château",
+    "78640",
+    5.8
+   ],
+   [
+    "Noisy-le-Roi",
+    "78590",
+    6.0
+   ],
+   [
+    "Saint-Germain-de-la-Grange",
+    "78640",
+    6.2
+   ],
+   [
+    "Jouars-Pontchartrain",
+    "78760",
+    6.4
+   ],
+   [
+    "Feucherolles",
+    "78810",
+    6.8
+   ],
+   [
+    "Maurepas",
+    "78310",
+    7.0
+   ]
+  ],
+  "nbCommunes": 224,
+  "autres": [
+   [
+    "versailles",
+    10
+   ],
+   [
+    "clamart",
+    20
+   ],
+   [
+    "paray",
+    30
+   ],
+   [
+    "saint-maur",
+    37
+   ],
+   [
+    "montevrain",
+    56
+   ]
+  ],
+  "deVille": "des Clayes-sous-Bois",
+  "aVille": "aux Clayes-sous-Bois",
+  "aCourt": "aux Clayes"
+ },
+ {
+  "id": "versailles",
+  "ville": "Versailles",
+  "court": "Versailles",
+  "dep": "78",
+  "depNom": "Yvelines",
+  "adresse": "28 rue des États Généraux",
+  "cp": "78000",
+  "tel": "07 88 29 15 99",
+  "principale": false,
+  "x": 31.77,
+  "y": 39.17,
+  "lat": 48.8023,
+  "lon": 2.1175,
+  "telLien": "+33788291599",
+  "page": "agence-versailles",
+  "itineraire": "https://www.google.com/maps/search/?api=1&query=28+rue+des+États+Généraux+78000+Versailles",
+  "communes": [
+   [
+    "Le Chesnay-Rocquencourt",
+    "78150",
+    2.9
+   ],
+   [
+    "Buc",
+    "78530",
+    3.3
+   ],
+   [
+    "Saint-Cyr-l'École",
+    "78210",
+    3.8
+   ],
+   [
+    "Viroflay",
+    "78220",
+    3.9
+   ],
+   [
+    "Guyancourt",
+    "78280",
+    4.5
+   ],
+   [
+    "Bailly",
+    "78870",
+    4.7
+   ],
+   [
+    "Les Loges-en-Josas",
+    "78350",
+    4.7
+   ],
+   [
+    "Marnes-la-Coquette",
+    "92430",
+    4.8
+   ],
+   [
+    "Ville-d'Avray",
+    "92410",
+    4.8
+   ],
+   [
+    "La Celle-Saint-Cloud",
+    "78170",
+    5.1
+   ],
+   [
+    "Jouy-en-Josas",
+    "78350",
+    5.3
+   ],
+   [
+    "Vaucresson",
+    "92420",
+    5.4
+   ],
+   [
+    "Toussus-le-Noble",
+    "78117",
+    6.1
+   ],
+   [
+    "Louveciennes",
+    "78430",
+    6.3
+   ],
+   [
+    "Bougival",
+    "78380",
+    7.0
+   ],
+   [
+    "Voisins-le-Bretonneux",
+    "78960",
+    7.0
+   ],
+   [
+    "Garches",
+    "92380",
+    7.0
+   ],
+   [
+    "Châteaufort",
+    "78117",
+    7.2
+   ]
+  ],
+  "nbCommunes": 65,
+  "autres": [
+   [
+    "les-clayes",
+    10
+   ],
+   [
+    "clamart",
+    10
+   ],
+   [
+    "paray",
+    20
+   ],
+   [
+    "saint-maur",
+    28
+   ],
+   [
+    "montevrain",
+    47
+   ]
+  ],
+  "deVille": "de Versailles",
+  "aVille": "à Versailles",
+  "aCourt": "à Versailles"
+ },
+ {
+  "id": "clamart",
+  "ville": "Clamart",
+  "court": "Clamart",
+  "dep": "92",
+  "depNom": "Hauts-de-Seine",
+  "adresse": "85 avenue Henri Barbusse",
+  "cp": "92140",
+  "tel": "01 30 80 98 75",
+  "principale": false,
+  "x": 38.25,
+  "y": 39.68,
+  "lat": 48.7965,
+  "lon": 2.2544,
+  "telLien": "+33130809875",
+  "page": "agence-clamart",
+  "itineraire": "https://www.google.com/maps/search/?api=1&query=85+avenue+Henri+Barbusse+92140+Clamart",
+  "communes": [
+   [
+    "Le Plessis-Robinson",
+    "92350",
+    1.9
+   ],
+   [
+    "Meudon",
+    "92190",
+    2.2
+   ],
+   [
+    "Fontenay-aux-Roses",
+    "92260",
+    2.5
+   ],
+   [
+    "Châtillon",
+    "92320",
+    2.6
+   ],
+   [
+    "Issy-les-Moulineaux",
+    "92130",
+    3.1
+   ],
+   [
+    "Châtenay-Malabry",
+    "92290",
+    3.2
+   ],
+   [
+    "Vanves",
+    "92170",
+    3.7
+   ],
+   [
+    "Malakoff",
+    "92240",
+    3.8
+   ],
+   [
+    "Sceaux",
+    "92330",
+    3.8
+   ],
+   [
+    "Bagneux",
+    "92220",
+    4.1
+   ],
+   [
+    "Sèvres",
+    "92310",
+    4.3
+   ],
+   [
+    "Vélizy-Villacoublay",
+    "78140",
+    4.4
+   ],
+   [
+    "Boulogne-Billancourt",
+    "92100",
+    4.6
+   ],
+   [
+    "Chaville",
+    "92370",
+    4.7
+   ],
+   [
+    "Bourg-la-Reine",
+    "92340",
+    4.9
+   ],
+   [
+    "Montrouge",
+    "92120",
+    5.0
+   ],
+   [
+    "Verrières-le-Buisson",
+    "91370",
+    5.1
+   ],
+   [
+    "Bièvres",
+    "91570",
+    5.7
+   ]
+  ],
+  "nbCommunes": 41,
+  "autres": [
+   [
+    "versailles",
+    10
+   ],
+   [
+    "paray",
+    11
+   ],
+   [
+    "saint-maur",
+    18
+   ],
+   [
+    "les-clayes",
+    20
+   ],
+   [
+    "montevrain",
+    37
+   ]
+  ],
+  "deVille": "de Clamart",
+  "aVille": "à Clamart",
+  "aCourt": "à Clamart"
+ },
+ {
+  "id": "paray",
+  "ville": "Paray-Vieille-Poste",
+  "court": "Paray-Vieille-Poste",
+  "dep": "91",
+  "depNom": "Essonne",
+  "adresse": "27 rue Maurice Moser",
+  "cp": "91550",
+  "tel": "01 83 53 93 79",
+  "principale": false,
+  "x": 43.26,
+  "y": 46.1,
+  "lat": 48.7246,
+  "lon": 2.3601,
+  "telLien": "+33183539379",
+  "page": "agence-paray",
+  "itineraire": "https://www.google.com/maps/search/?api=1&query=27+rue+Maurice+Moser+91550+Paray-Vieille-Poste",
+  "communes": [
+   [
+    "Wissous",
+    "91320",
+    2.3
+   ],
+   [
+    "Athis-Mons",
+    "91200",
+    2.6
+   ],
+   [
+    "Rungis",
+    "94150",
+    2.8
+   ],
+   [
+    "Morangis",
+    "91420",
+    2.9
+   ],
+   [
+    "Orly",
+    "94310",
+    3.3
+   ],
+   [
+    "Juvisy-sur-Orge",
+    "91260",
+    3.8
+   ],
+   [
+    "Villeneuve-le-Roi",
+    "94290",
+    3.8
+   ],
+   [
+    "Chilly-Mazarin",
+    "91380",
+    4.0
+   ],
+   [
+    "Fresnes",
+    "94260",
+    4.4
+   ],
+   [
+    "Thiais",
+    "94320",
+    4.4
+   ],
+   [
+    "Ablon-sur-Seine",
+    "94480",
+    4.5
+   ],
+   [
+    "Savigny-sur-Orge",
+    "91600",
+    4.6
+   ],
+   [
+    "Chevilly-Larue",
+    "94550",
+    4.7
+   ],
+   [
+    "Antony",
+    "92160",
+    5.3
+   ],
+   [
+    "Vigneux-sur-Seine",
+    "91270",
+    5.4
+   ],
+   [
+    "Longjumeau",
+    "91160",
+    5.7
+   ],
+   [
+    "L'Haÿ-les-Roses",
+    "94240",
+    6.0
+   ],
+   [
+    "Choisy-le-Roi",
+    "94600",
+    6.1
+   ]
+  ],
+  "nbCommunes": 282,
+  "autres": [
+   [
+    "clamart",
+    11
+   ],
+   [
+    "saint-maur",
+    13
+   ],
+   [
+    "versailles",
+    20
+   ],
+   [
+    "les-clayes",
+    30
+   ],
+   [
+    "montevrain",
+    33
+   ]
+  ],
+  "deVille": "de Paray-Vieille-Poste",
+  "aVille": "à Paray-Vieille-Poste",
+  "aCourt": "à Paray-Vieille-Poste"
+ },
+ {
+  "id": "saint-maur",
+  "ville": "Saint-Maur-des-Fossés",
+  "court": "Saint-Maur",
+  "dep": "94",
+  "depNom": "Val-de-Marne",
+  "adresse": "15 avenue du Maréchal Lyautey",
+  "cp": "94100",
+  "tel": "01 80 87 24 25",
+  "principale": false,
+  "x": 49.62,
+  "y": 39.47,
+  "lat": 48.7989,
+  "lon": 2.4944,
+  "telLien": "+33180872425",
+  "page": "agence-saint-maur",
+  "itineraire": "https://www.google.com/maps/search/?api=1&query=15+avenue+du+Maréchal+Lyautey+94100+Saint-Maur-des-Fossés",
+  "communes": [
+   [
+    "Champigny-sur-Marne",
+    "94500",
+    2.6
+   ],
+   [
+    "Bonneuil-sur-Marne",
+    "94380",
+    2.9
+   ],
+   [
+    "Joinville-le-Pont",
+    "94340",
+    2.9
+   ],
+   [
+    "Créteil",
+    "94000",
+    3.4
+   ],
+   [
+    "Chennevières-sur-Marne",
+    "94430",
+    3.5
+   ],
+   [
+    "Ormesson-sur-Marne",
+    "94490",
+    3.6
+   ],
+   [
+    "Maisons-Alfort",
+    "94700",
+    4.2
+   ],
+   [
+    "Nogent-sur-Marne",
+    "94130",
+    4.3
+   ],
+   [
+    "Sucy-en-Brie",
+    "94370",
+    4.7
+   ],
+   [
+    "Saint-Maurice",
+    "94410",
+    4.7
+   ],
+   [
+    "Villiers-sur-Marne",
+    "94350",
+    4.8
+   ],
+   [
+    "Le Perreux-sur-Marne",
+    "94170",
+    4.9
+   ],
+   [
+    "Bry-sur-Marne",
+    "94360",
+    4.9
+   ],
+   [
+    "Noiseau",
+    "94880",
+    5.2
+   ],
+   [
+    "Alfortville",
+    "94140",
+    5.4
+   ],
+   [
+    "Valenton",
+    "94460",
+    5.7
+   ],
+   [
+    "Limeil-Brévannes",
+    "94450",
+    6.0
+   ],
+   [
+    "Fontenay-sous-Bois",
+    "94120",
+    6.0
+   ]
+  ],
+  "nbCommunes": 64,
+  "autres": [
+   [
+    "paray",
+    13
+   ],
+   [
+    "clamart",
+    18
+   ],
+   [
+    "montevrain",
+    20
+   ],
+   [
+    "versailles",
+    28
+   ],
+   [
+    "les-clayes",
+    37
+   ]
+  ],
+  "deVille": "de Saint-Maur-des-Fossés",
+  "aVille": "à Saint-Maur-des-Fossés",
+  "aCourt": "à Saint-Maur"
+ },
+ {
+  "id": "montevrain",
+  "ville": "Montévrain",
+  "court": "Montévrain",
+  "dep": "77",
+  "depNom": "Seine-et-Marne",
+  "adresse": "25 chemin des Malachais",
+  "cp": "77144",
+  "tel": "01 60 31 90 95",
+  "principale": false,
+  "x": 61.7,
+  "y": 33.29,
+  "lat": 48.8683,
+  "lon": 2.7495,
+  "telLien": "+33160319095",
+  "page": "agence-montevrain",
+  "itineraire": "https://www.google.com/maps/search/?api=1&query=25+chemin+des+Malachais+77144+Montévrain",
+  "communes": [
+   [
+    "Chanteloup-en-Brie",
+    "77600",
+    1.3
+   ],
+   [
+    "Chessy",
+    "77700",
+    1.6
+   ],
+   [
+    "Conches-sur-Gondoire",
+    "77600",
+    2.5
+   ],
+   [
+    "Dampmart",
+    "77400",
+    2.9
+   ],
+   [
+    "Lagny-sur-Marne",
+    "77400",
+    3.0
+   ],
+   [
+    "Guermantes",
+    "77600",
+    3.2
+   ],
+   [
+    "Chalifert",
+    "77144",
+    3.4
+   ],
+   [
+    "Serris",
+    "77700",
+    3.7
+   ],
+   [
+    "Thorigny-sur-Marne",
+    "77400",
+    3.8
+   ],
+   [
+    "Coupvray",
+    "77700",
+    3.8
+   ],
+   [
+    "Gouvernes",
+    "77400",
+    4.2
+   ],
+   [
+    "Jossigny",
+    "77600",
+    4.3
+   ],
+   [
+    "Bussy-Saint-Georges",
+    "77600",
+    4.6
+   ],
+   [
+    "Magny-le-Hongre",
+    "77700",
+    4.7
+   ],
+   [
+    "Jablines",
+    "77450",
+    5.2
+   ],
+   [
+    "Saint-Thibault-des-Vignes",
+    "77400",
+    5.4
+   ],
+   [
+    "Carnetin",
+    "77400",
+    5.4
+   ],
+   [
+    "Bailly-Romainvilliers",
+    "77700",
+    5.6
+   ]
+  ],
+  "nbCommunes": 367,
+  "autres": [
+   [
+    "saint-maur",
+    20
+   ],
+   [
+    "paray",
+    33
+   ],
+   [
+    "clamart",
+    37
+   ],
+   [
+    "versailles",
+    47
+   ],
+   [
+    "les-clayes",
+    56
+   ]
+  ],
+  "deVille": "de Montévrain",
+  "aVille": "à Montévrain",
+  "aCourt": "à Montévrain"
+ }
+]

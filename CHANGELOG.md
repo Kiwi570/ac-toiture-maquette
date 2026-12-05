@@ -1,5 +1,21 @@
 # Journal des versions
 
+## v2 (4 décembre 2026)
+
+Les six agences, demandées par le client (une page par établissement).
+
+- **Nouvelle page « Nos agences »** : le visiteur tape sa commune ou son code postal (toutes les communes des 78, 92, 91, 94 et 77). Un point tombe sur la carte, un trait le relie à l'agence la plus proche, et s'affichent la distance à vol d'oiseau, la ligne directe et le bouton « Devis avec cette agence ». À côté, les six fiches agences, avec la carte qui reste en place : l'épingle de l'agence lue s'allume.
+- **Six pages d'agence** (Les Clayes-sous-Bois, Versailles, Clamart, Paray-Vieille-Poste, Saint-Maur-des-Fossés, Montévrain) :
+  - en ouverture, la ligne directe en grand, et la carte qui zoome sur l'agence ;
+  - la réfection et le nettoyage de toiture, avec un bouton de devis pour chacun ;
+  - un formulaire de devis adressé à l'agence ;
+  - les communes dont elle est l'agence la plus proche, avec leurs distances ;
+  - les autres métiers et les autres agences.
+- **Lignes directes** reprises de la maquette du client. Le numéro principal devient 01 39 67 00 86 (agence principale des Clayes) dans l'en-tête, le bandeau urgence et la barre du téléphone. 01 30 80 98 75 devient la ligne de Clamart.
+- **Contact** : le choix de l'agence est prérempli depuis les pages agences. Avec « La plus proche de ma commune », le formulaire indique l'agence qui recevra la demande. Le récapitulatif montre l'agence.
+- **Accueil et pied de page** : « Six agences en Île-de-France », avec leurs lignes et leurs pages. Le pied de page liste les six agences.
+- **Données de référencement** : les six agences, avec leur adresse, leur téléphone et leur position.
+
 ## v1 (3 décembre 2026)
 
 Première version de la maquette, direction « Coup de vent ».

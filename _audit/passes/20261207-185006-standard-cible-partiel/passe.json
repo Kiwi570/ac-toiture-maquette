@@ -1,0 +1,17 @@
+{
+ "id": "20261207-185006-standard-cible-partiel",
+ "date": "2026-12-07T18:55:41.644Z",
+ "niveau": "standard",
+ "pages": "/,/agence-clamart,/nettoyage-toiture-clamart,/nos-agences,/services",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "parcours"
+ ],
+ "version": "5",
+ "echecs": 0,
+ "aRegarder": 24,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

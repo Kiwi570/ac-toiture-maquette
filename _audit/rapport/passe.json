@@ -1,15 +1,16 @@
 {
- "id": "20261207-181207-complet-cible-partiel",
- "date": "2026-12-07T18:14:19.990Z",
- "niveau": "complet",
- "pages": "/,/nettoyage-toiture-clamart",
+ "id": "20261207-185006-standard-cible-partiel",
+ "date": "2026-12-07T18:55:41.644Z",
+ "niveau": "standard",
+ "pages": "/,/agence-clamart,/nettoyage-toiture-clamart,/nos-agences,/services",
  "etapes": [
   "fichiers",
-  "mesures"
+  "mesures",
+  "parcours"
  ],
- "version": "4",
+ "version": "5",
  "echecs": 0,
- "aRegarder": 15,
+ "aRegarder": 24,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"

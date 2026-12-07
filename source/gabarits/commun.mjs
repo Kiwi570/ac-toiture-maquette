@@ -70,6 +70,32 @@ ${structureAgence(c) ? html`<script type="application/ld+json">${brut(structureA
 </head>`;
 }
 
+/* Sous-menu « Nos agences » (v5) : au survol ou au clavier sur ordinateur, un panneau sous l'en-tête avec la carte
+   et les six agences (ville, département, ligne directe). Il est placé dans l'en-tête, après la rangée et hors de la
+   navigation (qui ne doit montrer que ses liens) ; le clavier y entre depuis « Nos agences » : assets/js/site.js, sousMenu(). */
+function sousAgences(c) {
+  const A = c.donnees.agences;
+  return html`<div class="sous-agences" id="sous-agences" data-sous-panneau>
+  <div class="sous-agences-grille">
+    <div class="sous-agences-carte" aria-hidden="true">
+      <div class="sous-carte-plan"><img src="/assets/images/carte-idf.svg" alt="" width="1000" height="805" loading="lazy"></div>
+      ${A.map((a, i) => html`<span class="sous-pin${a.principale ? ' sous-pin--siege' : ''}" style="--px:${a.x};--py:${a.y};--i:${i}" data-pin-sous="${a.id}">${i + 1}</span>`)}
+    </div>
+    <div class="sous-agences-corps">
+      <p class="sous-agences-titre">${c.t('commun.sousAgencesTitre')} <span>${c.t('commun.sousAgencesTexte')}</span></p>
+      <ul class="sous-agences-liste">
+        ${A.map((a, i) => html`<li style="--i:${i}"><a href="${c.url(a.page)}" data-libelle="${c.libelle(a.page)}" data-agence-sous="${a.id}"${c.page.cle === a.page ? brut(' aria-current="page"') : ''}>
+          <span class="sous-num${a.principale ? ' sous-num--siege' : ''}" aria-hidden="true">${i + 1}</span>
+          <span class="sous-ville">${a.ville} <span class="sous-dep">(${a.dep})</span></span>
+          <span class="sous-info">${a.principale ? c.t('agences.principale') : c.t('agences.ligne')} · ${a.tel}</span>
+        </a></li>`)}
+      </ul>
+      <p class="sous-agences-pied">${c.lien('nos-agences', { classe: 'lien-fleche', texte: c.t('commun.sousAgencesTrouver') })}</p>
+    </div>
+  </div>
+</div>`;
+}
+
 function entete(c) {
   const autreLangue = c.alternatives(c.page.cle).filter((a) => a.l !== c.l);
   return html`<header data-entete>
@@ -78,7 +104,9 @@ function entete(c) {
       <img src="/assets/images/logo-entete.png" alt="" width="300" height="207"><span class="visuellement-cache">${c.site.nom}</span>
     </a>
     <nav data-nav aria-label="${c.s('commun.navigation')}">
-      <ul>${navigation(c).filter((k) => k !== 'accueil').map((k) => html`<li>${c.lien(k)}</li>`)}</ul>
+      <ul>${navigation(c).filter((k) => k !== 'accueil').map((k) => (k === 'nos-agences' && (c.donnees.agences || []).length
+        ? html`<li class="nav-agences" data-sous-menu>${c.lien(k, { attrs: 'aria-haspopup="true" aria-expanded="false" aria-controls="sous-agences"' })}</li>`
+        : html`<li>${c.lien(k)}</li>`))}</ul>
     </nav>
     <div class="entete-actions">
       ${autreLangue.map((a) => html`<a class="entete-langue" href="${a.url}" hreflang="${a.l}" lang="${a.l}" data-langue="${a.l}" aria-label="${c.s('commun.langueAutre')}">${a.l}</a>`)}
@@ -87,6 +115,7 @@ function entete(c) {
       <a class="menu-sansjs" href="#menu" data-menu-lien>${c.t('commun.menu')}</a>
     </div>
   </div>
+  ${navigation(c).includes('nos-agences') && (c.donnees.agences || []).length ? sousAgences(c) : ''}
 </header>
 <script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
    et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
@@ -106,7 +135,9 @@ function entete(c) {
 <span id="menu-ferme" aria-hidden="true"></span>
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="${c.s('commun.menu')}">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">${c.t('commun.fermer')}</a></p>
-  <ul>${navigation(c).map((k, i) => html`<li style="--i:${i}">${c.lien(k, { classe: 'menu-lien' })}</li>`)}</ul>
+  <ul>${navigation(c).map((k, i) => html`<li style="--i:${i}">${c.lien(k, { classe: 'menu-lien' })}${k === 'nos-agences' && (c.donnees.agences || []).length
+    ? html`<ul class="menu-agences" aria-label="${c.s('commun.menuAgences')}">${c.donnees.agences.map((a) => html`<li>${c.lien(a.page, { texte: a.ville })}</li>`)}</ul>`
+    : ''}</li>`)}</ul>
   <p><a class="bouton" href="tel:${ligne(c).telLien}">${c.t('commun.appeler')} ${ligne(c).tel}</a></p>
   ${autreLangue.map((a) => html`<p><a class="entete-langue" href="${a.url}" hreflang="${a.l}" lang="${a.l}" data-langue="${a.l}">${c.s('commun.langueAutre')}</a></p>`)}
 </div>`;
@@ -134,7 +165,7 @@ function pied(c) {
     </div>
     <div>
       <p class="pied-titre">${c.t('commun.piedAgences')}</p>
-      <ul class="pied-agences">${(c.donnees.agences || []).map((a) => html`<li>${c.lien(a.page, { texte: a.ville })}<a href="tel:${a.telLien}">${a.tel}</a></li>`)}</ul>
+      <ul class="pied-agences">${(c.donnees.agences || []).map((a) => html`<li>${c.lien(a.page, { texte: a.ville })}<a href="tel:${a.telLien}">${a.tel}</a></li>${c.pages[`nettoyage-toiture-${a.id}`] ? html`<li class="pied-sous">${c.lien(`nettoyage-toiture-${a.id}`, { texte: c.t('commun.piedNettoyage', { aVille: a.aVille }) })}</li>` : ''}`)}</ul>
     </div>
   </div>
   <div class="conteneur pied-bas">

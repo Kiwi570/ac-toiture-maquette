@@ -284,6 +284,51 @@
    },
    "wouhaou": null,
    "notes": "Relecture avec la skill v11.2.3 : boucle du premier écran (0 % en v1), composition propre à la page offre × ville, information réelle dans le visuel interactif, plus de suivi du réglage « animations réduites »."
+  },
+  {
+   "version": 5,
+   "skill": "v11.2.3",
+   "perimetre": [
+    "sous-menu Nos agences (carte et six agences)",
+    "agences dans le menu du téléphone",
+    "accès à nettoyage-toiture-clamart : carte et bouton, pied de page, Services"
+   ],
+   "etapes": [
+    {
+     "etape": "accès à la page nettoyage",
+     "debut": "2026-12-07T19:30:00+01:00",
+     "fin": "2026-12-07T19:36:00+01:00"
+    },
+    {
+     "etape": "sous-menu Nos agences",
+     "debut": "2026-12-07T19:36:00+01:00",
+     "fin": "2026-12-07T19:46:00+01:00"
+    },
+    {
+     "etape": "audit ciblé, corrections et livraison",
+     "debut": "2026-12-07T19:46:00+01:00",
+     "fin": "2026-12-07T20:08:00+01:00"
+    }
+   ],
+   "attentes": [
+    {
+     "pour": "choix des accès",
+     "debut": "2026-12-07T19:26:00+01:00",
+     "fin": "2026-12-07T19:30:00+01:00"
+    }
+   ],
+   "audit": {
+    "niveau": "ciblé : accueil, Services, Nos agences, agence de Clamart, nettoyage à Clamart (toutes les étapes), puis relance fichiers, mesures et parcours",
+    "echecsPremierPassage": 10,
+    "passes": 2,
+    "minutesDePasses": 30,
+    "relances": 1,
+    "corrections": [
+     "panneau du sous-menu sorti de la navigation (7 liens cachés comptés comme trou de navigation), clavier géré depuis « Nos agences »"
+    ]
+   },
+   "wouhaou": null,
+   "notes": "Demandes de l'utilisateur : rendre la page Nettoyage à Clamart facile à trouver, et un sous-menu des six agences au survol."
   }
  ]
 }

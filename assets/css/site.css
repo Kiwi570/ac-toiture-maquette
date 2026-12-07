@@ -927,3 +927,51 @@ html:not(.js) .nt-consigne, html:not(.js) .nt-brosse { display: none; }
 .ouv-nuage:nth-child(3) { top: 2%; width: 34vw; height: 14svh; transform: translate3d(72vw, 0, 0); }
 .ouv-halo { position: absolute; inset: -22%; z-index: -1; border-radius: 50%; background: radial-gradient(closest-side, rgba(247, 177, 47, .55), rgba(247, 177, 47, 0)); pointer-events: none; opacity: .7; }
 @media (max-width: 760px) { .ouv-nuage { width: 90vw; } }
+
+/* ===== v5 : accès à la page « Nettoyage de toiture à Clamart ». ===== */
+.agp-offre-photo { display: block; overflow: hidden; }
+.agp-offre-photo .agp-offre-media { transition: transform .5s ease; }
+.agp-offre--lien:hover .agp-offre-photo .agp-offre-media { transform: scale(1.03); }
+.agp-offre-titre-lien { color: inherit; text-decoration: none; display: inline-block; min-height: 44px; }
+.agp-offre-titre-lien::after { content: ' →'; color: var(--accent); margin-left: .25em; }
+.agp-offre-titre-lien:hover { text-decoration: underline; text-underline-offset: .15em; }
+.pied-agences .pied-sous { margin-top: -10px; }
+.pied-agences .pied-sous a { color: #c8d3dc; font-size: .92rem; padding-left: 14px; }
+.pied-agences .pied-sous a::before { content: '↳ '; color: var(--soleil); }
+.svc-liens { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+
+/* Sous-menu « Nos agences » : panneau sous l'en-tête, carte et six agences. */
+.sous-agences { position: absolute; left: 0; right: 0; top: 100%; background: #fff; border-bottom: 1px solid var(--ligne); box-shadow: 0 30px 60px -30px rgba(20, 34, 48, .45); white-space: normal; visibility: hidden; opacity: 0; clip-path: inset(0 0 100% 0); transition: clip-path .45s cubic-bezier(.22, 1, .36, 1), opacity .25s ease, visibility 0s .45s; }
+.sous-agences.ouvert { visibility: visible; opacity: 1; clip-path: inset(0 0 -60px 0); transition: clip-path .45s cubic-bezier(.22, 1, .36, 1), opacity .2s ease; }
+html.nav-compacte .sous-agences { display: none; }
+.sous-agences-grille { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: clamp(24px, 3vw, 48px); align-items: center; max-width: calc(var(--largeur) + 2 * var(--gouttiere)); margin-inline: auto; padding: 26px var(--gouttiere) 28px; }
+.sous-agences-carte { position: relative; aspect-ratio: 1000 / 805; overflow: hidden; border-radius: 14px; background: var(--ciel); }
+.sous-carte-plan { position: absolute; inset: 0; transform: scale(2); transform-origin: 43.5% 40%; }
+.sous-carte-plan img { display: block; width: 100%; height: auto; }
+.sous-pin { position: absolute; left: calc((43.5 + (var(--px) - 43.5) * 2) * 1%); top: calc((40 + (var(--py) - 40) * 2) * 1%); width: 22px; height: 22px; margin: -11px 0 0 -11px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: #fff; font-weight: 800; font-size: 12px; line-height: 1; box-shadow: 0 0 0 3px #fff; transform: scale(0); transition: transform .35s cubic-bezier(.3, 1.6, .5, 1), background-color .2s; transition-delay: calc(var(--i, 0) * 45ms + 120ms); }
+.sous-pin--siege { background: var(--soleil); color: var(--nuit); }
+.sous-agences.ouvert .sous-pin { transform: scale(1); }
+.sous-agences.ouvert .sous-pin.actif { transform: scale(1.45); background: var(--nuit); color: #fff; z-index: 1; transition-delay: 0s; }
+.sous-agences-titre { margin: 0 0 14px; font-family: var(--police-titres); font-weight: 800; font-size: 1.25rem; line-height: 1.2; color: var(--nuit); }
+.sous-agences-titre span { display: block; margin-top: 4px; font-family: var(--police-texte); font-weight: 400; font-size: .95rem; color: var(--texte-doux); }
+.sous-agences .sous-agences-liste { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; overflow: visible; white-space: normal; }
+.sous-agences-liste li { opacity: 0; transform: translateY(10px); transition: opacity .35s ease, transform .35s cubic-bezier(.22, 1, .36, 1); transition-delay: calc(var(--i, 0) * 40ms + 80ms); }
+.sous-agences.ouvert .sous-agences-liste li { opacity: 1; transform: none; }
+.sous-agences .sous-agences-liste a { display: grid; grid-template-columns: 30px minmax(0, 1fr); column-gap: 12px; row-gap: 2px; align-items: center; min-height: 64px; padding: 10px 14px; border-radius: 12px; background: var(--ciel); color: var(--nuit); text-decoration: none; white-space: normal; transition: background-color .2s, box-shadow .2s; }
+.sous-agences .sous-agences-liste a:hover, .sous-agences .sous-agences-liste a:focus-visible { background: #fff; box-shadow: inset 0 0 0 2px var(--accent); }
+.sous-num { grid-row: 1 / span 2; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: #fff; font-weight: 800; font-size: .9rem; }
+.sous-num--siege { background: var(--soleil); color: var(--nuit); }
+.sous-ville { font-weight: 800; font-size: 1rem; line-height: 1.25; }
+.sous-dep { font-weight: 600; color: var(--texte-doux); }
+.sous-info { grid-column: 2; font-size: .9rem; color: var(--texte-doux); font-variant-numeric: tabular-nums; }
+.sous-agences-pied { margin: 12px 0 0; }
+@media (max-width: 1180px) { .sous-agences-grille { grid-template-columns: 220px minmax(0, 1fr); } .sous-agences .sous-agences-liste { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-height: 700px) { .sous-agences-carte { display: none; } .sous-agences-grille { grid-template-columns: minmax(0, 1fr); padding-block: 16px 18px; } .sous-agences .sous-agences-liste { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Menu du téléphone : les six agences sous « Nos agences ». */
+[data-menu] ul.menu-agences { margin: 0 0 10px; display: flex; flex-wrap: wrap; gap: 8px; }
+.menu-agences a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 999px; background: var(--nuit-2); color: #fff; text-decoration: none; font-weight: 700; font-size: .95rem; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .2); }
+.menu-agences a[aria-current] { box-shadow: inset 0 0 0 2px var(--soleil); }
+[data-nav] .nav-agences > a::after { content: ''; width: 7px; height: 7px; margin: -4px 0 0 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); transition: transform .25s ease, margin .25s ease; }
+[data-nav] .nav-agences.ouvert > a { color: var(--accent-fonce); }
+[data-nav] .nav-agences.ouvert > a::after { transform: rotate(-135deg); margin-top: 4px; }

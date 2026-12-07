@@ -1,5 +1,18 @@
 # Journal des versions
 
+## v5 (7 décembre 2026)
+
+- **Sous-menu « Nos agences »** dans l'en-tête, sur ordinateur :
+  - au survol, un panneau descend sous l'en-tête, avec la carte d'Île-de-France et ses six épingles, et les six agences en cartes (ville, département, ligne directe) qui arrivent l'une après l'autre ;
+  - l'épingle s'allume quand on survole son agence, et chaque carte mène à la page de l'agence ;
+  - en bas, « Trouver l'agence la plus proche de ma commune » ;
+  - au clavier, le panneau s'ouvre quand on arrive sur « Nos agences », et Échap le ferme. Une petite flèche signale le menu.
+- **Menu du téléphone** : les six agences s'affichent en pastilles sous « Nos agences » ; celle de la page en cours est entourée.
+- **Accès à la page « Nettoyage de toiture à Clamart »** :
+  - sur la page de l'agence de Clamart, la photo et le titre de la carte « Nettoyage et démoussage » y mènent, et un vrai bouton « Voir le nettoyage à Clamart » remplace le petit lien ;
+  - dans le pied de page, la page est listée sous Clamart ;
+  - sur la page Services, un lien y mène depuis la partie « Nettoyage et démoussage ».
+
 ## v4 (7 décembre 2026)
 
 Relecture de la maquette avec la skill v11.2.3.

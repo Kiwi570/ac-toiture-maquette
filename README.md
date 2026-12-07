@@ -1,4 +1,4 @@
-# AC Toiture : maquette v4
+# AC Toiture : maquette v5
 
 Maquette de démonstration du futur site d'AC Toiture (couvreurs de père en fils, six agences en Île-de-France, siège aux Clayes-sous-Bois).
 Adresse prévue : https://ac-toiture-maquette.vercel.app
@@ -51,6 +51,7 @@ Pages : Accueil, Services, Nettoyage et urgence, Conseils (guides et glossaire),
 
 ## Pages offre × ville (v3)
 
+- Accès (v5) : bouton et carte sur la page de l'agence, lien dans le pied de page sous l'agence et sur la page Services. Une nouvelle page `nettoyage-toiture-<agence>` y apparaît d'elle-même.
 - `nettoyage-toiture-clamart` est le modèle des douze pages prévues (réfection et nettoyage pour chacune des six agences) : gabarit `source/gabarits/nettoyage.mjs`, une page = un fichier de quatre lignes dans `source/pages/`. La page de réfection reste à écrire sur le même principe.
 - Ouverture plein cadre (v4) : le toit à nettoyer couvre l'écran, la mousse part au défilement ou au doigt, et les quatre passes du site actuel (brossage, basse pression, anti-mousse, hydrofuge) s'allument dans la légende.
 - Contenu repris du site actuel (pack entretien 2026, page démoussage) ; la ville, la ligne et les communes viennent de `donnees/agences.json`.

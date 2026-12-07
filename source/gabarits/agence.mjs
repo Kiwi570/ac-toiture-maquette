@@ -87,9 +87,10 @@ export function pageAgence(id) {
   page.imagePartage = `grok/${images[id]}-1168.webp`;
   const rendu = (c) => {
     const A = c.donnees.agences, a = A.find((x) => x.id === id), o = c.donnees.agenceOffres;
-    const p = { ville: a.ville, deVille: a.deVille, dep: `${a.depNom} (${a.dep})`, n: a.nbCommunes };
+    const p = { ville: a.ville, deVille: a.deVille, aVille: a.aVille, dep: `${a.depNom} (${a.dep})`, n: a.nbCommunes };
     const t = (k) => c.t(`agence.${k}`, p);
     const alt = (n) => (c.donnees.images[n] || {}).alt || '';
+    const pageNet = c.pages[`nettoyage-toiture-${id}`] ? `nettoyage-toiture-${id}` : null;
     return html`
 <section class="agp-ouv" id="debut">
   <div class="conteneur agp-grille">
@@ -120,12 +121,14 @@ export function pageAgence(id) {
           <p class="agp-offre-actions"><a class="bouton" href="#devis" data-choisir="renovation">${t('refAction')}</a></p>
         </div>
       </article>
-      <article class="agp-offre">
-        ${c.media({ nom: 'grok/accueil-pack', alt: alt('grok/accueil-pack'), classe: 'agp-offre-media', sizes: '(max-width: 760px) 100vw, 45vw', ratio: '16 / 10' })}
+      <article class="agp-offre${pageNet ? ' agp-offre--lien' : ''}">
+        ${pageNet
+          ? html`<a class="agp-offre-photo" href="${c.url(pageNet)}" data-libelle="${c.libelle(pageNet)}" tabindex="-1" aria-hidden="true">${c.media({ nom: 'grok/accueil-pack', alt: '', classe: 'agp-offre-media', sizes: '(max-width: 760px) 100vw, 45vw', ratio: '16 / 10' })}</a>`
+          : c.media({ nom: 'grok/accueil-pack', alt: alt('grok/accueil-pack'), classe: 'agp-offre-media', sizes: '(max-width: 760px) 100vw, 45vw', ratio: '16 / 10' })}
         <div class="agp-offre-texte">
-          <h3>${t('netTitre')}</h3>
+          <h3>${pageNet ? c.lien(pageNet, { classe: 'agp-offre-titre-lien', texte: t('netTitre') }) : t('netTitre')}</h3>
           <ul class="liste-coche">${o.netPoints.map((s) => html`<li>${s}</li>`)}</ul>
-          <p class="agp-offre-actions"><a class="bouton" href="#devis" data-choisir="entretien">${t('netAction')}</a>${c.pages[`nettoyage-toiture-${id}`] ? c.lien(`nettoyage-toiture-${id}`, { classe: 'lien-fleche', texte: t('netPage') }) : ''}</p>
+          <p class="agp-offre-actions"><a class="bouton" href="#devis" data-choisir="entretien">${t('netAction')}</a>${pageNet ? c.lien(pageNet, { classe: 'bouton bouton--contour', texte: t('netVoir') }) : ''}</p>
         </div>
       </article>
     </div>

@@ -81,7 +81,10 @@ export default (c) => {
       <h3 class="sous-titre">${c.t('services.passes')}</h3>
       <ol class="passes" data-anime="cascade">${dm.passes.map(([k, v], i) => html`<li><span class="passe-num" aria-hidden="true">${i + 1}</span><strong>${k}</strong><span>${v}</span></li>`)}</ol>
       <p class="frequence">${dm.frequence}</p>
-      <p>${c.lien('entretien-urgence', { ancre: 'pack', classe: 'lien-fleche', texte: dm.lien })}</p>
+      <ul class="svc-liens">
+        <li>${c.lien('entretien-urgence', { ancre: 'pack', classe: 'lien-fleche', texte: dm.lien })}</li>
+        ${c.donnees.agences.filter((a) => c.pages[`nettoyage-toiture-${a.id}`]).map((a) => html`<li>${c.lien(`nettoyage-toiture-${a.id}`, { classe: 'lien-fleche', texte: c.t('services.nettoyageLocal', { aVille: a.aVille }) })}</li>`)}
+      </ul>
     </div>
   </div>
 </section>

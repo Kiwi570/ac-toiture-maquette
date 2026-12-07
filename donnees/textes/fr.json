@@ -24,7 +24,12 @@
   "piedAgences": "Nos agences",
   "piedSiege": "Siège",
   "piedAgence": "Agence {deVille}",
-  "actionAgence": "Devis gratuit"
+  "actionAgence": "Devis gratuit",
+  "piedNettoyage": "Nettoyage de toiture {aVille}",
+  "sousAgencesTitre": "Six agences en Île-de-France",
+  "sousAgencesTexte": "Chacune avec son équipe et sa ligne directe.",
+  "sousAgencesTrouver": "Trouver l'agence la plus proche de ma commune",
+  "menuAgences": "Les six agences"
  },
  "pages": {
   "accueil": {
@@ -281,7 +286,8 @@
    },
    "note": "Prix avant aides. Une réfection est conseillée plutôt qu'un entretien au-delà de 20 % de tuiles fissurées."
   },
-  "prixLien": "Prix repères"
+  "prixLien": "Prix repères",
+  "nettoyageLocal": "Nettoyage de toiture {aVille} : la page de l'agence"
  },
  "urgence": {
   "titre": "Fuite, tempête : on vient vite.",
@@ -460,7 +466,6 @@
   "km": "{d} km",
   "altRef": "Rangées de tuiles neuves posées sur des liteaux",
   "altNet": "Brosse de couvreur qui retire la mousse d'une tuile en terre cuite",
-  "netPage": "Le nettoyage de toiture à Clamart, en détail",
   "preuvesTitre": "Chantiers et avis de l'agence {deVille}",
   "preuvesTexte": "Ces deux blocs se rempliront avec les vrais chantiers et les vrais avis de l'agence : la maquette n'en invente aucun.",
   "emplacement": "Emplacement réservé",
@@ -473,7 +478,8 @@
   "avisCarte": "Avis client, repris de la fiche Google",
   "avisFournir": "À brancher : la fiche Google de l'agence {deVille}, ses avis s'afficheront ici.",
   "avant": "Avant",
-  "apres": "Après"
+  "apres": "Après",
+  "netVoir": "Voir le nettoyage {aVille}"
  },
  "nettoyage": {
   "surtitre": "Agence {deVille} · {dep}",

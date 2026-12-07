@@ -4,7 +4,7 @@
    - eclaircie : le ciel du grand appel se dégage à l'arrivée ;
    - brossage (v3, page nettoyage) : la mousse quitte le toit au défilement, ou sous le doigt et la souris ;
    - photos (v3) : photos facultatives des formulaires, en vignettes, 5 au plus (rien n'est envoyé). */
-import { demarrer, boucle, versObjet } from './socle/index.js?v=4';
+import { demarrer, boucle, versObjet } from './socle/index.js?v=5';
 
 const gsap = window.gsap;
 const borne = (x) => Math.max(0, Math.min(1, x));
@@ -400,6 +400,58 @@ function ciel() {
   });
 }
 
+/* Sous-menu « Nos agences » (v5) : s'ouvre au survol de la souris (avec un court délai à la sortie, pour laisser
+   le temps de descendre dans le panneau) et au clavier quand le lien reçoit le focus ; Échap le ferme et rend le focus
+   au lien. La fiche survolée allume son épingle sur la carte. Sur écran tactile, le lien mène à la page Nos agences. */
+function sousMenu() {
+  const li = document.querySelector('[data-sous-menu]'), panneau = document.querySelector('[data-sous-panneau]');
+  if (!li || !panneau) return;
+  const lien = li.querySelector(':scope > a'), html = document.documentElement;
+  const liens = () => [...panneau.querySelectorAll('a')];
+  const suivant = () => { const n = li.nextElementSibling; return n && n.querySelector('a, button'); };
+  const souris = window.matchMedia('(hover: hover) and (pointer: fine)');
+  let minuteur = 0, sansFocus = false;
+  const ouvert = () => panneau.classList.contains('ouvert');
+  const ouvrir = () => {
+    clearTimeout(minuteur);
+    if (html.classList.contains('nav-compacte')) return;
+    li.classList.add('ouvert'); panneau.classList.add('ouvert'); lien.setAttribute('aria-expanded', 'true');
+  };
+  const fermer = (vite) => {
+    clearTimeout(minuteur);
+    const f = () => { li.classList.remove('ouvert'); panneau.classList.remove('ouvert'); lien.setAttribute('aria-expanded', 'false'); };
+    if (vite) f(); else minuteur = setTimeout(f, 220);
+  };
+  const dedans = (el) => li.contains(el) || panneau.contains(el);
+  [li, panneau].forEach((el) => {
+    el.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse' && souris.matches) ouvrir(); });
+    el.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse' && !dedans(document.activeElement)) fermer(false); });
+    el.addEventListener('focusout', (e) => { if (!dedans(e.relatedTarget)) fermer(true); });
+  });
+  lien.addEventListener('focus', () => { if (!sansFocus) ouvrir(); });
+  panneau.addEventListener('click', (e) => { if (e.target.closest('a')) fermer(true); });
+  /* Tab depuis « Nos agences » entre dans le panneau ; Tab depuis son dernier lien reprend la navigation. */
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && ouvert()) {
+      fermer(true);
+      if (dedans(document.activeElement)) { sansFocus = true; lien.focus(); sansFocus = false; }
+      return;
+    }
+    if (e.key !== 'Tab' || !ouvert()) return;
+    const l = liens(), a = document.activeElement;
+    if (a === lien && !e.shiftKey) { e.preventDefault(); l[0].focus(); }
+    else if (a === l[0] && e.shiftKey) { e.preventDefault(); sansFocus = true; lien.focus(); sansFocus = false; }
+    else if (a === l[l.length - 1] && !e.shiftKey) { const s = suivant(); if (s) { e.preventDefault(); fermer(true); s.focus(); } }
+  });
+  window.addEventListener('scroll', () => { if (ouvert() && !dedans(document.activeElement)) fermer(true); }, { passive: true });
+  panneau.querySelectorAll('[data-agence-sous]').forEach((a) => {
+    const pin = panneau.querySelector(`[data-pin-sous="${a.dataset.agenceSous}"]`);
+    const allumer = (v) => () => pin && pin.classList.toggle('actif', v);
+    a.addEventListener('pointerenter', allumer(true)); a.addEventListener('pointerleave', allumer(false));
+    a.addEventListener('focus', allumer(true)); a.addEventListener('blur', allumer(false));
+  });
+}
+
 /* ===== v3 : photos des formulaires, brossage du toit. ===== */
 /* Rangée qui défile à l'horizontale sur téléphone (étapes du chantier) : atteignable au clavier seulement quand elle défile. */
 function rangees() {
@@ -506,6 +558,7 @@ function brossage() {
 
 demarrer({
   preparer() {
+    sousMenu();
     ciel();
     tempete();
     eclaircie();

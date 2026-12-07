@@ -1,5 +1,12 @@
 # Journal des versions
 
+## v7 (7 décembre 2026)
+
+Deux corrections avant l'envoi au client.
+
+- **Accueil, ouverture sur ordinateur** : le sous-titre est limité à la largeur du titre, et le voile clair est maintenant calé sur le texte plutôt que sur la largeur de l'écran. Le sous-titre reste sur le voile à 1280, 1440 et 1920 px, et la photo reste lumineuse à droite. Rien ne change sur téléphone.
+- **Carte des agences** : les numéros de départements sont déplacés à l'intérieur de leur département, pour être entiers ou hors cadre, jamais coupés. C'est le cas sur les six pages d'agence, sur la page Nos agences et dans le sous-menu. Avant, « 78 » était coupé sur la page de Clamart, « 77 » sur les pages de Saint-Maur et de Montévrain et dans le sous-menu, et « 95 » en haut de la page Nos agences.
+
 ## v6 (7 décembre 2026)
 
 - **Nouvelle ouverture de l'accueil, claire et ensoleillée** :

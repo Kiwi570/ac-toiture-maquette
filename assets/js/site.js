@@ -4,7 +4,7 @@
    - eclaircie : le ciel du grand appel se dégage à l'arrivée ;
    - brossage (v3, page nettoyage) : la mousse quitte le toit au défilement, ou sous le doigt et la souris ;
    - photos (v3) : photos facultatives des formulaires, en vignettes, 5 au plus (rien n'est envoyé). */
-import { demarrer, boucle, versObjet } from './socle/index.js?v=6';
+import { demarrer, boucle, versObjet } from './socle/index.js?v=7';
 
 const gsap = window.gsap;
 const borne = (x) => Math.max(0, Math.min(1, x));

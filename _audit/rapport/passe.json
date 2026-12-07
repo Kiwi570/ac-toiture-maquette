@@ -1,16 +1,13 @@
 {
- "id": "20261207-191833-standard-cible-partiel",
- "date": "2026-12-07T19:19:37.902Z",
+ "id": "20261207-194741-standard-cible",
+ "date": "2026-12-07T20:10:14.367Z",
  "niveau": "standard",
- "pages": "/,/services",
- "etapes": [
-  "fichiers",
-  "films"
- ],
- "version": "6",
+ "pages": "/,/agence-les-clayes,/agence-versailles,/agence-clamart,/agence-paray,/agence-saint-maur,/agence-montevrain",
+ "etapes": "toutes",
+ "version": "7",
  "echecs": 0,
- "aRegarder": 9,
- "nonLances": 0,
+ "aRegarder": 30,
+ "nonLances": 1,
  "manquants": 0,
  "statut": "complet"
 }

@@ -373,6 +373,37 @@
    },
    "wouhaou": null,
    "notes": "L'utilisateur trouvait l'image d'ouverture triste (ciel d'orage, voile sombre)."
+  },
+  {
+   "version": 7,
+   "skill": "v11.2.3",
+   "perimetre": [
+    "ouverture de l'accueil : sous-titre sur le voile clair",
+    "carte des agences : numéros de départements entiers"
+   ],
+   "etapes": [
+    {
+     "etape": "corrections",
+     "debut": "2026-12-07T20:41:00+01:00",
+     "fin": "2026-12-07T20:55:00+01:00"
+    },
+    {
+     "etape": "audit ciblé et livraison",
+     "debut": "2026-12-07T20:55:00+01:00",
+     "fin": "2026-12-07T21:22:00+01:00"
+    }
+   ],
+   "attentes": [],
+   "audit": {
+    "niveau": "ciblé : accueil et six pages d'agence, toutes les étapes",
+    "echecsPremierPassage": 0,
+    "passes": 1,
+    "minutesDePasses": 25,
+    "relances": 0,
+    "corrections": []
+   },
+   "wouhaou": null,
+   "notes": "Corrections demandées par l'utilisateur après relecture de la v6 en ligne. Les étiquettes 78, 77 et 95 de carte-idf.svg ont été déplacées dans leur département (positions calculées pour les six zooms, la page Nos agences et le sous-menu)."
   }
  ]
 }

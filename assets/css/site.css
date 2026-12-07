@@ -999,3 +999,12 @@ html.nav-compacte .sous-agences { display: none; }
   .ouv-reperes { display: none; }
 }
 .media--prioritaire { background: transparent; }
+
+/* ===== v7 : le sous-titre de l'ouverture reste sur le voile clair (largeur du titre, voile calé sur le contenu). ===== */
+.ouv-texte { max-width: 27em; }
+@media (min-width: 761px) {
+  .ouv::before {
+    --g: max(var(--gouttiere), calc((100% - var(--largeur)) / 2));
+    background: linear-gradient(90deg, rgba(233, 238, 241, .97) 0, rgba(233, 238, 241, .9) calc(var(--g) + 460px), rgba(233, 238, 241, .72) calc(var(--g) + 600px), rgba(233, 238, 241, .3) calc(var(--g) + 760px), rgba(233, 238, 241, 0) calc(var(--g) + 880px)), linear-gradient(0deg, rgba(233, 238, 241, .75), rgba(233, 238, 241, 0) 28%);
+  }
+}

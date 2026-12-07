@@ -1,6 +1,6 @@
 {
   "dossier": "/home/claude/ac-toiture-maquette/recu/grok",
-  "date": "2026-12-03T14:28:34.268Z",
+  "date": "2026-12-07T19:10:12.391Z",
   "detection": "mesures sharp seulement",
   "planches": [
     "planche.jpg"
@@ -136,63 +136,67 @@
       "fichier": "accueil-ouverture-mobile.jpg",
       "nom": "accueil-ouverture-mobile",
       "drapeau": null,
-      "largeur": 1320,
-      "hauteur": 2347,
+      "largeur": 1008,
+      "hauteur": 1792,
       "ratio": "9:16",
-      "ratio_valeur": 0.562,
+      "ratio_valeur": 0.563,
       "orientation": "portrait",
       "format": "jpeg",
-      "poids": 841282,
+      "poids": 698469,
       "transparence": false,
       "sujet": {
         "x": 0,
         "y": 3.1,
         "l": 100,
-        "h": 96.9,
+        "h": 78.1,
         "source": "contrastes"
       },
       "visages": 0,
       "cadrage": [
-        54,
-        55
+        52,
+        39
       ],
-      "cadrage_css": "54% 55%",
+      "cadrage_css": "52% 39%",
       "zones_calmes": [
         {
           "cote": "haut",
-          "score": 0.44,
-          "ton": "clair",
+          "score": 0.31,
+          "ton": "moyen",
           "recouvre_sujet": 0.91
         },
         {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "sombre",
+          "recouvre_sujet": 0.46
+        },
+        {
           "cote": "gauche",
-          "score": 0.04,
+          "score": 0.09,
           "ton": "moyen",
-          "recouvre_sujet": 0.97
+          "recouvre_sujet": 0.78
         },
         {
           "cote": "droite",
-          "score": 0,
+          "score": 0.01,
           "ton": "moyen",
-          "recouvre_sujet": 0.97
-        },
-        {
-          "cote": "bas",
-          "score": 0,
-          "ton": "sombre",
-          "recouvre_sujet": 1
+          "recouvre_sujet": 0.78
         }
       ],
       "qualite": {
-        "nettete": 77.2,
-        "bruit": 1.47,
-        "compression": 0.97,
-        "faible": false,
-        "raisons": []
+        "nettete": 73.4,
+        "bruit": 1.82,
+        "compression": 1.01,
+        "faible": true,
+        "raisons": [
+          "1008 px de large"
+        ]
       },
       "lisible": null,
-      "empreinte": "d9f1b89f0bcad4d0",
-      "drapeaux": []
+      "empreinte": "449b2f36d160d060",
+      "drapeaux": [
+        "petite"
+      ]
     },
     {
       "fichier": "accueil-ouverture.jpg",
@@ -204,39 +208,39 @@
       "ratio_valeur": 1.778,
       "orientation": "paysage",
       "format": "jpeg",
-      "poids": 600729,
+      "poids": 701643,
       "transparence": false,
       "sujet": {
         "x": 0,
-        "y": 0,
+        "y": 5.6,
         "l": 100,
-        "h": 100,
+        "h": 94.4,
         "source": "contrastes"
       },
       "visages": 0,
       "cadrage": [
-        47,
-        58
+        49,
+        62
       ],
-      "cadrage_css": "47% 58%",
+      "cadrage_css": "49% 62%",
       "zones_calmes": [
         {
           "cote": "haut",
-          "score": 0.25,
-          "ton": "clair",
-          "recouvre_sujet": 1
+          "score": 0.38,
+          "ton": "moyen",
+          "recouvre_sujet": 0.84
         },
         {
           "cote": "gauche",
-          "score": 0,
-          "ton": "clair",
-          "recouvre_sujet": 1
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.94
         },
         {
           "cote": "droite",
           "score": 0,
           "ton": "moyen",
-          "recouvre_sujet": 1
+          "recouvre_sujet": 0.94
         },
         {
           "cote": "bas",
@@ -246,14 +250,14 @@
         }
       ],
       "qualite": {
-        "nettete": 63.4,
-        "bruit": 1.89,
-        "compression": 0.99,
+        "nettete": 73.8,
+        "bruit": 1.42,
+        "compression": 1.05,
         "faible": false,
         "raisons": []
       },
       "lisible": null,
-      "empreinte": "6402230fcdcd91e0",
+      "empreinte": "04041323c9f8f8f0",
       "drapeaux": []
     },
     {

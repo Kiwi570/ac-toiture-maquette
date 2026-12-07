@@ -975,3 +975,27 @@ html.nav-compacte .sous-agences { display: none; }
 [data-nav] .nav-agences > a::after { content: ''; width: 7px; height: 7px; margin: -4px 0 0 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); transition: transform .25s ease, margin .25s ease; }
 [data-nav] .nav-agences.ouvert > a { color: var(--accent-fonce); }
 [data-nav] .nav-agences.ouvert > a::after { transform: rotate(-135deg); margin-top: 4px; }
+
+/* ===== v6 : ouverture claire de l'accueil (image ensoleillée, voile couleur ciel, titre bleu nuit). ===== */
+.ouv { background: var(--ciel); color: var(--nuit); }
+.ouv::before { background: linear-gradient(90deg, rgba(233, 238, 241, .97) 0%, rgba(233, 238, 241, .9) 30%, rgba(233, 238, 241, .45) 50%, rgba(233, 238, 241, 0) 64%), linear-gradient(0deg, rgba(233, 238, 241, .75), rgba(233, 238, 241, 0) 28%); }
+.ouv .surtitre, .ouv-titre { color: var(--nuit); }
+.ouv-texte { color: var(--texte-doux); }
+.ouv-mot { position: relative; display: inline-block; white-space: nowrap; }
+.ouv-trait { position: absolute; left: -3%; bottom: -.04em; width: 106%; height: .36em; z-index: -1; overflow: visible; }
+.ouv-trait path { fill: none; stroke: var(--soleil); stroke-width: .16em; stroke-linecap: round; vector-effect: non-scaling-stroke; stroke-dasharray: 1; stroke-dashoffset: 0; }
+.ouv .bouton--clair { background: #fff; color: var(--nuit); box-shadow: inset 0 0 0 2px var(--nuit); }
+.ouv .bouton--clair:hover { background: var(--nuit); color: #fff; }
+.ouv-reperes { list-style: none; margin: 22px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.ouv-reperes li { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: .98rem; color: var(--nuit); }
+.ouv-reperes svg { flex: none; width: 22px; height: 22px; }
+.ouv-reperes circle { fill: var(--accent); }
+.ouv-reperes path { fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.ouv-nuage { background: radial-gradient(closest-side, rgba(255, 255, 255, .5), rgba(255, 255, 255, 0)); }
+.ouv-rayons { position: absolute; left: -48%; top: -48%; width: 196%; height: 196%; max-width: none; max-height: none; z-index: -1; overflow: visible; pointer-events: none; transform-box: border-box; transform-origin: 50% 50%; }
+.ouv-rayons line { stroke: var(--soleil); stroke-width: 4; stroke-linecap: round; }
+@media (max-width: 760px) {
+  .ouv::before { background: linear-gradient(0deg, rgba(233, 238, 241, .98) 0%, rgba(233, 238, 241, .93) 46%, rgba(233, 238, 241, .3) 66%, rgba(233, 238, 241, 0) 78%); }
+  .ouv-reperes { display: none; }
+}
+.media--prioritaire { background: transparent; }

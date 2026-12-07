@@ -62,18 +62,21 @@ function maison() {
 
 export default (c) => html`
 <section class="ouv ecran" id="debut">
-  ${c.media({ nom: 'grok/accueil-ouverture', alt: c.s('accueil.ouv.alt'), cadrage: '62% 55%', cadrageMobile: '50% 60%', priorite: true, classe: 'ouv-media', sizes: '100vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
+  ${c.media({ nom: 'grok/accueil-ouverture', alt: c.s('accueil.ouv.alt'), cadrage: '64% 50%', cadrageMobile: '46% 50%', priorite: true, classe: 'ouv-media', sizes: '100vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
   <div class="ouv-ciel" aria-hidden="true" data-effet="ciel" data-audit-ignorer><span class="ouv-nuage"></span><span class="ouv-nuage"></span><span class="ouv-nuage"></span></div>
   <div class="ouv-contenu conteneur">
     <p class="surtitre" data-anime="gsap">${c.t('accueil.ouv.surtitre')}</p>
-    <h1 class="ouv-titre" data-anime="gsap"><span class="ouv-ligne">${c.t('accueil.ouv.titre1')}</span> <span class="ouv-ligne">${c.t('accueil.ouv.titre2')}</span></h1>
+    <h1 class="ouv-titre" data-anime="gsap"><span class="ouv-ligne">${c.t('accueil.ouv.titre1')}</span> <span class="ouv-ligne">${c.t('accueil.ouv.titre2a')} <span class="ouv-mot">${c.t('accueil.ouv.titre2b')}<svg class="ouv-trait" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M6 21 C 70 9, 150 7, 294 15" pathLength="1"/></svg></span>.</span></h1>
     <p class="ouv-texte masque-ecran-bas" data-anime="gsap">${c.t('accueil.ouv.texte')}</p>
     <p class="ouv-actions" data-anime="gsap">
       ${c.lien('contact', { ancre: 'diagnostic', classe: 'bouton', texte: c.t('accueil.ouv.action'), attrs: 'data-action-principale data-survol="magnetique"' })}
       ${c.lien('nos-agences', { classe: 'bouton bouton--clair', texte: c.t('accueil.ouv.agences') })}
     </p>
+    <ul class="ouv-reperes masque-ecran-bas" data-anime="gsap">
+      ${['r1', 'r2', 'r3'].map((k) => html`<li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="M7 12.5l3.2 3.2L17 9"/></svg>${c.t(`accueil.ouv.${k}`)}</li>`)}
+    </ul>
   </div>
-  <p class="ouv-soleil" data-iris-centre="disque" data-info-cle><span class="ouv-halo" aria-hidden="true"></span><span class="ouv-soleil-chiffre">${c.t('accueil.ouv.soleilChiffre')}</span><span class="ouv-soleil-texte">${c.t('accueil.ouv.soleilTexte')}</span></p>
+  <p class="ouv-soleil" data-iris-centre="disque" data-info-cle><span class="ouv-halo" aria-hidden="true"></span><svg class="ouv-rayons" viewBox="-100 -100 200 200" aria-hidden="true">${brut(Array.from({ length: 16 }, (_, i) => { const a = (i / 16) * Math.PI * 2, r1 = i % 2 ? 60 : 58, r2 = i % 2 ? 70 : 78; return `<line x1="${(Math.cos(a) * r1).toFixed(1)}" y1="${(Math.sin(a) * r1).toFixed(1)}" x2="${(Math.cos(a) * r2).toFixed(1)}" y2="${(Math.sin(a) * r2).toFixed(1)}"/>`; }).join(''))}</svg><span class="ouv-soleil-chiffre">${c.t('accueil.ouv.soleilChiffre')}</span><span class="ouv-soleil-texte">${c.t('accueil.ouv.soleilTexte')}</span></p>
 </section>
 
 <section class="services-accueil" id="services">

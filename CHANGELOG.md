@@ -1,5 +1,17 @@
 # Journal des versions
 
+## v6 (7 décembre 2026)
+
+- **Nouvelle ouverture de l'accueil, claire et ensoleillée** :
+  - nouvelle image Grok : la maison de pierre au toit de tuiles rouges sous un ciel bleu, dans un jardin fleuri au soleil de fin d'après-midi, avec sa version téléphone ;
+  - un voile couleur ciel remplace le voile sombre, et le titre passe en bleu nuit ;
+  - « veille » est souligné d'un trait jaune qui se dessine après l'intro ;
+  - le disque « 6 agences » devient un soleil, avec seize rayons qui tournent lentement ;
+  - trois repères sous les boutons : Diagnostic gratuit, Devis sous 48 h, Urgence : bâche sous 24 à 48 h ;
+  - les voiles de nuages deviennent blancs, et le bouton « Trouver mon agence » prend un contour bleu nuit.
+- **Images de partage de l'accueil** refaites avec la nouvelle image.
+- **Retour arrière et avant** : les images d'ouverture de toutes les pages se décodent avant d'être montrées, pour qu'aucun cadre gris ne s'affiche un instant (vu sur la page Services).
+
 ## v5 (7 décembre 2026)
 
 - **Sous-menu « Nos agences »** dans l'en-tête, sur ordinateur :

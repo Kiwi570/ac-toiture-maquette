@@ -4,7 +4,7 @@
    - eclaircie : le ciel du grand appel se dégage à l'arrivée ;
    - brossage (v3, page nettoyage) : la mousse quitte le toit au défilement, ou sous le doigt et la souris ;
    - photos (v3) : photos facultatives des formulaires, en vignettes, 5 au plus (rien n'est envoyé). */
-import { demarrer, boucle, versObjet } from './socle/index.js?v=5';
+import { demarrer, boucle, versObjet } from './socle/index.js?v=6';
 
 const gsap = window.gsap;
 const borne = (x) => Math.max(0, Math.min(1, x));
@@ -385,7 +385,7 @@ function agenceContact() {
 function ciel() {
   const c = document.querySelector('[data-effet="ciel"]');
   if (!c) return;
-  const halo = document.querySelector('.ouv-halo');
+  const halo = document.querySelector('.ouv-halo'), rayons = document.querySelector('.ouv-rayons');
   let w = window.innerWidth;
   /* Vitesse en pixels par seconde, la même sur téléphone et sur ordinateur ; largeurs mesurées hors de la boucle. */
   const nuages = [...c.querySelectorAll('.ouv-nuage')].map((n, i) => ({ n, l: n.offsetWidth, x: [-0.15, 0.35, 0.75][i] * w, v: [26, 18, 34][i] ?? 24 }));
@@ -397,6 +397,7 @@ function ciel() {
       e.n.style.transform = `translate3d(${e.x.toFixed(1)}px, 0, 0)`;
     });
     if (halo) { const s = Math.sin(t * 1.3); halo.style.transform = `scale(${(1.04 + s * 0.08).toFixed(3)})`; halo.style.opacity = (0.62 + s * 0.3).toFixed(3); }
+    if (rayons) rayons.style.transform = `rotate(${((t * 7) % 360).toFixed(2)}deg)`;
   });
 }
 
@@ -586,18 +587,21 @@ demarrer({
     versObjet(tl, { a: 1.05, objet: soleil });
     tl.call(() => zoomCarte(false), null, 1.7);
     if (document.querySelector('.ouv-titre')) {
-      tl.fromTo('.ouv .surtitre, .ouv-titre, .ouv-texte, .ouv-actions', { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, stagger: 0.08 }, 1.6);
+      tl.fromTo('.ouv .surtitre, .ouv-titre, .ouv-texte, .ouv-actions, .ouv-reperes', { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, stagger: 0.08 }, 1.6);
+      tl.fromTo('.ouv-trait path', { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.8, ease: 'power2.inOut' }, 2.25);
     }
     return tl;
   },
   etatFinal() {
     zoomCarte(true);
     if (!gsap) return;
-    gsap.set('.ouv .surtitre, .ouv-titre, .ouv-texte, .ouv-actions', { clearProps: 'transform,opacity' });
+    gsap.set('.ouv .surtitre, .ouv-titre, .ouv-texte, .ouv-actions, .ouv-reperes', { clearProps: 'transform,opacity' });
+    gsap.set('.ouv-trait path', { strokeDashoffset: 0 });
   },
   arrivee() {
     setTimeout(() => zoomCarte(false), 250);
     if (!gsap || !document.querySelector('.ouv-titre')) return;
-    gsap.fromTo('.ouv .surtitre, .ouv-titre, .ouv-texte, .ouv-actions', { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, stagger: 0.08, ease: 'power3.out', delay: 0.1 });
+    gsap.fromTo('.ouv .surtitre, .ouv-titre, .ouv-texte, .ouv-actions, .ouv-reperes', { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, stagger: 0.08, ease: 'power3.out', delay: 0.1 });
+    gsap.fromTo('.ouv-trait path', { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.8, ease: 'power2.inOut', delay: 0.7 });
   },
 });

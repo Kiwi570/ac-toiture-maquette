@@ -36,7 +36,7 @@
    "titre": "AC Toiture : couvreur en Île-de-France, six agences de proximité",
    "description": "Couvreurs de père en fils, six agences en Île-de-France : réfection et nettoyage de toiture, réparation, zinguerie, étanchéité, isolation. Diagnostic gratuit, urgence sous 24 à 48 h.",
    "nav": "Accueil",
-   "partageAlt": "AC Toiture, couvreur en Île-de-France : toit de tuiles sous un ciel qui s'éclaircit",
+   "partageAlt": "AC Toiture, couvreur en Île-de-France : maison au toit de tuiles rouges sous un ciel bleu",
    "accroche": "Votre toit tient bon, on y veille."
   },
   "services": {
@@ -140,8 +140,13 @@
    "action": "Demander un diagnostic gratuit",
    "soleilChiffre": "6",
    "soleilTexte": "agences en Île‑de‑France",
-   "alt": "Toit de tuiles rouges d'une maison des Yvelines sous un ciel qui s'éclaircit après la pluie",
-   "agences": "Trouver mon agence"
+   "alt": "Maison en pierre au toit de tuiles rouges, sous un ciel bleu, dans un jardin fleuri au soleil de fin d'après-midi",
+   "agences": "Trouver mon agence",
+   "titre2a": "on y",
+   "titre2b": "veille",
+   "r1": "Diagnostic gratuit",
+   "r2": "Devis sous 48 h",
+   "r3": "Urgence : bâche sous 24 à 48 h"
   },
   "services": {
    "titre": "Six métiers, un seul interlocuteur",

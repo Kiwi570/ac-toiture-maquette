@@ -329,6 +329,50 @@
    },
    "wouhaou": null,
    "notes": "Demandes de l'utilisateur : rendre la page Nettoyage à Clamart facile à trouver, et un sous-menu des six agences au survol."
+  },
+  {
+   "version": 6,
+   "skill": "v11.2.3",
+   "perimetre": [
+    "ouverture de l'accueil : image Grok ensoleillée, voile clair, trait de soleil, rayons, repères"
+   ],
+   "etapes": [
+    {
+     "etape": "proposition et consignes Grok",
+     "debut": "2026-12-07T19:59:00+01:00",
+     "fin": "2026-12-07T20:03:00+01:00"
+    },
+    {
+     "etape": "nouvelle ouverture (image provisoire)",
+     "debut": "2026-12-07T20:03:00+01:00",
+     "fin": "2026-12-07T20:12:00+01:00"
+    },
+    {
+     "etape": "images Grok, audit et livraison",
+     "debut": "2026-12-07T20:12:00+01:00",
+     "fin": "2026-12-07T20:24:00+01:00"
+    }
+   ],
+   "attentes": [
+    {
+     "pour": "images Grok",
+     "debut": "2026-12-07T20:03:00+01:00",
+     "fin": "2026-12-07T20:08:00+01:00"
+    }
+   ],
+   "audit": {
+    "niveau": "rapide puis ciblé sur l'accueil (toutes les étapes), relance des films sur l'accueil et Services",
+    "echecsPremierPassage": 1,
+    "passes": 4,
+    "minutesDePasses": 18,
+    "relances": 2,
+    "corrections": [
+     "rayons du soleil : max-width hérité retiré (cercle décentré)",
+     "images d'ouverture en décodage synchrone et cadre sans fond (flash au retour avant sur Services)"
+    ]
+   },
+   "wouhaou": null,
+   "notes": "L'utilisateur trouvait l'image d'ouverture triste (ciel d'orage, voile sombre)."
   }
  ]
 }

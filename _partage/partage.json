@@ -7,12 +7,12 @@
       "fichier": "assets/partage/accueil-fr.jpg",
       "gabarit": "droite",
       "image": "grok/accueil-ouverture-1280.webp",
-      "poids": 101517,
+      "poids": 93600,
       "sujet": {
         "x": 600,
-        "y": 0,
+        "y": 35,
         "l": 600,
-        "h": 630
+        "h": 595
       },
       "textes": [
         {
@@ -181,8 +181,8 @@
       "langue": "fr",
       "fichier": "assets/partage/agence-saint-maur-fr.jpg",
       "gabarit": "droite",
-      "image": "grok/entretien-gouttiere-1600.webp",
-      "poids": 92284,
+      "image": "grok/entretien-gouttiere-960.webp",
+      "poids": 96211,
       "sujet": {
         "x": 600,
         "y": 0,
@@ -286,8 +286,8 @@
       "langue": "fr",
       "fichier": "assets/partage/contact-fr.jpg",
       "gabarit": "droite",
-      "image": "grok/contact-maison-1600.webp",
-      "poids": 128492,
+      "image": "grok/contact-maison-960.webp",
+      "poids": 138489,
       "sujet": {
         "x": 600,
         "y": 0,
@@ -356,8 +356,8 @@
       "langue": "fr",
       "fichier": "assets/partage/nettoyage-toiture-clamart-fr.jpg",
       "gabarit": "droite",
-      "image": "grok/accueil-pack-1600.webp",
-      "poids": 96898,
+      "image": "grok/accueil-pack-960.webp",
+      "poids": 101821,
       "sujet": {
         "x": 600,
         "y": 0,

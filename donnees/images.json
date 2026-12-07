@@ -7,7 +7,7 @@
     "grok": false,
     "mention": null,
     "beaute": null,
-    "empreinte": "77d1cecfe67e172d",
+    "empreinte": "292e47a0e5679875",
     "ratio": null,
     "largeurs": [
       240,
@@ -36,11 +36,11 @@
     "nom": "grok/accueil-ouverture",
     "source": "recu/grok/accueil-ouverture.jpg",
     "role": "ouverture",
-    "alt": "Toit de tuiles rouges d'une maison des Yvelines sous un ciel qui s'éclaircit après la pluie",
+    "alt": "Maison en pierre au toit de tuiles rouges, sous un ciel bleu, dans un jardin fleuri au soleil de fin d'après-midi",
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 5,
-    "empreinte": "e3dc32a236f10b4a",
+    "empreinte": "debfacdbbe24aa16",
     "ratio": "16:9",
     "largeurs": [
       640,
@@ -53,25 +53,25 @@
         640,
         1080
       ],
-      "cadrage": "54% 55%"
+      "cadrage": "52% 39%"
     },
-    "cadrage": "47% 58%",
+    "cadrage": "49% 62%",
     "sujet": {
       "x": 0,
-      "y": 0,
+      "y": 5.6,
       "l": 100,
-      "h": 100
+      "h": 94.4
     },
     "zones_calmes": [
       {
         "cote": "haut",
-        "score": 0.25,
-        "ton": "clair"
+        "score": 0.38,
+        "ton": "moyen"
       },
       {
         "cote": "gauche",
-        "score": 0,
-        "ton": "clair"
+        "score": 0.05,
+        "ton": "moyen"
       },
       {
         "cote": "droite",
@@ -108,13 +108,13 @@
       "grok/accueil-ouverture-mobile-1080.webp"
     ],
     "poids": {
-      "grok/accueil-ouverture-640.webp": 47328,
-      "grok/accueil-ouverture-1280.webp": 166092,
-      "grok/accueil-ouverture-1920.webp": 284224,
-      "grok/accueil-ouverture-mobile-640.webp": 134212,
-      "grok/accueil-ouverture-mobile-1080.webp": 299962
+      "grok/accueil-ouverture-640.webp": 44848,
+      "grok/accueil-ouverture-1280.webp": 153702,
+      "grok/accueil-ouverture-1920.webp": 256838,
+      "grok/accueil-ouverture-mobile-640.webp": 133520,
+      "grok/accueil-ouverture-mobile-1080.webp": 265952
     },
-    "media": "c.media({ nom: 'grok/accueil-ouverture', alt: \"Toit de tuiles rouges d'une maison des Yvelines sous un ciel qui s'éclaircit après la pluie\", cadrage: '47% 58%', cadrageMobile: '54% 55%', sizes: '100vw', priorite: true })"
+    "media": "c.media({ nom: 'grok/accueil-ouverture', alt: \"Maison en pierre au toit de tuiles rouges, sous un ciel bleu, dans un jardin fleuri au soleil de fin d'après-midi\", cadrage: '49% 62%', cadrageMobile: '52% 39%', sizes: '100vw', priorite: true })"
   },
   "grok/service-renovation": {
     "nom": "grok/service-renovation",
@@ -124,9 +124,11 @@
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 4,
-    "empreinte": "80ed74f1d145f1d0",
+    "empreinte": "a1d46b5bcb7a315a",
     "ratio": "4:5",
     "largeurs": [
+      480,
+      640,
       1168
     ],
     "mobile": null,
@@ -174,9 +176,13 @@
     "raisons_faible": [],
     "avertissements": [],
     "fichiers": [
+      "grok/service-renovation-480.webp",
+      "grok/service-renovation-640.webp",
       "grok/service-renovation-1168.webp"
     ],
     "poids": {
+      "grok/service-renovation-480.webp": 34222,
+      "grok/service-renovation-640.webp": 61382,
       "grok/service-renovation-1168.webp": 170804
     },
     "media": "c.media({ nom: 'grok/service-renovation', alt: \"Rangées de tuiles neuves posées sur des liteaux\", cadrage: '53% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
@@ -189,9 +195,11 @@
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 4,
-    "empreinte": "3e4fe277bb1ce5d5",
+    "empreinte": "faabfe2c64f3b0cc",
     "ratio": "4:5",
     "largeurs": [
+      480,
+      640,
       1168
     ],
     "mobile": null,
@@ -239,9 +247,13 @@
     "raisons_faible": [],
     "avertissements": [],
     "fichiers": [
+      "grok/service-demoussage-480.webp",
+      "grok/service-demoussage-640.webp",
       "grok/service-demoussage-1168.webp"
     ],
     "poids": {
+      "grok/service-demoussage-480.webp": 61370,
+      "grok/service-demoussage-640.webp": 102366,
       "grok/service-demoussage-1168.webp": 254908
     },
     "media": "c.media({ nom: 'grok/service-demoussage', alt: \"Tuiles en terre cuite propres, perlées d'eau après traitement\", cadrage: '43% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
@@ -254,9 +266,11 @@
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 4,
-    "empreinte": "2a6660c017d4d51c",
+    "empreinte": "0c7c95cbfe6b7872",
     "ratio": "4:5",
     "largeurs": [
+      480,
+      640,
       1168
     ],
     "mobile": null,
@@ -304,9 +318,13 @@
     "raisons_faible": [],
     "avertissements": [],
     "fichiers": [
+      "grok/service-etancheite-480.webp",
+      "grok/service-etancheite-640.webp",
       "grok/service-etancheite-1168.webp"
     ],
     "poids": {
+      "grok/service-etancheite-480.webp": 26242,
+      "grok/service-etancheite-640.webp": 46336,
       "grok/service-etancheite-1168.webp": 142510
     },
     "media": "c.media({ nom: 'grok/service-etancheite', alt: \"Toit-terrasse couvert d'une membrane bitumineuse aux joints soudés\", cadrage: '45% 29%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
@@ -319,9 +337,11 @@
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 4,
-    "empreinte": "42ed1c783af642d1",
+    "empreinte": "45e82f1d3339d031",
     "ratio": "4:5",
     "largeurs": [
+      480,
+      640,
       1168
     ],
     "mobile": null,
@@ -369,9 +389,13 @@
     "raisons_faible": [],
     "avertissements": [],
     "fichiers": [
+      "grok/service-isolation-480.webp",
+      "grok/service-isolation-640.webp",
       "grok/service-isolation-1168.webp"
     ],
     "poids": {
+      "grok/service-isolation-480.webp": 35990,
+      "grok/service-isolation-640.webp": 62262,
       "grok/service-isolation-1168.webp": 177084
     },
     "media": "c.media({ nom: 'grok/service-isolation', alt: \"Combles isolés en laine minérale entre les chevrons\", cadrage: '48% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
@@ -384,9 +408,11 @@
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 4,
-    "empreinte": "fd073d2ee1a36adb",
+    "empreinte": "73a501327cd1d8de",
     "ratio": "4:5",
     "largeurs": [
+      480,
+      640,
       1168
     ],
     "mobile": null,
@@ -434,9 +460,13 @@
     "raisons_faible": [],
     "avertissements": [],
     "fichiers": [
+      "grok/service-zinguerie-480.webp",
+      "grok/service-zinguerie-640.webp",
       "grok/service-zinguerie-1168.webp"
     ],
     "poids": {
+      "grok/service-zinguerie-480.webp": 47060,
+      "grok/service-zinguerie-640.webp": 80298,
       "grok/service-zinguerie-1168.webp": 204504
     },
     "media": "c.media({ nom: 'grok/service-zinguerie', alt: \"Solin en zinc autour d'une souche de cheminée sur un toit de tuiles\", cadrage: '48% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
@@ -449,9 +479,11 @@
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 4,
-    "empreinte": "e5bc8fbe3c0d190d",
+    "empreinte": "5bbf4230ce495929",
     "ratio": "4:5",
     "largeurs": [
+      480,
+      640,
       1168
     ],
     "mobile": null,
@@ -499,9 +531,13 @@
     "raisons_faible": [],
     "avertissements": [],
     "fichiers": [
+      "grok/service-gouttieres-480.webp",
+      "grok/service-gouttieres-640.webp",
       "grok/service-gouttieres-1168.webp"
     ],
     "poids": {
+      "grok/service-gouttieres-480.webp": 33280,
+      "grok/service-gouttieres-640.webp": 50642,
       "grok/service-gouttieres-1168.webp": 117042
     },
     "media": "c.media({ nom: 'grok/service-gouttieres', alt: \"Gouttière demi-ronde en zinc sous le bord d'un toit de tuiles\", sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
@@ -514,12 +550,12 @@
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 4,
-    "empreinte": "50af18e52d4ab655",
+    "empreinte": "e0ddac4e1d9b927a",
     "ratio": "4:5",
     "largeurs": [
-      1024,
-      1168,
-      1600
+      480,
+      640,
+      960
     ],
     "mobile": null,
     "cadrage": "53% 49%",
@@ -564,18 +600,16 @@
     },
     "faible": false,
     "raisons_faible": [],
-    "avertissements": [
-      "agrandie 1,21 fois (source de 1320 px après recadrage)"
-    ],
+    "avertissements": [],
     "fichiers": [
-      "grok/accueil-pack-1024.webp",
-      "grok/accueil-pack-1168.webp",
-      "grok/accueil-pack-1600.webp"
+      "grok/accueil-pack-480.webp",
+      "grok/accueil-pack-640.webp",
+      "grok/accueil-pack-960.webp"
     ],
     "poids": {
-      "grok/accueil-pack-1024.webp": 169538,
-      "grok/accueil-pack-1168.webp": 200140,
-      "grok/accueil-pack-1600.webp": 276806
+      "grok/accueil-pack-480.webp": 49814,
+      "grok/accueil-pack-640.webp": 82624,
+      "grok/accueil-pack-960.webp": 155026
     },
     "media": "c.media({ nom: 'grok/accueil-pack', alt: \"Brosse de couvreur qui retire la mousse d'une tuile en terre cuite\", cadrage: '53% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
   },
@@ -587,13 +621,12 @@
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 5,
-    "empreinte": "29c49bbd3c073b77",
+    "empreinte": "759ee39dcbcf74d1",
     "ratio": "16:9",
     "largeurs": [
       640,
       1280,
-      1920,
-      2560
+      1920
     ],
     "mobile": {
       "ratio": "9:16",
@@ -646,20 +679,18 @@
     "raisons_faible": [],
     "avertissements": [
       "version téléphone sans 1080 px (source trop petite)",
-      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
     ],
     "fichiers": [
       "grok/accueil-appel-640.webp",
       "grok/accueil-appel-1280.webp",
       "grok/accueil-appel-1920.webp",
-      "grok/accueil-appel-2560.webp",
       "grok/accueil-appel-mobile-640.webp"
     ],
     "poids": {
       "grok/accueil-appel-640.webp": 35586,
       "grok/accueil-appel-1280.webp": 119102,
       "grok/accueil-appel-1920.webp": 204106,
-      "grok/accueil-appel-2560.webp": 282096,
       "grok/accueil-appel-mobile-640.webp": 73510
     },
     "media": "c.media({ nom: 'grok/accueil-appel', alt: \"Toits de tuiles d'une ville des Yvelines au soleil couchant, ciel dégagé\", cadrage: '55% 58%', cadrageMobile: '50% 58%', sizes: '100vw' })"
@@ -672,7 +703,7 @@
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 4,
-    "empreinte": "08d7722fe9de025b",
+    "empreinte": "5be2c69ad4899502",
     "ratio": "16:9",
     "largeurs": [
       640,
@@ -754,11 +785,12 @@
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 4,
-    "empreinte": "bdbace82f38a7922",
+    "empreinte": "2efa7c00580a16d8",
     "ratio": "1:1",
     "largeurs": [
+      480,
       640,
-      800
+      1280
     ],
     "mobile": null,
     "cadrage": "49% 35%",
@@ -805,12 +837,14 @@
     "raisons_faible": [],
     "avertissements": [],
     "fichiers": [
+      "grok/texture-tuile-480.webp",
       "grok/texture-tuile-640.webp",
-      "grok/texture-tuile-800.webp"
+      "grok/texture-tuile-1280.webp"
     ],
     "poids": {
+      "grok/texture-tuile-480.webp": 35112,
       "grok/texture-tuile-640.webp": 66466,
-      "grok/texture-tuile-800.webp": 108994
+      "grok/texture-tuile-1280.webp": 291142
     },
     "media": "c.media({ nom: 'grok/texture-tuile', alt: \"Tuiles en terre cuite vues de près\", cadrage: '49% 35%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
   },
@@ -822,11 +856,12 @@
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 4,
-    "empreinte": "51639d19fb963c01",
+    "empreinte": "0d683e4393fdec78",
     "ratio": "1:1",
     "largeurs": [
+      480,
       640,
-      800
+      1280
     ],
     "mobile": null,
     "cadrage": "60% 44%",
@@ -873,12 +908,14 @@
     "raisons_faible": [],
     "avertissements": [],
     "fichiers": [
+      "grok/texture-ardoise-480.webp",
       "grok/texture-ardoise-640.webp",
-      "grok/texture-ardoise-800.webp"
+      "grok/texture-ardoise-1280.webp"
     ],
     "poids": {
+      "grok/texture-ardoise-480.webp": 62210,
       "grok/texture-ardoise-640.webp": 113246,
-      "grok/texture-ardoise-800.webp": 177978
+      "grok/texture-ardoise-1280.webp": 286630
     },
     "media": "c.media({ nom: 'grok/texture-ardoise', alt: \"Ardoises naturelles posées au crochet vues de près\", cadrage: '60% 44%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
   },
@@ -890,7 +927,7 @@
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 5,
-    "empreinte": "b24401747584da37",
+    "empreinte": "44fd983d4ad4dadf",
     "ratio": "16:9",
     "largeurs": [
       640,
@@ -972,12 +1009,12 @@
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 4,
-    "empreinte": "0f8dd0972a8902d5",
+    "empreinte": "eb7aaabadd591c4a",
     "ratio": "4:5",
     "largeurs": [
-      1024,
-      1168,
-      1600
+      480,
+      640,
+      960
     ],
     "mobile": null,
     "cadrage": "48% 50%",
@@ -1022,18 +1059,16 @@
     },
     "faible": false,
     "raisons_faible": [],
-    "avertissements": [
-      "agrandie 1,21 fois (source de 1320 px après recadrage)"
-    ],
+    "avertissements": [],
     "fichiers": [
-      "grok/entretien-gouttiere-1024.webp",
-      "grok/entretien-gouttiere-1168.webp",
-      "grok/entretien-gouttiere-1600.webp"
+      "grok/entretien-gouttiere-480.webp",
+      "grok/entretien-gouttiere-640.webp",
+      "grok/entretien-gouttiere-960.webp"
     ],
     "poids": {
-      "grok/entretien-gouttiere-1024.webp": 154596,
-      "grok/entretien-gouttiere-1168.webp": 181872,
-      "grok/entretien-gouttiere-1600.webp": 257564
+      "grok/entretien-gouttiere-480.webp": 46974,
+      "grok/entretien-gouttiere-640.webp": 75756,
+      "grok/entretien-gouttiere-960.webp": 141194
     },
     "media": "c.media({ nom: 'grok/entretien-gouttiere', alt: \"Main gantée qui retire les feuilles d'une gouttière en zinc\", cadrage: '48% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
   },
@@ -1045,7 +1080,7 @@
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 4,
-    "empreinte": "f3b6b53dd5025462",
+    "empreinte": "f1c2d1d08d8b0a59",
     "ratio": "16:9",
     "largeurs": [
       640,
@@ -1127,12 +1162,12 @@
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 4,
-    "empreinte": "9b22f94c286723a4",
+    "empreinte": "e51444d86889c741",
     "ratio": "4:5",
     "largeurs": [
-      1024,
-      1168,
-      1600
+      480,
+      640,
+      960
     ],
     "mobile": null,
     "cadrage": "49% 50%",
@@ -1177,18 +1212,16 @@
     },
     "faible": false,
     "raisons_faible": [],
-    "avertissements": [
-      "agrandie 1,21 fois (source de 1320 px après recadrage)"
-    ],
+    "avertissements": [],
     "fichiers": [
-      "grok/contact-maison-1024.webp",
-      "grok/contact-maison-1168.webp",
-      "grok/contact-maison-1600.webp"
+      "grok/contact-maison-480.webp",
+      "grok/contact-maison-640.webp",
+      "grok/contact-maison-960.webp"
     ],
     "poids": {
-      "grok/contact-maison-1024.webp": 288206,
-      "grok/contact-maison-1168.webp": 284586,
-      "grok/contact-maison-1600.webp": 318882
+      "grok/contact-maison-480.webp": 79474,
+      "grok/contact-maison-640.webp": 134158,
+      "grok/contact-maison-960.webp": 259498
     },
     "media": "c.media({ nom: 'grok/contact-maison', alt: \"Maison en meulière au toit de tuiles rouges un matin clair\", cadrage: '49% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
   },
@@ -1200,12 +1233,12 @@
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 4,
-    "empreinte": "ab7034ac247e2bd2",
+    "empreinte": "424e9924b2cce846",
     "ratio": "16:9",
     "largeurs": [
       640,
       1280,
-      1920
+      1600
     ],
     "mobile": {
       "ratio": "9:16",
@@ -1257,19 +1290,18 @@
     "faible": false,
     "raisons_faible": [],
     "avertissements": [
-      "version téléphone sans 1080 px (source trop petite)",
-      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+      "version téléphone sans 1080 px (source trop petite)"
     ],
     "fichiers": [
       "grok/404-640.webp",
       "grok/404-1280.webp",
-      "grok/404-1920.webp",
+      "grok/404-1600.webp",
       "grok/404-mobile-640.webp"
     ],
     "poids": {
       "grok/404-640.webp": 57106,
       "grok/404-1280.webp": 163562,
-      "grok/404-1920.webp": 268140,
+      "grok/404-1600.webp": 218938,
       "grok/404-mobile-640.webp": 89026
     },
     "media": "c.media({ nom: 'grok/404', alt: \"Une tuile seule posée dans l'herbe d'un jardin\", cadrage: '50% 45%', cadrageMobile: '50% 45%', sizes: '100vw', ratio: '16 / 9' })"

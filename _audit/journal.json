@@ -180,6 +180,63 @@
    },
    "wouhaou": null,
    "notes": "Lignes directes et adresses reprises de ac-toiture-maquette-bis.vercel.app/nos-agences."
+  },
+  {
+   "version": 3,
+   "skill": "v11.2",
+   "perimetre": [
+    "accueil (six agences, carte remontée, plus court)",
+    "vocabulaire réfection et nettoyage",
+    "lignes d'agence sur les pages d'agence",
+    "délai d'urgence unique",
+    "éclaircie : bouton de prévention",
+    "emplacements chantiers et avis",
+    "nettoyage-toiture-clamart",
+    "formulaires : surface et photos",
+    "prix repères sur Services"
+   ],
+   "etapes": [
+    {
+     "etape": "vérification des dix retours et avis",
+     "debut": "2026-12-07T15:40:00+01:00",
+     "fin": "2026-12-07T15:55:00+01:00"
+    },
+    {
+     "etape": "textes, numéros d'agence, accueil",
+     "debut": "2026-12-07T16:59:00+01:00",
+     "fin": "2026-12-07T17:05:00+01:00"
+    },
+    {
+     "etape": "preuves, formulaires, page nettoyage",
+     "debut": "2026-12-07T17:05:00+01:00",
+     "fin": "2026-12-07T17:11:00+01:00"
+    },
+    {
+     "etape": "audit, corrections et livraison",
+     "debut": "2026-12-07T17:11:00+01:00",
+     "fin": "2026-12-07T17:58:00+01:00"
+    }
+   ],
+   "attentes": [
+    {
+     "pour": "accord sur les retours",
+     "debut": "2026-12-07T15:55:00+01:00",
+     "fin": "2026-12-07T16:59:00+01:00"
+    }
+   ],
+   "audit": {
+    "niveau": "standard, puis deux passes ciblées (mesures) sur l'accueil, les six pages d'agence et la page nettoyage",
+    "echecsPremierPassage": 50,
+    "passes": 3,
+    "minutesDePasses": 48,
+    "relances": 2,
+    "corrections": [
+     "étiquette « Emplacement réservé » : fond opaque (contraste 6,3:1) et 13 px",
+     "étapes du chantier en rangée sur téléphone : zone atteignable au clavier, liste gardée"
+    ]
+   },
+   "wouhaou": null,
+   "notes": "Retours de relecture avant envoi au client (dix points). SIRET vérifié dans l'annuaire des entreprises ; 4 établissements au registre pour 6 agences affichées."
   }
  ]
 }

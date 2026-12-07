@@ -352,6 +352,41 @@
       "recouvrement": 0
     },
     {
+      "page": "nettoyage-toiture-clamart",
+      "langue": "fr",
+      "fichier": "assets/partage/nettoyage-toiture-clamart-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/accueil-pack-1600.webp",
+      "poids": 96898,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 573,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
       "page": "nos-agences",
       "langue": "fr",
       "fichier": "assets/partage/nos-agences-fr.jpg",

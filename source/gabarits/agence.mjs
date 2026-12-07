@@ -1,8 +1,87 @@
 /* Page d'une agence : ouverture scindée (ligne directe, devis) avec la carte qui zoome sur l'agence,
-   les deux chantiers que le client veut développer (réfection, nettoyage), un devis envoyé à l'agence,
+   les deux chantiers que le client veut développer (réfection, nettoyage), les emplacements des chantiers
+   et des avis de l'agence (v3), un devis envoyé à l'agence,
    les communes dont elle est la plus proche, puis les autres métiers et les autres agences. */
 import { html } from '../../outils/gabarit.mjs';
 import { carteAgences } from './carte-agences.mjs';
+
+/* Formulaire de devis envoyé à une agence (page d'agence, page offre × ville) : projet, commune, surface, photos, coordonnées. */
+export function formDevis(c, a, { titre, besoin = 'renovation' }) {
+  const p = { ville: a.ville, deVille: a.deVille };
+  const t = (k) => c.t(`agence.${k}`, p);
+  return html`<form class="formulaire" data-formulaire action="#" novalidate>
+      <h2>${titre}</h2>
+      <p class="agp-devis-texte">${t('devisTexte')}</p>
+      <input type="hidden" name="agence" value="${a.id}">
+      <p class="champ-titre" id="besoin-${a.id}">${t('besoin')}</p>
+      <div class="choix" role="radiogroup" aria-labelledby="besoin-${a.id}">
+        ${['renovation', 'entretien', 'reparation', 'urgence'].map((b) => html`<label class="choix-puce"><input type="radio" name="besoin" value="${b}"${b === besoin ? ' checked' : ''}><span>${c.t(`agence.besoins.${b}`)}</span></label>`)}
+      </div>
+      <div class="champs-duo">
+        <div class="champ"><label for="d-commune">${t('commune')}</label><input id="d-commune" name="commune" autocomplete="address-level2" required></div>
+        <div class="champ"><label for="d-surface">${t('surface')}</label><select id="d-surface" name="surface">${['inconnue', 'petite', 'moyenne', 'grande'].map((k) => html`<option value="${k}">${c.t(`agence.surfaces.${k}`)}</option>`)}</select></div>
+      </div>
+      <div class="champs-duo">
+        <div class="champ"><label for="d-nom">${t('nom')}</label><input id="d-nom" name="nom" autocomplete="family-name" required></div>
+        <div class="champ"><label for="d-tel">${t('tel')}</label><input id="d-tel" name="tel" type="tel" autocomplete="tel" required></div>
+      </div>
+      ${champPhotos(c, 'd-photos')}
+      <p class="mention-donnees">${c.t('contact.donnees')}</p>
+      <button type="submit" class="bouton">${t('envoyer')}</button>
+      <p data-message-envoi data-texte="${c.s('agence.envoye', p)}" role="status" tabindex="-1" hidden></p>
+    </form>`;
+}
+
+/* Photos facultatives : un bouton, des vignettes avec « retirer », 5 au plus (assets/js/site.js, photos()). Rien n'est envoyé. */
+export function champPhotos(c, idChamp) {
+  return html`<div class="champ champ-photos" data-photos data-max="5" data-compte="${c.s('contact.photosCompte')}" data-retirer="${c.s('contact.photosRetirer')}" data-trop="${c.s('contact.photosTrop')}">
+        <p class="champ-titre" id="${idChamp}-titre">${c.t('contact.photos')}</p>
+        <input class="photos-input" id="${idChamp}" name="photos" type="file" accept="image/*" multiple aria-labelledby="${idChamp}-titre ${idChamp}-bouton" aria-describedby="${idChamp}-aide">
+        <label class="photos-bouton" id="${idChamp}-bouton" for="${idChamp}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l2-3h6l2 3h3v13H4z"/><circle cx="12" cy="13" r="4"/></svg>${c.t('contact.photosBouton')}</label>
+        <p class="photos-aide" id="${idChamp}-aide">${c.t('contact.photosAide')}</p>
+        <p class="photos-compte" data-photos-compte aria-live="polite"></p>
+        <ul class="photos-apercu" data-photos-apercu></ul>
+      </div>`;
+}
+
+/* Chantiers et avis de l'agence : deux emplacements réservés, dessinés comme tels, sans rien inventer. */
+export function preuves(c, a, { titre }) {
+  const p = { ville: a.ville, deVille: a.deVille };
+  const t = (k) => c.t(`agence.${k}`, p);
+  return html`<section class="agp-preuves" id="preuves">
+  <div class="conteneur">
+    <div class="tete-section">
+      <h2 data-anime="lignes">${titre}</h2>
+      <p data-anime>${t('preuvesTexte')}</p>
+    </div>
+    <div class="preuves-grille">
+      <div class="preuves-bloc">
+        <h3>${t('chantiersTitre')}</h3>
+        <ul class="preuves-chantiers" data-anime="cascade">
+          ${[1, 2, 3].map((n) => html`<li class="emplacement emplacement--chantier" data-visuel>
+            <span class="emplacement-photos" aria-hidden="true"><span>${t('avant')}</span><span>${t('apres')}</span></span>
+            <span class="emplacement-texte"><span class="emplacement-etiquette">${t('emplacement')}</span><strong>${c.t('agence.chantier', { n })}</strong><span>${t('chantierLegende')}</span></span>
+          </li>`)}
+        </ul>
+        <p class="emplacement-fournir">${t('chantiersFournir')}</p>
+      </div>
+      <div class="preuves-bloc">
+        <h3>${t('avisTitre')}</h3>
+        <div class="emplacement emplacement--note" data-visuel data-anime>
+          <span class="emplacement-etiquette">${t('emplacement')}</span>
+          <span class="note-valeur" aria-hidden="true">–,–<span>/5</span></span>
+          <span class="note-etoiles" aria-hidden="true">☆☆☆☆☆</span>
+          <span class="note-libelle">${t('avisNote')}</span>
+        </div>
+        <ul class="preuves-avis" data-anime="cascade">
+          ${[1, 2].map(() => html`<li class="emplacement emplacement--avis"><span class="avis-lignes" aria-hidden="true"><span></span><span></span><span></span></span><span class="emplacement-legende">${t('avisCarte')}</span></li>`)}
+        </ul>
+        <p class="emplacement-fournir">${t('avisFournir')}</p>
+      </div>
+    </div>
+  </div>
+</section>`;
+}
 
 export function pageAgence(id) {
   const page = { cle: `agence-${id}`, fichier: `agence-${id}` };
@@ -40,7 +119,7 @@ export function pageAgence(id) {
         <div class="agp-offre-texte">
           <h3>${t('refTitre')}</h3>
           <ul class="liste-coche">${o.refPoints.map((s) => html`<li>${s}</li>`)}</ul>
-          <p><a class="bouton" href="#devis" data-choisir="renovation">${t('refAction')}</a></p>
+          <p class="agp-offre-actions"><a class="bouton" href="#devis" data-choisir="renovation">${t('refAction')}</a></p>
         </div>
       </article>
       <article class="agp-offre">
@@ -48,35 +127,18 @@ export function pageAgence(id) {
         <div class="agp-offre-texte">
           <h3>${t('netTitre')}</h3>
           <ul class="liste-coche">${o.netPoints.map((s) => html`<li>${s}</li>`)}</ul>
-          <p><a class="bouton" href="#devis" data-choisir="entretien">${t('netAction')}</a></p>
+          <p class="agp-offre-actions"><a class="bouton" href="#devis" data-choisir="entretien">${t('netAction')}</a>${c.pages[`nettoyage-toiture-${id}`] ? c.lien(`nettoyage-toiture-${id}`, { classe: 'lien-fleche', texte: t('netPage') }) : ''}</p>
         </div>
       </article>
     </div>
   </div>
 </section>
 
+${preuves(c, a, { titre: t('preuvesTitre') })}
+
 <section class="agp-devis" id="devis">
   <div class="conteneur agp-devis-grille">
-    <form class="formulaire" data-formulaire action="#" novalidate>
-      <h2>${t('devisTitre')}</h2>
-      <p class="agp-devis-texte">${t('devisTexte')}</p>
-      <input type="hidden" name="agence" value="${id}">
-      <p class="champ-titre" id="besoin-${id}">${t('besoin')}</p>
-      <div class="choix" role="radiogroup" aria-labelledby="besoin-${id}">
-        ${['renovation', 'entretien', 'reparation', 'urgence'].map((b, i) => html`<label class="choix-puce"><input type="radio" name="besoin" value="${b}"${i === 0 ? ' checked' : ''}><span>${c.t(`agence.besoins.${b}`)}</span></label>`)}
-      </div>
-      <div class="champs-duo">
-        <div class="champ"><label for="d-commune">${t('commune')}</label><input id="d-commune" name="commune" autocomplete="address-level2" required></div>
-        <div class="champ"><label for="d-surface">${t('surface')}</label><select id="d-surface" name="surface">${['inconnue', 'petite', 'moyenne', 'grande'].map((k) => html`<option value="${k}">${c.t(`agence.surfaces.${k}`)}</option>`)}</select></div>
-      </div>
-      <div class="champs-duo">
-        <div class="champ"><label for="d-nom">${t('nom')}</label><input id="d-nom" name="nom" autocomplete="family-name" required></div>
-        <div class="champ"><label for="d-tel">${t('tel')}</label><input id="d-tel" name="tel" type="tel" autocomplete="tel" required></div>
-      </div>
-      <p class="mention-donnees">${c.t('contact.donnees')}</p>
-      <button type="submit" class="bouton">${t('envoyer')}</button>
-      <p data-message-envoi data-texte="${c.s('agence.envoye', p)}" role="status" tabindex="-1" hidden></p>
-    </form>
+    ${formDevis(c, a, { titre: t('devisTitre') })}
     <aside class="agp-appel">
       <p>${t('ouAppeler')}</p>
       <p><a class="agp-appel-tel" href="tel:${a.telLien}">${a.tel}</a></p>

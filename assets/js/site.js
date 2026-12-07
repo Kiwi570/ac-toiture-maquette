@@ -1,8 +1,10 @@
 /* AC Toiture : effets propres au client.
    - intro : le toit rouge du logo se trace, le soleil se lève puis glisse jusqu'au disque de l'ouverture ;
    - tempete (le moment de l'accueil) : le défilement fait monter le vent, le toit cède point par point, puis l'éclaircie ;
-   - eclaircie : le ciel du grand appel se dégage à l'arrivée. */
-import { demarrer, boucle, versObjet } from './socle/index.js?v=2';
+   - eclaircie : le ciel du grand appel se dégage à l'arrivée ;
+   - brossage (v3, page nettoyage) : la mousse quitte le toit au défilement, ou sous le doigt et la souris ;
+   - photos (v3) : photos facultatives des formulaires, en vignettes, 5 au plus (rien n'est envoyé). */
+import { demarrer, boucle, versObjet } from './socle/index.js?v=3';
 
 const gsap = window.gsap;
 const borne = (x) => Math.max(0, Math.min(1, x));
@@ -235,9 +237,10 @@ function etapes() {
     let v = c ? (c.tagName === 'SELECT' ? c.options[c.selectedIndex].text : c.type === 'radio' ? c.nextElementSibling.textContent : c.value.trim()) : '';
     dd.textContent = v || dd.dataset.vide || '';
   };
-  f.addEventListener('input', () => ['besoin', 'couverture', 'commune'].forEach(recap));
-  f.addEventListener('change', () => ['besoin', 'couverture', 'commune'].forEach(recap));
-  ['besoin', 'couverture', 'commune'].forEach(recap);
+  const champs = ['besoin', 'couverture', 'surface', 'commune'];
+  f.addEventListener('input', () => champs.forEach(recap));
+  f.addEventListener('change', () => champs.forEach(recap));
+  champs.forEach(recap);
   blocs.forEach((b, k) => { b.hidden = k !== 0; });
   nav.hidden = false; progres.hidden = false; prec.hidden = true;
 }
@@ -247,7 +250,7 @@ const normaliser = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase
   .replace(/[’'`-]/g, ' ').replace(/\bsaint(e?)\b/g, 'st$1').replace(/^(l|le|la|les)\s+/, '').replace(/\s+/g, ' ').trim();
 let communesPromesse = null;
 const chargerCommunes = () => {
-  communesPromesse = communesPromesse || fetch('/assets/data/communes.json?v=2').then((r) => r.json()).then((liste) => liste.map((r) => ({ nom: r[0], dep: r[1], cp: r[2], x: r[3], y: r[4], lat: r[5], lon: r[6], cle: normaliser(r[0]) })));
+  communesPromesse = communesPromesse || fetch('/assets/data/communes.json?v=3').then((r) => r.json()).then((liste) => liste.map((r) => ({ nom: r[0], dep: r[1], cp: r[2], x: r[3], y: r[4], lat: r[5], lon: r[6], cle: normaliser(r[0]) })));
   return communesPromesse;
 };
 const chercherCommunes = (liste, q) => {
@@ -265,7 +268,7 @@ const km = (a, b) => {
 };
 const lireAgences = () => [...document.querySelectorAll('[data-pin]')].map((el) => ({ id: el.dataset.pin, x: parseFloat(el.style.left), y: parseFloat(el.style.top), el }));
 let AGENCES = null;
-const agencesGeo = () => AGENCES || (AGENCES = fetch('/assets/data/agences.json?v=2').then((r) => r.json()));
+const agencesGeo = () => AGENCES || (AGENCES = fetch('/assets/data/agences.json?v=3').then((r) => r.json()));
 const plusProche = (agences, commune) => agences.map((a) => ({ a, d: km(commune, a) })).sort((p, q) => p.d - q.d)[0];
 
 /* Liste de suggestions accessible (combobox) : flèches, Entrée, Échap. */
@@ -377,6 +380,95 @@ function agenceContact() {
   setTimeout(maj, 0);
 }
 
+/* ===== v3 : photos des formulaires, brossage du toit. ===== */
+/* Rangée qui défile à l'horizontale sur téléphone (étapes du chantier) : atteignable au clavier seulement quand elle défile. */
+function rangees() {
+  const els = [...document.querySelectorAll('[data-rangee]')];
+  if (!els.length) return;
+  const maj = () => els.forEach((el) => {
+    const defile = el.scrollWidth > el.clientWidth + 1;
+    if (defile) { el.setAttribute('tabindex', '0'); el.setAttribute('role', 'region'); el.setAttribute('aria-label', el.dataset.rangee); }
+    else ['tabindex', 'role', 'aria-label'].forEach((a) => el.removeAttribute(a));
+  });
+  maj();
+  window.addEventListener('resize', maj, { passive: true });
+}
+
+function photos() {
+  document.querySelectorAll('[data-photos]').forEach((bloc) => {
+    const input = bloc.querySelector('.photos-input'), liste = bloc.querySelector('[data-photos-apercu]'), compte = bloc.querySelector('[data-photos-compte]');
+    const max = Number(bloc.dataset.max) || 5, recap = document.querySelector('[data-recap-champ="photos"]'), vide = recap ? recap.textContent : '';
+    let fichiers = [], urls = [];
+    const afficher = (trop) => {
+      urls.forEach((u) => URL.revokeObjectURL(u));
+      urls = fichiers.map((f) => URL.createObjectURL(f));
+      liste.replaceChildren(...fichiers.map((f, i) => {
+        const li = document.createElement('li'), im = document.createElement('img'), b = document.createElement('button');
+        im.src = urls[i]; im.alt = ''; im.width = 72; im.height = 72;
+        b.type = 'button'; b.className = 'photos-retirer'; b.setAttribute('aria-label', bloc.dataset.retirer.replace('{n}', i + 1)); b.textContent = '×';
+        b.addEventListener('click', () => { fichiers.splice(i, 1); afficher(false); input.focus(); });
+        li.append(im, b); return li;
+      }));
+      const n = fichiers.length, texte = n ? bloc.dataset.compte.replace('{n}', n) : '';
+      compte.textContent = [texte, trop ? bloc.dataset.trop : ''].filter(Boolean).join(' ');
+      if (recap) recap.textContent = texte || vide;
+      if (window.ScrollTrigger) window.ScrollTrigger.refresh();
+    };
+    input.addEventListener('change', () => {
+      const nouveaux = [...input.files].filter((f) => f.type.startsWith('image/')), place = Math.max(0, max - fichiers.length);
+      fichiers = fichiers.concat(nouveaux.slice(0, place));
+      input.value = '';
+      afficher(nouveaux.length > place);
+    });
+  });
+}
+
+/* Le toit à nettoyer : chaque tache a son ordre de passage (data-o, de gauche à droite). La progression vient du défilement
+   (du haut de la page jusqu'à la sortie du visuel) et d'un premier passage tout seul à l'arrivée ; le doigt ou la souris
+   nettoient aussi là où ils passent. Toit propre : un éclat traverse les tuiles. */
+function brossage() {
+  const fig = document.querySelector('[data-effet="brossage"]');
+  if (!fig) return;
+  const svg = fig.querySelector('.nt-toit'), taches = [...svg.querySelectorAll('.nt-tache')], brosse = svg.querySelector('.nt-brosse');
+  const N = taches.length, main = new Set(), calme = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const centres = taches.map((t) => { const b = t.getBBox(); return { x: b.x + b.width / 2, y: b.y + b.height / 2 }; });
+  let pDefil = 0, pAuto = 0, front = 0, pointeur = null;
+  const etat = () => {
+    const k = Math.max(pDefil, pAuto) * N * 1.12;
+    let propres = 0;
+    taches.forEach((t, i) => { const ok = i < k || main.has(i); t.classList.toggle('partie', ok); if (ok) propres++; });
+    front = Math.min(N - 1, Math.floor(k));
+    fig.style.setProperty('--propre', (propres / N).toFixed(3));
+    fig.classList.toggle('propre', propres === N);
+  };
+  if (window.ScrollTrigger) {
+    window.ScrollTrigger.create({
+      start: 0, end: () => Math.max(200, fig.getBoundingClientRect().bottom + window.scrollY - 90),
+      onUpdate: (st) => { pDefil = st.progress; etat(); }, onRefresh: (st) => { pDefil = st.progress; etat(); },
+    });
+  }
+  if (gsap && !calme) {
+    const o = { p: 0 };
+    gsap.to(o, { p: 0.3, duration: 1.8, ease: 'power1.inOut', delay: 2.2, onUpdate: () => { pAuto = o.p; etat(); } });
+  }
+  const versSvg = (e) => { const m = svg.getScreenCTM(); if (!m) return null; const pt = new DOMPoint(e.clientX, e.clientY).matrixTransform(m.inverse()); return { x: pt.x, y: pt.y }; };
+  svg.addEventListener('pointermove', (e) => {
+    pointeur = versSvg(e);
+    if (!pointeur) return;
+    centres.forEach((c, i) => { if (Math.hypot(c.x - pointeur.x, c.y - pointeur.y) < 48) main.add(i); });
+    etat();
+  });
+  svg.addEventListener('pointerleave', () => { pointeur = null; });
+  if (calme) { brosse.style.display = 'none'; return; }
+  let bx = 0, by = 0;
+  boucle(fig, (dt, t) => {
+    const cible = pointeur || (centres[front] ? { x: centres[front].x + 18, y: centres[front].y - 6 + Math.sin(t * 9) * 14 } : { x: 20, y: 60 });
+    bx += (cible.x - bx) * Math.min(1, dt * 10); by += (cible.y - by) * Math.min(1, dt * 10);
+    brosse.setAttribute('transform', `translate(${bx.toFixed(1)} ${by.toFixed(1)}) rotate(${(Math.sin(t * 9) * 8).toFixed(1)})`);
+  });
+  etat();
+}
+
 demarrer({
   preparer() {
     tempete();
@@ -387,6 +479,9 @@ demarrer({
     trouverAgence();
     choisirProjet();
     agenceContact();
+    photos();
+    brossage();
+    rangees();
   },
   /* Intro (≈ 2,3 s) : le toit du logo se trace, le soleil se lève, puis il glisse jusqu'au disque « 48 h »
      (objet d'ouverture de l'accueil) ou au centre de l'objet d'ouverture des autres pages, et la page s'ouvre en cercle. */

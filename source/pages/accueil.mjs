@@ -1,5 +1,6 @@
 /* Accueil AC Toiture, direction « Coup de vent ».
-   Ordre : ouverture → services → la tempête (moment) → pack entretien → prix repères → chantier en 5 temps → zone → questions → appel. */
+   Ordre (v3) : ouverture (six agences) → services → les agences sur la carte → la tempête (moment) → pack entretien
+   → chantier en 5 temps → questions → appel. Les prix repères sont passés sur la page Services. */
 import { html, brut } from '../../outils/gabarit.mjs';
 
 export const page = { cle: 'accueil', fichier: 'index', imagePartage: 'grok/accueil-ouverture-1280.webp' };
@@ -68,7 +69,7 @@ export default (c) => html`
     <p class="ouv-texte masque-ecran-bas" data-anime="gsap">${c.t('accueil.ouv.texte')}</p>
     <p class="ouv-actions" data-anime="gsap">
       ${c.lien('contact', { ancre: 'diagnostic', classe: 'bouton', texte: c.t('accueil.ouv.action'), attrs: 'data-action-principale data-survol="magnetique"' })}
-      <a class="bouton bouton--clair" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appeler')} ${c.site.contact.telephone}</a>
+      ${c.lien('nos-agences', { classe: 'bouton bouton--clair', texte: c.t('accueil.ouv.agences') })}
     </p>
   </div>
   <p class="ouv-soleil" data-iris-centre="disque" data-info-cle><span class="ouv-soleil-chiffre">${c.t('accueil.ouv.soleilChiffre')}</span><span class="ouv-soleil-texte">${c.t('accueil.ouv.soleilTexte')}</span></p>
@@ -83,11 +84,30 @@ export default (c) => html`
     <ul class="cartes-services" data-anime="cascade">
       ${c.donnees.services.map((sv) => html`<li class="carte-service" data-survol="incline" data-survol-force="4">
         <a href="${c.url('services', sv.id)}" data-libelle="${c.libelle('services')}">
-          ${c.media({ nom: sv.image, alt: '', classe: 'carte-service-media', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })}
+          ${c.media({ nom: sv.image, alt: '', classe: 'carte-service-media', sizes: '(max-width: 760px) 78vw, (max-width: 900px) 45vw, 160px', ratio: '1 / 1' })}
           <span class="carte-service-texte"><span class="carte-service-nom">${sv.nom}</span><span class="carte-service-court">${sv.court}</span></span>
         </a>
       </li>`)}
     </ul>
+  </div>
+</section>
+
+<section class="zone" id="zone">
+  <div class="conteneur zone-grille">
+    <div class="zone-texte">
+      <h2 data-anime="lignes">${c.t('accueil.zone.titre')}</h2>
+      <p data-anime>${c.t('accueil.zone.texte')}</p>
+      <ul class="zone-liste">
+        ${c.donnees.agences.map((a, i) => html`<li><span class="zone-num${a.principale ? ' zone-num--siege' : ''}" aria-hidden="true">${i + 1}</span><strong>${c.lien(a.page, { texte: `${a.ville} (${a.dep})` })}</strong><span>${a.principale ? c.t('agences.principale') : c.t('agences.agence')} · <a href="tel:${a.telLien}">${a.tel}</a></span></li>`)}
+      </ul>
+      <p>${c.lien('nos-agences', { classe: 'bouton', texte: c.t('accueil.zone.action') })}</p>
+    </div>
+    <div class="zone-carte" aria-hidden="true" data-visuel>
+      <img src="/assets/images/carte-idf.svg" alt="" width="1000" height="805" loading="lazy">
+      <ul class="zone-points" data-anime="cascade">
+        ${c.donnees.agences.map((a, i) => html`<li class="zone-point${a.principale ? ' zone-point--siege' : ''}" style="--x:${a.x}%;--y:${a.y}%" data-repere>${i + 1}</li>`)}
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -117,7 +137,7 @@ export default (c) => html`
       <div class="tempete-details">
         ${[1, 2, 3, 4, 5].map((n) => html`<div class="tempete-detail" data-etape="${n - 1}">
           <p><strong class="detail-vent">${c.t(`accueil.tempete.e${n}.vent`)}&nbsp;:</strong> ${c.t(`accueil.tempete.e${n}.texte`)}</p>
-          ${n === 5 ? html`<p class="etape-actions"><a class="bouton" href="tel:${c.site.contact.telephoneLien}">${c.t('accueil.tempete.appel')} ${c.site.contact.telephone}</a></p>` : ''}
+          ${n === 5 ? html`<p class="etape-actions"><a class="bouton" href="tel:${c.site.contact.telephoneLien}">${c.t('accueil.tempete.appel')} ${c.site.contact.telephone}</a>${c.lien('contact', { ancre: 'diagnostic', params: 'besoin=entretien', classe: 'bouton bouton--contour', texte: c.t('accueil.tempete.verifier') })}</p>` : ''}
         </div>`)}
       </div>
       <p class="tempete-note">${c.t('accueil.tempete.note')}</p>
@@ -141,19 +161,6 @@ export default (c) => html`
   </div>
 </section>
 
-<section class="prix" id="prix">
-  <div class="conteneur">
-    <div class="tete-section tete-section--ligne">
-      <h2 data-anime="lignes">${c.t('accueil.prix.titre')}</h2>
-      <p data-anime>${c.t('accueil.prix.texte')}</p>
-    </div>
-    <dl class="prix-grille" data-anime="cascade">
-      ${[1, 2, 3, 4].map((n) => html`<div class="prix-item"><dt>${c.t(`accueil.prix.p${n}.libelle`)}</dt><dd><span class="prix-montant" data-prix>${c.t(`accueil.prix.p${n}.montant`)}</span><span class="prix-detail">${c.t(`accueil.prix.p${n}.detail`)}</span></dd></div>`)}
-    </dl>
-    <p class="prix-note">${c.t('accueil.prix.note')}</p>
-  </div>
-</section>
-
 <section class="methode" id="methode">
   <div class="conteneur">
     <div class="tete-section">
@@ -163,33 +170,17 @@ export default (c) => html`
     <div class="methode-faitage" aria-hidden="true" data-visuel>
       <svg viewBox="0 0 1200 120" preserveAspectRatio="none" data-fx="trace"><path d="M0 110 L240 40 L480 90 L720 30 L960 80 L1200 20" pathLength="1"/></svg>
     </div>
+    <div class="methode-rangee" data-rangee="${c.s('accueil.methode.titre')}">
     <ol class="methode-etapes" data-anime="cascade">
-      ${[1, 2, 3, 4, 5].map((n) => html`<li><span class="methode-num" aria-hidden="true">${n}</span><h3>${c.t(`accueil.methode.m${n}.titre`)}</h3><p>${c.t(`accueil.methode.m${n}.texte`)}</p></li>`)}
-    </ol>
+        ${[1, 2, 3, 4, 5].map((n) => html`<li><span class="methode-num" aria-hidden="true">${n}</span><h3>${c.t(`accueil.methode.m${n}.titre`)}</h3><p>${c.t(`accueil.methode.m${n}.texte`)}</p></li>`)}
+      </ol>
+    </div>
     <ul class="engagements" data-anime="cascade">
       ${[1, 2, 3, 4].map((n) => html`<li>${c.t(`accueil.methode.g${n}`)}</li>`)}
     </ul>
   </div>
 </section>
 
-<section class="zone" id="zone">
-  <div class="conteneur zone-grille">
-    <div class="zone-texte">
-      <h2 data-anime="lignes">${c.t('accueil.zone.titre')}</h2>
-      <p data-anime>${c.t('accueil.zone.texte')}</p>
-      <ul class="zone-liste">
-        ${c.donnees.agences.map((a, i) => html`<li><span class="zone-num${a.principale ? ' zone-num--siege' : ''}" aria-hidden="true">${i + 1}</span><strong>${c.lien(a.page, { texte: `${a.ville} (${a.dep})` })}</strong><span>${a.principale ? c.t('agences.principale') : c.t('agences.agence')} · <a href="tel:${a.telLien}">${a.tel}</a></span></li>`)}
-      </ul>
-      <p>${c.lien('nos-agences', { classe: 'bouton', texte: c.t('accueil.zone.action') })}</p>
-    </div>
-    <div class="zone-carte" aria-hidden="true" data-visuel>
-      <img src="/assets/images/carte-idf.svg" alt="" width="1000" height="805" loading="lazy">
-      <ul class="zone-points" data-anime="cascade">
-        ${c.donnees.agences.map((a, i) => html`<li class="zone-point${a.principale ? ' zone-point--siege' : ''}" style="--x:${a.x}%;--y:${a.y}%" data-repere>${i + 1}</li>`)}
-      </ul>
-    </div>
-  </div>
-</section>
 
 <section class="questions" id="questions">
   <div class="conteneur questions-grille">

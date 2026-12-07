@@ -2,6 +2,28 @@
    Les conventions data-* sont celles que lisent le socle JavaScript et l'audit (voir le README). */
 import { html, brut } from '../../outils/gabarit.mjs';
 
+/* Ligne à appeler sur la page : celle de l'agence sur ses pages (page.agence), sinon l'agence principale.
+   Le client veut compter les appels par agence : chaque page d'agence n'affiche que sa propre ligne. */
+export const agenceDe = (c) => (c.page.agence ? (c.donnees.agences || []).find((a) => a.id === c.page.agence) : null);
+const ligne = (c) => { const a = agenceDe(c); return a ? { tel: a.tel, telLien: a.telLien } : { tel: c.site.contact.telephone, telLien: c.site.contact.telephoneLien }; };
+
+/* Bouton d'action de l'en-tête et de la barre du téléphone : sur une page d'agence, le devis de cette agence (même page). */
+function action(c) {
+  const a = c.site.actionEntete;
+  if (agenceDe(c) && c.page.devis !== false) return html`<a class="bouton" href="#devis">${c.t('commun.actionAgence')}</a>`;
+  return a ? html`<a class="bouton" href="${c.url(a.page, a.ancre || '')}" data-libelle="${c.libelle(a.page)}">${c.t('commun.actionEntete')}</a>` : '';
+}
+
+/* Données structurées propres à une agence (son adresse, sa ligne, ses communes), en plus de celles de l'entreprise. */
+function structureAgence(c) {
+  const a = agenceDe(c), s = c.donnees.structure;
+  if (!a || !s) return '';
+  const d = (s.department || []).find((x) => x.url.endsWith('/' + a.page));
+  if (!d) return '';
+  const o = { '@context': 'https://schema.org', ...d, areaServed: a.communes.map(([n]) => ({ '@type': 'City', name: n })), parentOrganization: { '@type': 'RoofingContractor', name: s.name, url: s.url } };
+  return JSON.stringify(o).replace(/</g, '\\u003c');
+}
+
 const navigation = (c) => c.site.navigation.filter((cle) => c.pages[cle] && (c.pages[cle].langues || c.langues).includes(c.l));
 
 function tete(c) {
@@ -44,6 +66,7 @@ ${(c.site.polices || []).map((f) => html`<link rel="preload" href="${f}" as="fon
 <meta property="og:image:alt" content="${c.s(`pages.${p.partage === false ? 'accueil' : cle}.partageAlt`)}">
 <meta name="twitter:card" content="summary_large_image">
 ${structure ? html`<script type="application/ld+json">${brut(structure)}</script>` : ''}
+${structureAgence(c) ? html`<script type="application/ld+json">${brut(structureAgence(c))}</script>` : ''}
 </head>`;
 }
 
@@ -59,7 +82,7 @@ function entete(c) {
     </nav>
     <div class="entete-actions">
       ${autreLangue.map((a) => html`<a class="entete-langue" href="${a.url}" hreflang="${a.l}" lang="${a.l}" data-langue="${a.l}" aria-label="${c.s('commun.langueAutre')}">${a.l}</a>`)}
-      ${c.site.actionEntete ? html`<a class="bouton" href="${c.url(c.site.actionEntete.page, c.site.actionEntete.ancre || '')}" data-libelle="${c.libelle(c.site.actionEntete.page)}">${c.t('commun.actionEntete')}</a>` : ''}
+      ${action(c)}
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="${c.s('commun.menu')}" data-libelle-fermer="${c.s('commun.fermer')}"><span data-libelle-bouton>${c.t('commun.menu')}</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>${c.t('commun.menu')}</a>
     </div>
@@ -84,7 +107,7 @@ function entete(c) {
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="${c.s('commun.menu')}">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">${c.t('commun.fermer')}</a></p>
   <ul>${navigation(c).map((k, i) => html`<li style="--i:${i}">${c.lien(k, { classe: 'menu-lien' })}</li>`)}</ul>
-  <p><a class="bouton" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appeler')} ${c.site.contact.telephone}</a></p>
+  <p><a class="bouton" href="tel:${ligne(c).telLien}">${c.t('commun.appeler')} ${ligne(c).tel}</a></p>
   ${autreLangue.map((a) => html`<p><a class="entete-langue" href="${a.url}" hreflang="${a.l}" lang="${a.l}" data-langue="${a.l}">${c.s('commun.langueAutre')}</a></p>`)}
 </div>`;
 }
@@ -97,7 +120,9 @@ function pied(c) {
       <img src="/assets/images/logo-entete-clair.png" alt="${c.site.nom}" width="300" height="207" loading="lazy">
       <p>${c.t('commun.piedSignature')}</p>
       <p>${c.t('commun.piedUrgence')}. ${c.t('commun.piedDevis')}.</p>
-      <p>${c.site.contact.adresse}<br><a href="tel:${c.site.contact.telephoneLien}">${c.site.contact.telephone}</a><br><a href="mailto:${c.site.contact.email}">${c.site.contact.email}</a></p>
+      ${agenceDe(c)
+        ? html`<p><strong>${c.t('commun.piedAgence', { deVille: agenceDe(c).deVille })}</strong><br>${agenceDe(c).adresse}, ${agenceDe(c).cp} ${agenceDe(c).ville}<br><a href="tel:${agenceDe(c).telLien}">${agenceDe(c).tel}</a><br><a href="mailto:${c.site.contact.email}">${c.site.contact.email}</a></p>`
+        : html`<p><strong>${c.t('commun.piedSiege')}</strong><br>${c.site.contact.adresse}<br><a href="tel:${c.site.contact.telephoneLien}">${c.site.contact.telephone}</a><br><a href="mailto:${c.site.contact.email}">${c.site.contact.email}</a></p>`}
     </div>
     <nav aria-label="${c.s('commun.sommaire')}">
       <p class="pied-titre">${c.t('commun.sommaire')}</p>
@@ -121,10 +146,9 @@ function pied(c) {
 }
 
 function barre(c) {
-  const a = c.site.actionEntete;
   return html`<div data-barre-fixe>
-  <a class="bouton bouton--contour" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appeler')}</a>
-  ${a ? html`<a class="bouton" href="${c.url(a.page, a.ancre || '')}" data-libelle="${c.libelle(a.page)}">${c.t('commun.actionEntete')}</a>` : ''}
+  <a class="bouton bouton--contour" href="tel:${ligne(c).telLien}">${c.t('commun.appeler')}</a>
+  ${action(c)}
 </div>`;
 }
 

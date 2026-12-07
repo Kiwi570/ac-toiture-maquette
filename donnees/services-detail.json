@@ -1,6 +1,6 @@
 {
  "renovation": {
-  "titre": "Rénovation de toiture",
+  "titre": "Réfection de toiture",
   "texte": "La réfection complète suit toujours le même ordre, du diagnostic à la remise des garanties. Pour une maison de 150 m², comptez 2 à 4 semaines de chantier.",
   "etapes": [
    {
@@ -118,7 +118,7 @@
   "note": "Repères indicatifs ; la pente minimale et le matériau autorisé se vérifient au diagnostic."
  },
  "demoussage": {
-  "titre": "Démoussage",
+  "titre": "Nettoyage et démoussage",
   "texte": "La mousse retient l'eau de pluie et garde les tuiles humides : elles se fissurent, deviennent poreuses, et le toit perd son étanchéité.",
   "passes": [
    [

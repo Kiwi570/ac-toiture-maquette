@@ -1,5 +1,7 @@
-/* Contact : le formulaire de diagnostic dès l'ouverture (trois étapes, récapitulatif), coordonnées, délais, points de rendez-vous. */
+/* Contact : le formulaire de diagnostic dès l'ouverture (trois étapes, récapitulatif), coordonnées, délais, points de rendez-vous.
+   v3 : les deux chantiers du client en tête des besoins, surface en tranches et photos facultatives. */
 import { html } from '../../outils/gabarit.mjs';
+import { champPhotos } from '../gabarits/agence.mjs';
 
 export const page = { cle: 'contact', fichier: 'contact', imagePartage: 'grok/contact-maison-1024.webp' };
 
@@ -19,19 +21,24 @@ export default (c) => {
           <legend>${t('e1')}</legend>
           <p class="champ-titre" id="besoin-titre">${t('besoin')}</p>
           <div class="choix" role="radiogroup" aria-labelledby="besoin-titre">
-            ${['urgence', 'reparation', 'entretien', 'renovation', 'zinguerie', 'etancheite', 'isolation', 'question'].map((b, i) => html`<label class="choix-puce"><input type="radio" name="besoin" value="${b}"${i === 1 ? ' checked' : ''}><span>${c.t(`contact.besoins.${b}`)}</span></label>`)}
+            ${['renovation', 'entretien', 'reparation', 'urgence', 'zinguerie', 'etancheite', 'isolation', 'question'].map((b, i) => html`<label class="choix-puce"><input type="radio" name="besoin" value="${b}"${i === 0 ? ' checked' : ''}><span>${c.t(`contact.besoins.${b}`)}</span></label>`)}
           </div>
         </fieldset>
         <fieldset class="etape" data-etape="2">
           <legend>${t('e2')}</legend>
-          <div class="champ"><label for="f-couverture">${t('couverture')}</label>
-            <select id="f-couverture" name="couverture">${['tuile', 'beton', 'ardoise', 'plat', 'inconnu'].map((k) => html`<option value="${k}">${c.t(`contact.couvertures.${k}`)}</option>`)}</select></div>
+          <div class="champs-duo">
+            <div class="champ"><label for="f-couverture">${t('couverture')}</label>
+              <select id="f-couverture" name="couverture">${['tuile', 'beton', 'ardoise', 'plat', 'inconnu'].map((k) => html`<option value="${k}">${c.t(`contact.couvertures.${k}`)}</option>`)}</select></div>
+            <div class="champ"><label for="f-surface">${t('surface')}</label>
+              <select id="f-surface" name="surface">${['inconnue', 'petite', 'moyenne', 'grande'].map((k) => html`<option value="${k}">${c.t(`agence.surfaces.${k}`)}</option>`)}</select></div>
+          </div>
           <div class="champs-duo">
             <div class="champ"><label for="f-commune">${t('commune')}</label><input id="f-commune" name="commune" autocomplete="address-level2" required data-commune-agence></div>
             <div class="champ"><label for="f-agence">${t('agence')}</label><select id="f-agence" name="agence"><option value="auto">${t('agenceAuto')}</option>${c.donnees.agences.map((a) => html`<option value="${a.id}">${a.ville}</option>`)}</select></div>
           </div>
           <p class="agence-vers" data-agence-vers data-modele="${c.s('contact.agenceVers', { deVille: '{deVille}' })}" aria-live="polite" hidden></p>
           <div class="champ"><label for="f-message">${t('message')}</label><textarea id="f-message" name="message" rows="3"></textarea></div>
+          ${champPhotos(c, 'f-photos')}
         </fieldset>
         <fieldset class="etape" data-etape="3">
           <legend>${t('e3')}</legend>
@@ -58,8 +65,10 @@ export default (c) => {
       <div class="ct-recap" data-recap>
         <p class="ct-recap-titre">${t('recap')}</p>
         <dl>
-          <div><dt>${t('e1')}</dt><dd data-recap-champ="besoin">${c.t('contact.besoins.reparation')}</dd></div>
+          <div><dt>${t('e1')}</dt><dd data-recap-champ="besoin">${c.t('contact.besoins.renovation')}</dd></div>
           <div><dt>${t('couverture')}</dt><dd data-recap-champ="couverture">${c.t('contact.couvertures.tuile')}</dd></div>
+          <div><dt>${t('surface')}</dt><dd data-recap-champ="surface">${c.t('agence.surfaces.inconnue')}</dd></div>
+          <div><dt>${c.t('contact.recapPhotos')}</dt><dd data-recap-champ="photos">${t('photosAucune')}</dd></div>
           <div><dt>${t('commune')}</dt><dd data-recap-champ="commune" data-vide="${c.s('contact.recapVide')}">${t('recapVide')}</dd></div>
           <div><dt>${t('agence')}</dt><dd data-recap-champ="agence">${t('agenceAuto')}</dd></div>
         </dl>

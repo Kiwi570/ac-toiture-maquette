@@ -1,0 +1,16 @@
+{
+ "id": "20261207-164400-standard-cible-partiel",
+ "date": "2026-12-07T16:47:08.941Z",
+ "niveau": "standard",
+ "pages": "/,/agence-clamart,/agence-les-clayes,/agence-montevrain,/agence-paray,/agence-saint-maur,/agence-versailles,/nettoyage-toiture-clamart",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "3",
+ "echecs": 1,
+ "aRegarder": 33,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

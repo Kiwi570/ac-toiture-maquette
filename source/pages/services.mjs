@@ -1,5 +1,5 @@
 /* Services : ouverture « titre puis bandeau » (sommaire des six métiers, photo en bande qui se déroule),
-   puis une composition différente par service. */
+   puis une composition différente par service, et les prix repères (venus de l'accueil en v3). */
 import { html } from '../../outils/gabarit.mjs';
 
 export const page = { cle: 'services', fichier: 'services', imagePartage: 'grok/services-ouverture-1280.webp' };
@@ -20,7 +20,7 @@ export default (c) => {
   </div>
   ${c.media({ nom: 'grok/services-ouverture', alt: c.s('services.alt'), priorite: true, classe: 'svc-ouv-bande', cadrage: '50% 62%', cadrageMobile: '62% 60%', sizes: '100vw', attrs: 'data-fx="parallaxe" data-fx-force="10" data-iris-centre' })}
   <nav class="svc-sommaire conteneur" aria-label="${c.s('services.sommaire')}">
-    <ul data-anime="cascade">${c.donnees.services.map((sv) => html`<li><a href="#${sv.id}">${sv.nom}</a></li>`)}</ul>
+    <ul data-anime="cascade">${c.donnees.services.map((sv) => html`<li><a href="#${sv.id}">${sv.nom}</a></li>`)}<li><a href="#prix">${c.t('services.prixLien')}</a></li></ul>
   </nav>
 </section>
 
@@ -131,6 +131,19 @@ export default (c) => {
         <p class="petite-note">${z.gouttNote}</p>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="prix" id="prix">
+  <div class="conteneur">
+    <div class="tete-section tete-section--ligne">
+      <h2 data-anime="lignes">${c.t('services.prix.titre')}</h2>
+      <p data-anime>${c.t('services.prix.texte')}</p>
+    </div>
+    <dl class="prix-grille" data-anime="cascade">
+      ${[1, 2, 3, 4].map((n) => html`<div class="prix-item"><dt>${c.t(`services.prix.p${n}.libelle`)}</dt><dd><span class="prix-montant" data-prix>${c.t(`services.prix.p${n}.montant`)}</span><span class="prix-detail">${c.t(`services.prix.p${n}.detail`)}</span></dd></div>`)}
+    </dl>
+    <p class="prix-note">${c.t('services.prix.note')}</p>
   </div>
 </section>
 

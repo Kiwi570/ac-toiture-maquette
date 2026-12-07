@@ -6,13 +6,15 @@
   "/entretien-urgence",
   "/contact",
   "/nos-agences",
-  "/agence-versailles"
+  "/agence-versailles",
+  "/nettoyage-toiture-clamart"
  ],
  "effets": [
   "tempete",
   "eclaircie",
   "averse",
   "trouver",
-  "zoom-carte"
+  "zoom-carte",
+  "brossage"
  ]
 }

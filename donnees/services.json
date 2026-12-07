@@ -1,14 +1,14 @@
 [
  {
   "id": "renovation",
-  "nom": "Rénovation de toiture",
+  "nom": "Réfection de toiture",
   "court": "Dépose, écran sous-toiture, lattage, couverture neuve et zinguerie : la réfection complète, étape par étape.",
   "image": "grok/service-renovation"
  },
  {
   "id": "demoussage",
-  "nom": "Démoussage",
-  "court": "Brossage, anti-mousse et hydrofuge, sans haute pression qui fragilise les tuiles.",
+  "nom": "Nettoyage et démoussage",
+  "court": "Brossage, anti-mousse et hydrofuge, sans la haute pression qui fragilise les tuiles.",
   "image": "grok/service-demoussage"
  },
  {

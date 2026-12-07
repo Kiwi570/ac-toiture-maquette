@@ -1,15 +1,15 @@
 {
- "id": "20261204-165731-complet-cible-partiel",
- "date": "2026-12-04T17:02:19.426Z",
- "niveau": "complet",
- "pages": "/,/agence-paray,/nos-agences,/agence-saint-maur,/agence-les-clayes",
+ "id": "20261207-165122-standard-cible-partiel",
+ "date": "2026-12-07T16:51:49.884Z",
+ "niveau": "standard",
+ "pages": "/",
  "etapes": [
   "fichiers",
   "mesures"
  ],
- "version": "2",
+ "version": "3",
  "echecs": 0,
- "aRegarder": 21,
+ "aRegarder": 11,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"

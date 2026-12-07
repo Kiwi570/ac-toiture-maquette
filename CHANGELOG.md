@@ -1,5 +1,35 @@
 # Journal des versions
 
+## v3 (7 décembre 2026)
+
+Les retours sur la v2, avant l'envoi au client.
+
+- **Accueil centré sur les six agences** :
+  - l'ouverture affiche « 6 agences en Île-de-France » dans le disque du soleil, avec un bouton « Trouver mon agence » à côté du diagnostic ;
+  - le titre de l'onglet, la description et le pied de page ne parlent plus seulement des Clayes-sous-Bois ;
+  - la carte des agences remonte juste après les services. Elle arrivait au 11e écran, elle est maintenant au 3e.
+- **Accueil plus court** : 10,6 écrans sur ordinateur au lieu de 14, et 12,5 sur téléphone au lieu de 16.
+  - Les six services passent en cartes horizontales (moins d'un écran au lieu de deux).
+  - La tempête est plus courte (3,6 écrans au lieu de 4,6), avec les mêmes étapes.
+  - Les étapes du chantier deviennent une rangée à faire glisser sur téléphone.
+  - Les prix repères passent sur la page Services, avec un lien dans son sommaire.
+- **Les deux chantiers du client, nommés partout pareil** : « Réfection de toiture » et « Nettoyage et démoussage » remplacent « Rénovation » et « Entretien et démoussage ». Ils sont repris dans les services, le menu (« Nettoyage et urgence »), le pied de page, la page Services et les formulaires. Les mots « rénovation » et « démoussage » restent dans les textes, parce que c'est ce que les gens cherchent.
+- **Une ligne par agence** : sur une page d'agence, le bouton d'appel du menu et celui de la barre du téléphone appellent l'agence affichée, et non plus le standard. Le pied de page montre son adresse et sa ligne. Le bouton de l'en-tête mène à son propre formulaire de devis. Chaque page d'agence a aussi ses données pour Google : adresse, ligne et communes.
+- **Un seul délai d'urgence** : « 24 à 48 h » partout, y compris dans la tempête. « Devis sous 48 h » ne change pas, c'est une autre promesse.
+- **La tempête mène aussi à la prévention** : à l'éclaircie, un second bouton « Faire vérifier mon toit avant la prochaine » ouvre le diagnostic, avec le nettoyage déjà choisi.
+- **Chantiers et avis de l'agence** : deux blocs marqués « Emplacement réservé » sur chaque page d'agence. Le premier prévoit trois chantiers avec photos avant et après, le second la note et les avis Google. Ils disent ce qu'il faut fournir, et rien n'est inventé.
+- **Nouvelle page « Nettoyage de toiture à Clamart »**, modèle des pages offre × ville :
+  - en ouverture, un toit couvert de mousse se nettoie au défilement, ou au doigt et à la souris ;
+  - ensuite, les quatre passes du nettoyage et le pack entretien 2026 ;
+  - puis les chantiers et avis de l'agence, le devis envoyé à l'agence de Clamart et les communes autour.
+  La page est reliée depuis la page de l'agence de Clamart.
+- **Formulaires** :
+  - le contact demande la surface du toit, en tranches avec « Je ne sais pas » ;
+  - le contact et les devis d'agence acceptent jusqu'à 5 photos facultatives, montrées en vignettes (rien n'est envoyé) ;
+  - le récapitulatif reprend la surface et le nombre de photos ;
+  - les deux chantiers du client passent en tête des besoins.
+- **SIRET vérifié** dans l'annuaire des entreprises, et gardé dans le pied de page.
+
 ## v2 (4 décembre 2026)
 
 Les six agences, demandées par le client (une page par établissement).

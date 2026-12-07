@@ -69,8 +69,6 @@ export function preuves(c, a, { titre }) {
         <h3>${t('avisTitre')}</h3>
         <div class="emplacement emplacement--note" data-visuel data-anime>
           <span class="emplacement-etiquette">${t('emplacement')}</span>
-          <span class="note-valeur" aria-hidden="true">–,–<span>/5</span></span>
-          <span class="note-etoiles" aria-hidden="true">☆☆☆☆☆</span>
           <span class="note-libelle">${t('avisNote')}</span>
         </div>
         <ul class="preuves-avis" data-anime="cascade">

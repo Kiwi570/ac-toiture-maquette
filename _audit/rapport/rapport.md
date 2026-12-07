@@ -1,25 +1,24 @@
 # Rapport d’audit
 
-Projet : `ac-toiture-maquette` · 07/12/2026 17:51:49 · 0 min · 1 page(s) · audit standard ciblé sur / (étapes : fichiers, mesures)
+Projet : `ac-toiture-maquette` · 07/12/2026 19:14:19 · 2 min · 2 page(s) · audit complet ciblé sur /,/nettoyage-toiture-clamart (étapes : fichiers, mesures)
 
 ## Résumé
 
 - Statut : **tout a tourné, aucun échec**
-- Passe : `20261207-165122-standard-cible-partiel` · version ?v=3
+- Passe : `20261207-181207-complet-cible-partiel` · version ?v=4
 - Échecs : **0**
-- À regarder : **11**
+- À regarder : **15**
 - Non lancé : **0**
-- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), mesures (11), balayage (1)
+- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), mesures (78), balayage (2)
 
-## Passes de cette version (?v=3)
+## Passes de cette version (?v=4)
 
 Chaque passe garde son rapport dans `_audit/passes/` : une relance ciblée ne fait pas disparaître la preuve d’une passe plus large.
 
 | Passe | Niveau | Pages | Étapes | Échecs | À regarder | Non lancé | Statut |
 |---|---|---|---|---:|---:|---:|---|
-| 20261207-161144-standard | standard | toutes | toutes | 50 | 100 | 1 | échecs |
-| 20261207-164400-standard-cible-partiel | standard | /,/agence-clamart,/agence-les-clayes,/agence-montevrain,/agence-paray,/agence-saint-maur,/agence-versailles,/nettoyage-toiture-clamart | fichiers, mesures | 1 | 33 | 0 | échecs |
-| **20261207-165122-standard-cible-partiel** (celle-ci) | standard | / | fichiers, mesures | 0 | 11 | 0 | complet |
+| 20261207-171407-complet | complet | toutes | toutes | 3 | 51 | 1 | échecs |
+| **20261207-181207-complet-cible-partiel** (celle-ci) | complet | /,/nettoyage-toiture-clamart | fichiers, mesures | 0 | 15 | 0 | complet |
 
 ## Échecs
 
@@ -40,12 +39,16 @@ Aucun.
 
 ### journal du projet (1)
 
-- **journal du projet** — aucune entrée pour la version 3 de donnees/site.json
+- **journal du projet** — aucune entrée pour la version 4 de donnees/site.json
 
-### section sans visuel (2)
+### section sans visuel (6)
 
-- **section sans visuel** — `/` — section#methode « Comment se passe un chantier Le même interlocuteur » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 768×1024 normal, 320×568 normal, 844×390 normal, 390×844 sansJs, 390×844 sansWebgl, +1)_
-- **section sans visuel** — `/` — section#questions « Les questions qu'on nous pose Le diagnostic est-il » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 768×1024 normal, 320×568 normal, 844×390 normal, 390×844 sansJs, 1366×768 normal, +5)_
+- **section sans visuel** — `/` — section#methode « Comment se passe un chantier Le même interlocuteur » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 375×667 normal, 320×568 normal, 844×390 normal, 768×1024 normal, 320×568 sansJs, +9)_
+- **section sans visuel** — `/` — section#questions « Les questions qu'on nous pose Le diagnostic est-il » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 375×667 normal, 320×568 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **section sans visuel** — `/nettoyage-toiture-clamart` — section#pourquoi « 30 % de durée de vie en moins pour un toit jamais  » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 375×667 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **section sans visuel** — `/nettoyage-toiture-clamart` — section#devis « Devis de nettoyage à l'agence de Clamart Deux minu » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 375×667 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **section sans visuel** — `/nettoyage-toiture-clamart` — section#communes « Nettoyage de toiture autour de Clamart L'agence de » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 375×667 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
+- **section sans visuel** — `/nettoyage-toiture-clamart` — section#fin « L'agence de Clamart, pour tout le toit Réfection,  » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 375×667 normal, 390×844 normal, 844×390 normal, 768×1024 normal, 1024×768 normal, +33)_
 
 ## Non lancé
 
@@ -54,8 +57,7 @@ Tout a été lancé.
 
 ## Repères
 
-- Numéro de version des fichiers : ?v=3
-- Audit standard : étapes lourdes sur /.
+- Numéro de version des fichiers : ?v=4
 - Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.
 
 ## Fichiers

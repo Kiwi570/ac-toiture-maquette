@@ -1,5 +1,19 @@
 # Journal des versions
 
+## v4 (7 décembre 2026)
+
+Relecture de la maquette avec la skill v11.2.3.
+
+- **Le premier écran de l'accueil bouge tout seul après l'intro** : le halo du disque « 6 agences » respire, et des voiles de nuages glissent sur le ciel de la photo. La boucle s'arrête hors de l'écran. En v3, rien ne bougeait.
+- **Page « Nettoyage de toiture à Clamart » recomposée** :
+  - le toit à nettoyer couvre maintenant tout l'écran, et la carte du titre et de la ligne directe est posée dessus. L'ouverture ne reprend plus la composition des pages d'agence ;
+  - une légende montre les quatre passes du site actuel (brossage, basse pression, anti-mousse, hydrofuge). Elles s'allument l'une après l'autre au défilement, avec le texte de la passe en cours ;
+  - la mousse part bande par bande, ou sous le doigt et la souris. Le rinçage puis l'anti-mousse éclaircissent les tuiles, et l'hydrofuge les fait briller ;
+  - à l'arrivée en haut de page, la brosse fait un premier passage toute seule. Elle s'arrête au premier geste ;
+  - l'ancienne section des quatre passes devient « Pourquoi nettoyer son toit » (30 %, fréquence, quand préférer une réfection), pour ne pas répéter la légende.
+- **Animations pour tous** : les réglages « animations réduites » ajoutés en v3 sont retirés, comme le demande la skill.
+- **Blocs d'avis** : le reflet qui tournait en boucle est retiré, ainsi que la fausse note « –,–/5 » et les étoiles vides. L'emplacement réservé reste.
+
 ## v3 (7 décembre 2026)
 
 Les retours sur la v2, avant l'envoi au client.

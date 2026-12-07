@@ -63,6 +63,7 @@ function maison() {
 export default (c) => html`
 <section class="ouv ecran" id="debut">
   ${c.media({ nom: 'grok/accueil-ouverture', alt: c.s('accueil.ouv.alt'), cadrage: '62% 55%', cadrageMobile: '50% 60%', priorite: true, classe: 'ouv-media', sizes: '100vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
+  <div class="ouv-ciel" aria-hidden="true" data-effet="ciel" data-audit-ignorer><span class="ouv-nuage"></span><span class="ouv-nuage"></span><span class="ouv-nuage"></span></div>
   <div class="ouv-contenu conteneur">
     <p class="surtitre" data-anime="gsap">${c.t('accueil.ouv.surtitre')}</p>
     <h1 class="ouv-titre" data-anime="gsap"><span class="ouv-ligne">${c.t('accueil.ouv.titre1')}</span> <span class="ouv-ligne">${c.t('accueil.ouv.titre2')}</span></h1>
@@ -72,7 +73,7 @@ export default (c) => html`
       ${c.lien('nos-agences', { classe: 'bouton bouton--clair', texte: c.t('accueil.ouv.agences') })}
     </p>
   </div>
-  <p class="ouv-soleil" data-iris-centre="disque" data-info-cle><span class="ouv-soleil-chiffre">${c.t('accueil.ouv.soleilChiffre')}</span><span class="ouv-soleil-texte">${c.t('accueil.ouv.soleilTexte')}</span></p>
+  <p class="ouv-soleil" data-iris-centre="disque" data-info-cle><span class="ouv-halo" aria-hidden="true"></span><span class="ouv-soleil-chiffre">${c.t('accueil.ouv.soleilChiffre')}</span><span class="ouv-soleil-texte">${c.t('accueil.ouv.soleilTexte')}</span></p>
 </section>
 
 <section class="services-accueil" id="services">

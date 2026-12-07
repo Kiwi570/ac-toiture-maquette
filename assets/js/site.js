@@ -4,7 +4,7 @@
    - eclaircie : le ciel du grand appel se dégage à l'arrivée ;
    - brossage (v3, page nettoyage) : la mousse quitte le toit au défilement, ou sous le doigt et la souris ;
    - photos (v3) : photos facultatives des formulaires, en vignettes, 5 au plus (rien n'est envoyé). */
-import { demarrer, boucle, versObjet } from './socle/index.js?v=3';
+import { demarrer, boucle, versObjet } from './socle/index.js?v=4';
 
 const gsap = window.gsap;
 const borne = (x) => Math.max(0, Math.min(1, x));
@@ -380,6 +380,26 @@ function agenceContact() {
   setTimeout(maj, 0);
 }
 
+/* Premier écran de l'accueil : après l'intro, le halo du soleil respire et des voiles de nuages glissent sur le ciel
+   de la photo (l'éclaircie qui s'installe). Boucle du socle : arrêtée hors écran et onglet caché. */
+function ciel() {
+  const c = document.querySelector('[data-effet="ciel"]');
+  if (!c) return;
+  const halo = document.querySelector('.ouv-halo');
+  let w = window.innerWidth;
+  /* Vitesse en pixels par seconde, la même sur téléphone et sur ordinateur ; largeurs mesurées hors de la boucle. */
+  const nuages = [...c.querySelectorAll('.ouv-nuage')].map((n, i) => ({ n, l: n.offsetWidth, x: [-0.15, 0.35, 0.75][i] * w, v: [26, 18, 34][i] ?? 24 }));
+  window.addEventListener('resize', () => { w = window.innerWidth; nuages.forEach((e) => { e.l = e.n.offsetWidth; }); }, { passive: true });
+  boucle(c, (dt, t) => {
+    nuages.forEach((e) => {
+      e.x += e.v * dt;
+      if (e.x > w * 1.05) e.x = -e.l;
+      e.n.style.transform = `translate3d(${e.x.toFixed(1)}px, 0, 0)`;
+    });
+    if (halo) { const s = Math.sin(t * 1.3); halo.style.transform = `scale(${(1.04 + s * 0.08).toFixed(3)})`; halo.style.opacity = (0.62 + s * 0.3).toFixed(3); }
+  });
+}
+
 /* ===== v3 : photos des formulaires, brossage du toit. ===== */
 /* Rangée qui défile à l'horizontale sur téléphone (étapes du chantier) : atteignable au clavier seulement quand elle défile. */
 function rangees() {
@@ -423,45 +443,60 @@ function photos() {
   });
 }
 
-/* Le toit à nettoyer : chaque tache a son ordre de passage (data-o, de gauche à droite). La progression vient du défilement
-   (du haut de la page jusqu'à la sortie du visuel) et d'un premier passage tout seul à l'arrivée ; le doigt ou la souris
-   nettoient aussi là où ils passent. Toit propre : un éclat traverse les tuiles. */
+/* Le toit à nettoyer (page nettoyage, v4). Une progression p de 0 à 1 vient du défilement (du haut de la page à
+   60 % de l'ouverture), d'un premier passage tout seul à l'arrivée en haut de page (arrêté pour de bon au premier geste),
+   et de la main : le doigt ou la souris retirent la mousse là où ils passent. Les quatre passes du site actuel se suivent :
+   brossage (la mousse part, bande par bande, jusqu'à p = 0,5), basse pression (rinçage), anti-mousse (le voile vert s'en va),
+   hydrofuge (lustre). La légende allume la passe en cours ; son texte change dans une boîte de taille fixe. */
 function brossage() {
-  const fig = document.querySelector('[data-effet="brossage"]');
-  if (!fig) return;
-  const svg = fig.querySelector('.nt-toit'), taches = [...svg.querySelectorAll('.nt-tache')], brosse = svg.querySelector('.nt-brosse');
-  const N = taches.length, main = new Set(), calme = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const scene = document.querySelector('[data-effet="brossage"]');
+  if (!scene) return;
+  const svg = scene.querySelector('.nt-toit'), taches = [...svg.querySelectorAll('.nt-tache')], brosse = svg.querySelector('.nt-brosse');
+  const eclat = svg.querySelector('.nt-eclat'), ouv = scene.closest('section');
+  const legende = document.querySelector('[data-legende]'), items = legende ? [...legende.querySelectorAll('[data-passe]')] : [];
+  const detail = legende && legende.querySelector('[data-passe-detail]'), textes = detail ? detail.dataset.textes.split('|') : [];
+  const N = taches.length, main = new Set(), SEUILS = [0.5, 0.67, 0.84];
   const centres = taches.map((t) => { const b = t.getBBox(); return { x: b.x + b.width / 2, y: b.y + b.height / 2 }; });
-  let pDefil = 0, pAuto = 0, front = 0, pointeur = null;
+  let pDefil = 0, pAuto = 0, front = 0, pointeur = null, passe = -1, demo = null;
+  const balayer = () => { if (eclat.animate) eclat.animate([{ transform: 'translateX(0)', opacity: 1 }, { transform: 'translateX(1500px)', opacity: 1 }], { duration: 1300, easing: 'ease-out' }); };
   const etat = () => {
-    const k = Math.max(pDefil, pAuto) * N * 1.12;
+    const pMain = (main.size / N) * 0.5, p = Math.max(pDefil, pAuto, pMain), k = (p / 0.5) * N * 1.04;
     let propres = 0;
     taches.forEach((t, i) => { const ok = i < k || main.has(i); t.classList.toggle('partie', ok); if (ok) propres++; });
     front = Math.min(N - 1, Math.floor(k));
-    fig.style.setProperty('--propre', (propres / N).toFixed(3));
-    fig.classList.toggle('propre', propres === N);
+    const n = p >= SEUILS[2] ? 3 : p >= SEUILS[1] ? 2 : p >= SEUILS[0] ? 1 : 0;
+    scene.style.setProperty('--propre', Math.min(1, Math.max(propres / N * 0.5, p) / SEUILS[2]).toFixed(3));
+    scene.classList.toggle('hydro', p >= SEUILS[2]);
+    if (n !== passe) {
+      if (passe >= 0 && n > passe) balayer();
+      passe = n;
+      items.forEach((li, i) => { li.classList.toggle('en-cours', i === n); li.classList.toggle('faite', i < n); });
+      if (detail && textes[n]) detail.textContent = textes[n];
+    }
   };
+  const finDemo = () => { if (demo) { demo.kill(); demo = null; } };
   if (window.ScrollTrigger) {
     window.ScrollTrigger.create({
-      start: 0, end: () => Math.max(200, fig.getBoundingClientRect().bottom + window.scrollY - 90),
-      onUpdate: (st) => { pDefil = st.progress; etat(); }, onRefresh: (st) => { pDefil = st.progress; etat(); },
+      start: 0, end: () => Math.max(240, ouv.offsetHeight * 0.6),
+      onUpdate: (st) => { if (st.progress > 0) finDemo(); pDefil = st.progress; etat(); },
+      onRefresh: (st) => { pDefil = st.progress; etat(); },
     });
   }
-  if (gsap && !calme) {
+  if (gsap && window.scrollY < 40) {
     const o = { p: 0 };
-    gsap.to(o, { p: 0.3, duration: 1.8, ease: 'power1.inOut', delay: 2.2, onUpdate: () => { pAuto = o.p; etat(); } });
+    demo = gsap.to(o, { p: 0.14, duration: 2.2, ease: 'power1.inOut', delay: 2.2, onUpdate: () => { pAuto = o.p; etat(); } });
   }
   const versSvg = (e) => { const m = svg.getScreenCTM(); if (!m) return null; const pt = new DOMPoint(e.clientX, e.clientY).matrixTransform(m.inverse()); return { x: pt.x, y: pt.y }; };
   svg.addEventListener('pointermove', (e) => {
     pointeur = versSvg(e);
     if (!pointeur) return;
-    centres.forEach((c, i) => { if (Math.hypot(c.x - pointeur.x, c.y - pointeur.y) < 48) main.add(i); });
+    finDemo();
+    centres.forEach((c, i) => { if (Math.hypot(c.x - pointeur.x, c.y - pointeur.y) < 52) main.add(i); });
     etat();
   });
   svg.addEventListener('pointerleave', () => { pointeur = null; });
-  if (calme) { brosse.style.display = 'none'; return; }
   let bx = 0, by = 0;
-  boucle(fig, (dt, t) => {
+  boucle(scene, (dt, t) => {
     const cible = pointeur || (centres[front] ? { x: centres[front].x + 18, y: centres[front].y - 6 + Math.sin(t * 9) * 14 } : { x: 20, y: 60 });
     bx += (cible.x - bx) * Math.min(1, dt * 10); by += (cible.y - by) * Math.min(1, dt * 10);
     brosse.setAttribute('transform', `translate(${bx.toFixed(1)} ${by.toFixed(1)}) rotate(${(Math.sin(t * 9) * 8).toFixed(1)})`);
@@ -471,6 +506,7 @@ function brossage() {
 
 demarrer({
   preparer() {
+    ciel();
     tempete();
     eclaircie();
     averse();

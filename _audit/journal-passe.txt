@@ -1,9 +1,12 @@
 … fichiers
   fait en 0 s
 … mesures
-  fait en 20 s
+  17/78
+  41/78
+  61/78
+  fait en 112 s
 … mesures:balayage
-  fait en 6 s
+  fait en 20 s
 
-Échecs : 0 · À regarder : 11 · Non lancé : 0
-Rapport : /home/claude/ac-toiture-maquette/_audit/rapport/rapport.md (passe 20261207-165122-standard-cible-partiel)
+Échecs : 0 · À regarder : 15 · Non lancé : 0
+Rapport : /home/claude/ac-toiture-maquette/_audit/rapport/rapport.md (passe 20261207-181207-complet-cible-partiel)

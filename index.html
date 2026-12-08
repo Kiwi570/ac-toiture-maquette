@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="7">
+<html lang="fr" data-v="8">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/archivo-expanded.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=7">
-<link rel="stylesheet" href="/assets/css/site.css?v=7">
-<link rel="modulepreload" href="/assets/js/site.js?v=7">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=7">
+<link rel="stylesheet" href="/assets/css/socle.css?v=8">
+<link rel="stylesheet" href="/assets/css/site.css?v=8">
+<link rel="modulepreload" href="/assets/js/site.js?v=8">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=8">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=7"></script>
+<script type="module" src="/assets/js/site.js?v=8"></script>
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="/assets/images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -228,6 +228,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         </a>
       </li>
     </ul>
+    <p class="glisser" data-glisser aria-hidden="true" data-anime>Faites glisser<svg class="glisser-fleche" viewBox="0 0 24 12"><path d="M1 6h20M16 1l5 5-5 5"/></svg><span class="glisser-piste"><span class="glisser-barre"></span></span></p>
   </div>
 </section>
 <section class="zone" id="zone">
@@ -342,6 +343,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <li><span class="methode-num" aria-hidden="true">1</span><h3>Vous appelez</h3><p>Par téléphone ou par le formulaire : un interlocuteur local, unique.</p></li><li><span class="methode-num" aria-hidden="true">2</span><h3>Diagnostic sur place</h3><p>Le toit est inspecté avant tout chiffrage, photos à l&#39;appui.</p></li><li><span class="methode-num" aria-hidden="true">3</span><h3>Devis détaillé par poste</h3><p>Remis sur place ou sous 48 h, écrit, daté et signé.</p></li><li><span class="methode-num" aria-hidden="true">4</span><h3>Travaux</h3><p>Chantier planifié, abords protégés, délais tenus, lieux laissés propres.</p></li><li><span class="methode-num" aria-hidden="true">5</span><h3>Réception</h3><p>Compte rendu photographié et garanties écrites.</p></li>
       </ol>
     </div>
+    <p class="glisser" data-glisser aria-hidden="true" data-anime>Faites glisser<svg class="glisser-fleche" viewBox="0 0 24 12"><path d="M1 6h20M16 1l5 5-5 5"/></svg><span class="glisser-piste"><span class="glisser-barre"></span></span></p>
     <ul class="engagements" data-anime="cascade">
       <li>Attestation décennale remise avant les travaux</li><li>Garantie de parfait achèvement 1 an, biennale 2 ans</li><li>Aucun démarchage à domicile</li><li>Diagnostic systématique avant chiffrage</li>
     </ul>
@@ -349,7 +351,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="questions" id="questions">
   <div class="conteneur questions-grille">
-    <h2 data-anime="lignes">Les questions qu&#39;on nous pose</h2>
+    <div class="questions-tete">
+      <h2 data-anime="lignes">Les questions qu&#39;on nous pose</h2>
+      <div class="questions-aide" data-anime>
+        <p class="questions-aide-titre">Une autre question ?</p>
+        <p>Posez-la directement à un couvreur : par téléphone à l&#39;agence principale des Clayes-sous-Bois, ou par écrit, photos du toit à l&#39;appui.</p>
+        <p class="questions-aide-actions"><a class="bouton" href="tel:+33139670086">Appeler le 01 39 67 00 86</a><a href="/contact#diagnostic" class="bouton bouton--contour" data-libelle="Contact">Écrire à un couvreur</a></p>
+      </div>
+    </div>
     <div class="faq-liste">
       <details class="faq-item"><summary>Le diagnostic est-il vraiment gratuit ?</summary><p>Oui. Le diagnostic et le devis sont gratuits et sans engagement : ils sont établis après une visite du toit.</p></details><details class="faq-item"><summary>Sous quel délai intervenez-vous en urgence ?</summary><p>Sous 24 à 48 heures après votre appel : bâche de protection, diagnostic photographié utile à l&#39;assureur, puis devis de réparation définitive.</p></details><details class="faq-item"><summary>Fuite ou condensation : comment faire la différence ?</summary><p>La condensation donne une humidité diffuse par temps froid. Une vraie fuite apparaît pendant ou juste après la pluie et laisse des auréoles jaunâtres.</p></details><details class="faq-item"><summary>Peut-on rester chez soi pendant les travaux ?</summary><p>En général, oui : les travaux de couverture se font par l&#39;extérieur.</p></details><details class="faq-item"><summary>Mon assurance prendra-t-elle en charge les dégâts ?</summary><p>Tempête, grêle et poids de la neige sont généralement couverts ; l&#39;usure normale et le manque d&#39;entretien ne le sont pas. Gardez une facture d&#39;entretien récente.</p></details><details class="faq-item"><summary>Êtes-vous assurés ?</summary><p>Oui, en garantie décennale : l&#39;attestation vous est remise avant le début des travaux.</p></details>
     </div>

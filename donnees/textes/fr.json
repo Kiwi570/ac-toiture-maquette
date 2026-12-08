@@ -29,7 +29,8 @@
   "sousAgencesTitre": "Six agences en Île-de-France",
   "sousAgencesTexte": "Chacune avec son équipe et sa ligne directe.",
   "sousAgencesTrouver": "Trouver l'agence la plus proche de ma commune",
-  "menuAgences": "Les six agences"
+  "menuAgences": "Les six agences",
+  "glisser": "Faites glisser"
  },
  "pages": {
   "accueil": {
@@ -233,7 +234,11 @@
    "action": "Trouver mon agence"
   },
   "questions": {
-   "titre": "Les questions qu'on nous pose"
+   "titre": "Les questions qu'on nous pose",
+   "autreTitre": "Une autre question ?",
+   "autreTexte": "Posez-la directement à un couvreur : par téléphone à l'agence principale des Clayes-sous-Bois, ou par écrit, photos du toit à l'appui.",
+   "appeler": "Appeler le",
+   "ecrire": "Écrire à un couvreur"
   },
   "appel": {
    "titre": "Un doute sur votre toit ? On monte voir.",

@@ -1,5 +1,16 @@
 # Journal des versions
 
+## v8 (8 décembre 2026)
+
+Revue complète du site (expérience, organisation, visuels, animations), puis cinq ajustements validés.
+
+- **Accueil, rythme des fonds** : « Comment se passe un chantier » passe sur fond blanc, avec des cartes et des engagements couleur ciel. Le pack entretien, les étapes et les questions ne s'enchaînent plus sur le même fond, et le vide avant les questions est resserré.
+- **Accueil, questions fréquentes** : sous le titre, une carte « Une autre question ? » propose d'appeler l'agence principale (01 39 67 00 86) ou d'écrire à un couvreur via le formulaire. Sur téléphone, elle vient après les questions.
+- **Accueil, carte des agences** : les six épingles tombent l'une après l'autre, et chacune lance une onde. Survoler une agence de la liste (ou y arriver au clavier) grossit son épingle sur la carte, et une onde en part.
+- **Téléphone, rangées à faire glisser** : sous les six métiers et sous les étapes du chantier, une indication « Faites glisser » avec une flèche et une piste qui suit la position.
+- **Services, prix repères en clair** : fond blanc et cartes couleur ciel au lieu du fond sombre, avant la bande rouge et le pied de page. Les montants restent dans leur case à toutes les largeurs (avant, « 150 à 600 € » et « 200 à 500 € » débordaient à 1440 px).
+- **Pied de page** : la colonne des agences est plus large, et chaque agence tient sur une ligne avec son numéro.
+
 ## v7 (7 décembre 2026)
 
 Deux corrections avant l'envoi au client.

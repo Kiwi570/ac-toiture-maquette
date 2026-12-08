@@ -404,6 +404,50 @@
    },
    "wouhaou": null,
    "notes": "Corrections demandées par l'utilisateur après relecture de la v6 en ligne. Les étiquettes 78, 77 et 95 de carte-idf.svg ont été déplacées dans leur département (positions calculées pour les six zooms, la page Nos agences et le sous-menu)."
+  },
+  {
+   "version": 8,
+   "skill": "v11.2.3",
+   "perimetre": [
+    "revue complète des 9 types de pages (1440 et 390 px)",
+    "accueil : fond blanc pour la méthode, aide sous le titre des questions, carte des agences animée",
+    "téléphone : indication « Faites glisser » sur les deux rangées",
+    "services : prix repères en clair, montants contenus",
+    "pied de page : colonne des agences élargie"
+   ],
+   "etapes": [
+    {
+     "etape": "revue complète (captures et analyse)",
+     "debut": "2026-12-07T21:12:00+01:00",
+     "fin": "2026-12-07T21:58:00+01:00"
+    },
+    {
+     "etape": "ajustements",
+     "debut": "2026-12-08T10:30:00+01:00",
+     "fin": "2026-12-08T10:56:00+01:00"
+    },
+    {
+     "etape": "audit complet et livraison",
+     "debut": "2026-12-08T10:57:00+01:00",
+     "fin": "2026-12-08T11:52:00+01:00"
+    }
+   ],
+   "attentes": [
+    {
+     "motif": "choix des ajustements par l'utilisateur",
+     "minutes": 812
+    }
+   ],
+   "audit": {
+    "niveau": "complet",
+    "echecsPremierPassage": 0,
+    "passes": 2,
+    "minutesDePasses": 50,
+    "relances": 1,
+    "corrections": []
+   },
+   "wouhaou": null,
+   "notes": "Le seul nouveau point « à regarder » de la passe complète (fluidité de la page Nettoyage à Clamart, 3 % d'images lentes avec le processeur ralenti 4 fois) a disparu à la relance ciblée : c'était du bruit de mesure. Les autres points à regarder sont les mêmes qu'en v4 : mention RGPD « à compléter » des formulaires, sections typographiques, écarts au rechargement dus aux animations."
   }
  ]
 }

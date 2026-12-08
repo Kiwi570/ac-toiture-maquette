@@ -93,6 +93,7 @@ export default (c) => html`
         </a>
       </li>`)}
     </ul>
+    <p class="glisser" data-glisser aria-hidden="true" data-anime>${c.t('commun.glisser')}<svg class="glisser-fleche" viewBox="0 0 24 12"><path d="M1 6h20M16 1l5 5-5 5"/></svg><span class="glisser-piste"><span class="glisser-barre"></span></span></p>
   </div>
 </section>
 
@@ -179,6 +180,7 @@ export default (c) => html`
         ${[1, 2, 3, 4, 5].map((n) => html`<li><span class="methode-num" aria-hidden="true">${n}</span><h3>${c.t(`accueil.methode.m${n}.titre`)}</h3><p>${c.t(`accueil.methode.m${n}.texte`)}</p></li>`)}
       </ol>
     </div>
+    <p class="glisser" data-glisser aria-hidden="true" data-anime>${c.t('commun.glisser')}<svg class="glisser-fleche" viewBox="0 0 24 12"><path d="M1 6h20M16 1l5 5-5 5"/></svg><span class="glisser-piste"><span class="glisser-barre"></span></span></p>
     <ul class="engagements" data-anime="cascade">
       ${[1, 2, 3, 4].map((n) => html`<li>${c.t(`accueil.methode.g${n}`)}</li>`)}
     </ul>
@@ -188,7 +190,14 @@ export default (c) => html`
 
 <section class="questions" id="questions">
   <div class="conteneur questions-grille">
-    <h2 data-anime="lignes">${c.t('accueil.questions.titre')}</h2>
+    <div class="questions-tete">
+      <h2 data-anime="lignes">${c.t('accueil.questions.titre')}</h2>
+      <div class="questions-aide" data-anime>
+        <p class="questions-aide-titre">${c.t('accueil.questions.autreTitre')}</p>
+        <p>${c.t('accueil.questions.autreTexte')}</p>
+        <p class="questions-aide-actions"><a class="bouton" href="tel:${c.site.contact.telephoneLien}">${c.t('accueil.questions.appeler')} ${c.site.contact.telephone}</a>${c.lien('contact', { ancre: 'diagnostic', classe: 'bouton bouton--contour', texte: c.t('accueil.questions.ecrire') })}</p>
+      </div>
+    </div>
     <div class="faq-liste">
       ${c.donnees.faq.map((f) => html`<details class="faq-item"><summary>${f.q}</summary><p>${f.r}</p></details>`)}
     </div>

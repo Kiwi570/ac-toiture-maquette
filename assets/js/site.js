@@ -4,7 +4,7 @@
    - eclaircie : le ciel du grand appel se dégage à l'arrivée ;
    - brossage (v3, page nettoyage) : la mousse quitte le toit au défilement, ou sous le doigt et la souris ;
    - photos (v3) : photos facultatives des formulaires, en vignettes, 5 au plus (rien n'est envoyé). */
-import { demarrer, boucle, versObjet } from './socle/index.js?v=7';
+import { demarrer, boucle, versObjet } from './socle/index.js?v=8';
 
 const gsap = window.gsap;
 const borne = (x) => Math.max(0, Math.min(1, x));
@@ -557,6 +557,43 @@ function brossage() {
   etat();
 }
 
+/* ===== v8 : indication « Faites glisser » qui suit la rangée ; épingle de la carte allumée depuis la liste des agences. ===== */
+function glisser() {
+  document.querySelectorAll('[data-glisser]').forEach((indice) => {
+    const rangee = indice.previousElementSibling;
+    if (!rangee) return;
+    const largeurs = () => {
+      const part = rangee.scrollWidth > 0 ? Math.min(1, rangee.clientWidth / rangee.scrollWidth) : 1;
+      indice.style.setProperty('--part', part.toFixed(3));
+      indice.hidden = part > 0.99;
+      position();
+    };
+    const position = () => {
+      const max = rangee.scrollWidth - rangee.clientWidth;
+      indice.style.setProperty('--pos', max > 0 ? Math.min(1, Math.max(0, rangee.scrollLeft / max)).toFixed(3) : 0);
+    };
+    rangee.addEventListener('scroll', () => { position(); indice.classList.add('glisse'); }, { passive: true });
+    window.addEventListener('resize', largeurs, { passive: true });
+    largeurs();
+  });
+}
+
+function zoneCarte() {
+  const liste = document.querySelector('.zone-liste');
+  const points = [...document.querySelectorAll('.zone-points .zone-point')];
+  if (!liste || !points.length) return;
+  [...liste.children].forEach((li, i) => {
+    const point = points[i];
+    if (!point) return;
+    const allumer = () => point.classList.add('actif');
+    const eteindre = () => { if (!li.matches(':hover') && !li.contains(document.activeElement)) point.classList.remove('actif'); };
+    li.addEventListener('pointerenter', allumer);
+    li.addEventListener('pointerleave', eteindre);
+    li.addEventListener('focusin', allumer);
+    li.addEventListener('focusout', () => setTimeout(eteindre, 0));
+  });
+}
+
 demarrer({
   preparer() {
     sousMenu();
@@ -572,6 +609,8 @@ demarrer({
     photos();
     brossage();
     rangees();
+    glisser();
+    zoneCarte();
   },
   /* Intro (≈ 2,3 s) : le toit du logo se trace, le soleil se lève, puis il glisse jusqu'au disque « 48 h »
      (objet d'ouverture de l'accueil) ou au centre de l'objet d'ouverture des autres pages, et la page s'ouvre en cercle. */

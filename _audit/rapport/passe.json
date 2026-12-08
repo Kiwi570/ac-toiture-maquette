@@ -1,12 +1,12 @@
 {
- "id": "20261207-194741-standard-cible",
- "date": "2026-12-07T20:10:14.367Z",
- "niveau": "standard",
- "pages": "/,/agence-les-clayes,/agence-versailles,/agence-clamart,/agence-paray,/agence-saint-maur,/agence-montevrain",
+ "id": "20261208-095726-complet",
+ "date": "2026-12-08T10:46:29.879Z",
+ "niveau": "complet",
+ "pages": "toutes",
  "etapes": "toutes",
- "version": "7",
+ "version": "8",
  "echecs": 0,
- "aRegarder": 30,
+ "aRegarder": 52,
  "nonLances": 1,
  "manquants": 0,
  "statut": "complet"

@@ -446,7 +446,7 @@
     "relances": 1,
     "corrections": []
    },
-   "wouhaou": null,
+   "wouhaou": 1,
    "notes": "Le seul nouveau point « à regarder » de la passe complète (fluidité de la page Nettoyage à Clamart, 3 % d'images lentes avec le processeur ralenti 4 fois) a disparu à la relance ciblée : c'était du bruit de mesure. Les autres points à regarder sont les mêmes qu'en v4 : mention RGPD « à compléter » des formulaires, sections typographiques, écarts au rechargement dus aux animations."
   }
  ]
